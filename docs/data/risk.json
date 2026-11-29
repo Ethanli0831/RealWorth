@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-11-29T10:11:32Z",
-    "source_checked_at": "2026-11-29T10:11:24Z",
+    "built_at": "2026-11-29T18:45:15Z",
+    "source_checked_at": "2026-11-29T18:45:10Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -145,32 +145,6 @@
       "id": "abe9195d624d20cae2f5314e",
       "first_observed_at": "2026-11-26T03:13:42Z",
       "digest": "39b711dc517871e27310748a11bb95f048e251116bcf53579aa5dbf0bb399d20"
-    },
-    {
-      "title": "Tech sell-off resumes as euphoria from Jensen Huang’s Nvidia return subsides",
-      "url": "https://www.theguardian.com/business/2026/nov/24/nvidia-stock-falls-jensen-huang",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-11-24T22:05:21Z",
-      "categories": [
-        "ai_economics"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "SPY"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "99fa17b2b75c805dc4040c307183a9b484aae37a8f93aa087665508cab945de7",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "0a7d9ebfdec969c2df69380c",
-      "first_observed_at": "2026-11-25T02:35:30Z",
-      "digest": "1b042745033b6365947d94987341182b2178402d82e4931a01a6dd80043c374c"
     },
     {
       "title": "AI demand will push up interest rates around the world, IMF head warns",
@@ -634,7 +608,7 @@
         "Check utilization, order cancellations, financing and customer concentration.",
         "Distinguish a lower share valuation from cash automatically moving to another country."
       ],
-      "event_count": 3,
+      "event_count": 2,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -1010,8 +984,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-11-29T10:11:32Z",
-      "attempted_at": "2026-11-29T10:11:32Z",
+      "last_success": "2026-11-29T18:45:15Z",
+      "attempted_at": "2026-11-29T18:45:15Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1301,7 +1275,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-11-29T10:11:32Z",
+      "attempted_at": "2026-11-29T18:45:15Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1313,47 +1287,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-11-29T10:11:24Z",
+      "checked_at": "2026-11-29T18:45:10Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T10:11:24Z",
+      "last_success": "2026-11-29T18:45:10Z",
       "matched": 0
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-11-29T10:11:24Z",
+      "checked_at": "2026-11-29T18:45:10Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T10:11:24Z",
+      "last_success": "2026-11-29T18:45:10Z",
       "matched": 8
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-11-29T10:11:24Z",
+      "checked_at": "2026-11-29T18:45:10Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T10:11:24Z",
-      "matched": 7
+      "last_success": "2026-11-29T18:45:10Z",
+      "matched": 8
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-11-29T10:11:24Z",
+      "checked_at": "2026-11-29T18:45:10Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T10:11:24Z",
-      "matched": 7
+      "last_success": "2026-11-29T18:45:10Z",
+      "matched": 6
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-11-29T10:11:24Z",
+      "checked_at": "2026-11-29T18:45:10Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1363,40 +1337,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-11-29T10:11:24Z",
+      "checked_at": "2026-11-29T18:45:10Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T10:11:24Z",
+      "last_success": "2026-11-29T18:45:10Z",
       "matched": 1
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-11-29T10:11:24Z",
+      "checked_at": "2026-11-29T18:45:10Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T10:11:24Z",
+      "last_success": "2026-11-29T18:45:10Z",
       "matched": 1
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-11-29T10:11:24Z",
+      "checked_at": "2026-11-29T18:45:10Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T10:11:24Z",
+      "last_success": "2026-11-29T18:45:10Z",
       "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-11-29T10:11:24Z",
+      "checked_at": "2026-11-29T18:45:10Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T10:11:24Z",
+      "last_success": "2026-11-29T18:45:10Z",
       "matched": 0
     }
   ],

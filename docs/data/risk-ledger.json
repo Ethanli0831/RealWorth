@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-11-27T22:22:51Z",
-    "record_count": 134,
+    "updated_at": "2026-11-29T10:11:32Z",
+    "record_count": 135,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -3894,6 +3894,36 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "5745033c51f91cf20a578470da9ce7d2854b8b61573fac0d17cab026779634f7"
+    },
+    {
+      "id": "bde01bba0d18c0938814543a",
+      "first_observed_at": "2026-11-29T10:11:32Z",
+      "snapshot": {
+        "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+        "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-11-29T08:54:20Z",
+        "categories": [
+          "energy"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Proposal or possibility reported; not enacted law",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "6cc890ab2da7053caa283a82984accafbe5c2d9224f392835f96591997a80ad9"
     }
   ]
 }

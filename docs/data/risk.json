@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-11-29T01:57:49Z",
-    "source_checked_at": "2026-11-29T01:57:43Z",
+    "built_at": "2026-11-29T10:11:32Z",
+    "source_checked_at": "2026-11-29T10:11:24Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -10,7 +10,7 @@
     "disclosure": "Risk chains are transparent scenarios, not verified causal effects, probability forecasts or AI price targets. No warnings are backdated.",
     "feeds_fetched": 8,
     "feeds_total": 9,
-    "ledger_records": 134
+    "ledger_records": 135
   },
   "events": [
     {
@@ -147,34 +147,6 @@
       "digest": "39b711dc517871e27310748a11bb95f048e251116bcf53579aa5dbf0bb399d20"
     },
     {
-      "title": "Democrats must unite on AI regulation. Here’s our three-point plan | Nathan E Sanders and Bruce Schneier",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan",
-      "publisher": "The Guardian US Politics",
-      "published_at": "2026-11-25T13:00:26Z",
-      "categories": [
-        "elections",
-        "ai_regulation"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "ec9cde2c91967cbe26a76fde3fc6f6c7e590c4423ff07adf3a5d9540eca997a3",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "88ff4e0f24d282966cc88aef",
-      "first_observed_at": "2026-11-25T20:41:50Z",
-      "digest": "1fcbed221a0ffd387fe5fd7bc404b3591f6effb15eaa5f19c721bb8863284f7d"
-    },
-    {
       "title": "Tech sell-off resumes as euphoria from Jensen Huang’s Nvidia return subsides",
       "url": "https://www.theguardian.com/business/2026/nov/24/nvidia-stock-falls-jensen-huang",
       "publisher": "The Guardian Business",
@@ -284,6 +256,34 @@
       "id": "2100a0292cd9b883191420e5",
       "first_observed_at": "2026-11-07T18:08:17Z",
       "digest": "479566df9a598e96ffb6d33a3fbe0615df7107cfdb112f53aa6a8b7530b121f0"
+    },
+    {
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC Business",
+      "published_at": "2026-11-29T08:54:20Z",
+      "categories": [
+        "energy"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY",
+        "TLT"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Proposal or possibility reported; not enacted law",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "bde01bba0d18c0938814543a",
+      "first_observed_at": "2026-11-29T10:11:32Z",
+      "digest": "6cc890ab2da7053caa283a82984accafbe5c2d9224f392835f96591997a80ad9"
     },
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
@@ -588,8 +588,8 @@
         "Separate campaign promises, introduced bills, enacted law and effective dates.",
         "Check company exposures rather than treating a party as an automatic buy/sell signal."
       ],
-      "event_count": 1,
-      "coverage": "Limited selected-headline coverage"
+      "event_count": 0,
+      "coverage": "No matching evidence in selected feeds; risk not ruled out"
     },
     {
       "id": "ai_regulation",
@@ -611,7 +611,7 @@
         "Check whether it concerns model use, chip exports, electricity costs or construction.",
         "Verify effective dates and company guidance; do not infer a global ban."
       ],
-      "event_count": 2,
+      "event_count": 1,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -733,7 +733,7 @@
         "Distinguish announcements from operating supply.",
         "Review power prices, water, transmission and customer location."
       ],
-      "event_count": 2,
+      "event_count": 3,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -1010,8 +1010,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-11-29T01:57:49Z",
-      "attempted_at": "2026-11-29T01:57:49Z",
+      "last_success": "2026-11-29T10:11:32Z",
+      "attempted_at": "2026-11-29T10:11:32Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1301,7 +1301,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-11-29T01:57:49Z",
+      "attempted_at": "2026-11-29T10:11:32Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1313,47 +1313,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-11-29T01:57:43Z",
+      "checked_at": "2026-11-29T10:11:24Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T01:57:43Z",
+      "last_success": "2026-11-29T10:11:24Z",
       "matched": 0
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-11-29T01:57:43Z",
+      "checked_at": "2026-11-29T10:11:24Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T01:57:43Z",
+      "last_success": "2026-11-29T10:11:24Z",
       "matched": 8
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-11-29T01:57:43Z",
+      "checked_at": "2026-11-29T10:11:24Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T01:57:43Z",
-      "matched": 6
+      "last_success": "2026-11-29T10:11:24Z",
+      "matched": 7
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-11-29T01:57:43Z",
+      "checked_at": "2026-11-29T10:11:24Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T01:57:43Z",
+      "last_success": "2026-11-29T10:11:24Z",
       "matched": 7
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-11-29T01:57:43Z",
+      "checked_at": "2026-11-29T10:11:24Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1363,40 +1363,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-11-29T01:57:43Z",
+      "checked_at": "2026-11-29T10:11:24Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T01:57:43Z",
+      "last_success": "2026-11-29T10:11:24Z",
       "matched": 1
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-11-29T01:57:43Z",
+      "checked_at": "2026-11-29T10:11:24Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T01:57:43Z",
+      "last_success": "2026-11-29T10:11:24Z",
       "matched": 1
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-11-29T01:57:43Z",
+      "checked_at": "2026-11-29T10:11:24Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T01:57:43Z",
-      "matched": 1
+      "last_success": "2026-11-29T10:11:24Z",
+      "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-11-29T01:57:43Z",
+      "checked_at": "2026-11-29T10:11:24Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-29T01:57:43Z",
+      "last_success": "2026-11-29T10:11:24Z",
       "matched": 0
     }
   ],

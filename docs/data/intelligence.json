@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-11-30T03:45:27Z",
-    "scan_started_at": "2026-11-30T03:39:59Z",
+    "checked_at": "2026-11-30T16:06:11Z",
+    "scan_started_at": "2026-11-30T15:59:55Z",
     "provider_requested": "local",
-    "article_reads": 9,
+    "article_reads": 10,
     "ai_interpretations": 7,
-    "new_interpretations": 2,
+    "new_interpretations": 0,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,6 +19,165 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
+      "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-11-26T12:00:22Z",
+      "historical": null,
+      "read_at": "2026-11-30T15:59:05Z",
+      "body_sha256": "f719bfda9fd4f744723580f46aea4afbab3d4e333d79732f7409dc20c634ac9f",
+      "body_characters": 6974,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "US proposes new tariffs on 14 trading partners, including China and EU, amid global backlash.",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: US proposes new tariffs",
+          "financial_channel: If trade tensions escalate, risk appetite may decline",
+          "asset_hypothesis: If risk appetite declines, gold may see an up direction"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If trade tensions escalate, risk appetite may decline, leading to increased demand for gold as a safe-haven asset"
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite declines, some investors may shift to traditional safe-havens like gold, but others may seek alternative-hedge channels"
+        },
+        "uncertainty": "If the US and China reach a new trade agreement before the tariffs take effect, the proposed tariffs may be rescinded."
+      },
+      "evidence": {
+        "E1": "It would face the highest capped rate of 20%, which in some",
+        "E2": "The Trump administration’s new tariff rates would be capped at lower ​levels"
+      },
+      "analyzed_at": "2026-11-27T23:44:16Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
+      "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
+      "publisher": "BBC Business",
+      "published_at": "2026-11-26T19:55:58Z",
+      "historical": null,
+      "read_at": "2026-11-30T15:59:06Z",
+      "body_sha256": "08bb33c3ec446bc98ef8dc7155a181d45435518177ba0b0bc6fa3febb7c3cef4",
+      "body_characters": 4541,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Trump announces new tariffs but the announcement is more about legal underpinning than a fundamental change in trade policy.",
+        "evidence_ids": [
+          "E1",
+          "E5"
+        ],
+        "chain": [
+          "reported_event: Trump announces new tariffs",
+          "financial_channel: If the tariffs are seen as less of a threat, risk appetite may increase",
+          "asset_hypothesis: If risk appetite increases, gold may be seen as less of a safe haven"
+        ],
+        "gold": {
+          "direction": "down",
+          "condition": "If the tariffs are seen as less of a threat, risk appetite may increase, reducing demand for gold as a safe haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite increases, Bitcoin may also see some gains as an alternative to traditional assets, but if the tariffs are seen as less impactful, Bitcoin may underperform."
+        },
+        "uncertainty": "If the tariffs are indeed seen as a significant threat, risk appetite could decrease, leading to an increase in gold and Bitcoin demand."
+      },
+      "evidence": {
+        "E1": "The Chinese rate of 20% is the truce rate from last year's",
+        "E5": "There was none of last April's fanfare, the Rose Garden reveal, the"
+      },
+      "analyzed_at": "2026-11-27T15:35:01Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
+      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
+      "publisher": "European Central Bank",
+      "published_at": "2026-11-25T17:30:00Z",
+      "historical": null,
+      "read_at": "2026-11-30T15:59:57Z",
+      "body_sha256": "9ec7b3c11538fd00fcdc3ebcd5197841460188bcee22d901e72e6610fe6b80f1",
+      "body_characters": 2270,
+      "model_context_characters": 2270,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
+      "title": "UK food inflation could hit 5% next year, Bank of England says",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-11-25T19:25:57Z",
+      "historical": null,
+      "read_at": "2026-11-30T15:59:07Z",
+      "body_sha256": "23756bd95f03e9892dd30204f6dbd3d0c914980e941d23a4007b69a89b70b307",
+      "body_characters": 3938,
+      "model_context_characters": 3938,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "The Bank of England expects UK food price inflation to reach 5% next year due to cost pressures and energy price cap hikes.",
+        "evidence_ids": [
+          "E6",
+          "E8"
+        ],
+        "chain": [
+          "reported_event: Bank of England inflation forecast",
+          "financial_channel: If food prices rise, risk appetite may decrease",
+          "asset_hypothesis: If risk appetite decreases, gold may see an up direction"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If risk appetite decreases due to higher food prices, investors may seek gold as a safe haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, Bitcoin may underperform traditional safe-havens like gold."
+        },
+        "uncertainty": "If energy prices stabilize, the impact on food prices may be mitigated, reducing inflationary pressures."
+      },
+      "evidence": {
+        "E6": "Food price inflation in the UK could hit 5% next year, the",
+        "E8": "But she said the Bank expected food price inflation to rise sharply"
+      },
+      "analyzed_at": "2026-11-29T13:49:10Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+      "publisher": "BBC Business",
+      "published_at": "2026-11-30T09:13:09Z",
+      "historical": null,
+      "read_at": "2026-11-30T16:02:46Z",
+      "body_sha256": "95acbafc6cf3d5940a83117c98fe7c26047a9a3f197b57c5ba1a6434b7959b85",
+      "body_characters": 6104,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI chain contains no financial transmission mechanism"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "publisher": "European Central Bank",
+      "published_at": "2026-11-27T14:00:00Z",
+      "historical": null,
+      "read_at": "2026-11-30T16:06:11Z",
+      "body_sha256": "c1d2b9c96e7a44398611125f6e1b320afe5b4b9d7826eee3328cdb50ea7b631f",
+      "body_characters": 7169,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
       "url": "https://www.theguardian.com/us-news/2026/nov/27/ai-retailer-consumer-guardrails",
       "title": "‘It’s not helping’: calls for guardrails and regulations as AI use rises at US retailers",
       "publisher": "The Guardian Business",
@@ -28,7 +187,7 @@
       "body_sha256": "213f8f7f1b43fbfd3f5410a322a12658c447ed4af4600eead53e9c253b8b20a1",
       "body_characters": 10211,
       "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "Labor leaders and advocates call for guardrails on AI use in retail, citing worker surveillance concerns.",
         "evidence_ids": [
@@ -69,7 +228,7 @@
       "body_sha256": "00be6d73cc9ca29753b6e4c6d1052dd0e7c1f3daf8150ea3534f41577cc188e4",
       "body_characters": 7495,
       "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "Researchers at Virginia Tech have developed a process to transform PVC into high-performance lubricants, addressing plastic waste and lubricant demand.",
         "evidence_ids": [
@@ -101,42 +260,42 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-      "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
       "publisher": "BBC Business",
-      "published_at": "2026-11-26T19:55:58Z",
+      "published_at": "2026-11-29T08:54:20Z",
       "historical": null,
-      "read_at": "2026-11-29T13:41:33Z",
-      "body_sha256": "08bb33c3ec446bc98ef8dc7155a181d45435518177ba0b0bc6fa3febb7c3cef4",
-      "body_characters": 4541,
-      "model_context_characters": 4500,
+      "read_at": "2026-11-29T21:54:19Z",
+      "body_sha256": "77c6aae666bc2d5d2bf389761e9f08b73c7915f7519d04cc56c2a19e9d25f178",
+      "body_characters": 3584,
+      "model_context_characters": 3584,
       "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
-        "summary": "Trump announces new tariffs but the announcement is more about legal underpinning than a fundamental change in trade policy.",
+        "summary": "The IEA warns of potential higher energy prices due to a harsh winter in Europe amid the Iran war conflict.",
         "evidence_ids": [
-          "E1",
-          "E5"
+          "E5",
+          "E6"
         ],
         "chain": [
-          "reported_event: Trump announces new tariffs",
-          "financial_channel: If the tariffs are seen as less of a threat, risk appetite may increase",
-          "asset_hypothesis: If risk appetite increases, gold may be seen as less of a safe haven"
+          "reported_event: harsh winter in Europe",
+          "financial_channel: If winter is harsh, demand for energy will increase",
+          "asset_hypothesis: If demand increases, energy prices will rise"
         ],
         "gold": {
-          "direction": "down",
-          "condition": "If the tariffs are seen as less of a threat, risk appetite may increase, reducing demand for gold as a safe haven."
+          "direction": "up",
+          "condition": "If global energy prices rise, gold may be seen as a hedge against inflation."
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If risk appetite increases, Bitcoin may also see some gains as an alternative to traditional assets, but if the tariffs are seen as less impactful, Bitcoin may underperform."
+          "condition": "If energy prices rise, risk appetite may decrease, but liquidity concerns could also increase, affecting Bitcoin's direction."
         },
-        "uncertainty": "If the tariffs are indeed seen as a significant threat, risk appetite could decrease, leading to an increase in gold and Bitcoin demand."
+        "uncertainty": "If the conflict in Iran is resolved, energy prices may not rise as much, reducing the need for a hedge."
       },
       "evidence": {
-        "E1": "The Chinese rate of 20% is the truce rate from last year's",
-        "E5": "There was none of last April's fanfare, the Rose Garden reveal, the"
+        "E5": "The head of the International Energy Agency has warned \"even higher\" energy",
+        "E6": "Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it"
       },
-      "analyzed_at": "2026-11-27T15:35:01Z",
+      "analyzed_at": "2026-11-29T21:57:05Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
@@ -181,161 +340,6 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
-      "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-11-26T12:00:22Z",
-      "historical": null,
-      "read_at": "2026-11-29T13:41:35Z",
-      "body_sha256": "f719bfda9fd4f744723580f46aea4afbab3d4e333d79732f7409dc20c634ac9f",
-      "body_characters": 6974,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "US proposes new tariffs on 14 trading partners, including China and EU, amid global backlash.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: US proposes new tariffs",
-          "financial_channel: If trade tensions escalate, risk appetite may decline",
-          "asset_hypothesis: If risk appetite declines, gold may see an up direction"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If trade tensions escalate, risk appetite may decline, leading to increased demand for gold as a safe-haven asset"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite declines, some investors may shift to traditional safe-havens like gold, but others may seek alternative-hedge channels"
-        },
-        "uncertainty": "If the US and China reach a new trade agreement before the tariffs take effect, the proposed tariffs may be rescinded."
-      },
-      "evidence": {
-        "E1": "It would face the highest capped rate of 20%, which in some",
-        "E2": "The Trump administration’s new tariff rates would be capped at lower ​levels"
-      },
-      "analyzed_at": "2026-11-27T23:44:16Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-      "publisher": "European Central Bank",
-      "published_at": "2026-11-25T17:30:00Z",
-      "historical": null,
-      "read_at": "2026-11-30T03:45:24Z",
-      "body_sha256": "9ec7b3c11538fd00fcdc3ebcd5197841460188bcee22d901e72e6610fe6b80f1",
-      "body_characters": 2270,
-      "model_context_characters": 2270,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
-      "title": "UK food inflation could hit 5% next year, Bank of England says",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-11-25T19:25:57Z",
-      "historical": null,
-      "read_at": "2026-11-29T13:46:45Z",
-      "body_sha256": "23756bd95f03e9892dd30204f6dbd3d0c914980e941d23a4007b69a89b70b307",
-      "body_characters": 3938,
-      "model_context_characters": 3938,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The Bank of England expects UK food price inflation to reach 5% next year due to cost pressures and energy price cap hikes.",
-        "evidence_ids": [
-          "E6",
-          "E8"
-        ],
-        "chain": [
-          "reported_event: Bank of England inflation forecast",
-          "financial_channel: If food prices rise, risk appetite may decrease",
-          "asset_hypothesis: If risk appetite decreases, gold may see an up direction"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If risk appetite decreases due to higher food prices, investors may seek gold as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, Bitcoin may underperform traditional safe-havens like gold."
-        },
-        "uncertainty": "If energy prices stabilize, the impact on food prices may be mitigated, reducing inflationary pressures."
-      },
-      "evidence": {
-        "E6": "Food price inflation in the UK could hit 5% next year, the",
-        "E8": "But she said the Bank expected food price inflation to rise sharply"
-      },
-      "analyzed_at": "2026-11-29T13:49:10Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
-      "title": "Philip R. Lane: Climate change and monetary policy",
-      "publisher": "European Central Bank",
-      "published_at": "2026-11-23T14:30:00Z",
-      "historical": null,
-      "status": "Unavailable: No readable article container"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-      "publisher": "BBC Business",
-      "published_at": "2026-11-29T08:54:20Z",
-      "historical": null,
-      "read_at": "2026-11-29T21:54:19Z",
-      "body_sha256": "77c6aae666bc2d5d2bf389761e9f08b73c7915f7519d04cc56c2a19e9d25f178",
-      "body_characters": 3584,
-      "model_context_characters": 3584,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The IEA warns of potential higher energy prices due to a harsh winter in Europe amid the Iran war conflict.",
-        "evidence_ids": [
-          "E5",
-          "E6"
-        ],
-        "chain": [
-          "reported_event: harsh winter in Europe",
-          "financial_channel: If winter is harsh, demand for energy will increase",
-          "asset_hypothesis: If demand increases, energy prices will rise"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global energy prices rise, gold may be seen as a hedge against inflation."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If energy prices rise, risk appetite may decrease, but liquidity concerns could also increase, affecting Bitcoin's direction."
-        },
-        "uncertainty": "If the conflict in Iran is resolved, energy prices may not rise as much, reducing the need for a hedge."
-      },
-      "evidence": {
-        "E5": "The head of the International Energy Agency has warned \"even higher\" energy",
-        "E6": "Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it"
-      },
-      "analyzed_at": "2026-11-29T21:57:05Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "publisher": "European Central Bank",
-      "published_at": "2026-11-27T14:00:00Z",
-      "historical": null,
-      "read_at": "2026-11-30T03:45:27Z",
-      "body_sha256": "c1d2b9c96e7a44398611125f6e1b320afe5b4b9d7826eee3328cdb50ea7b631f",
-      "body_characters": 7169,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
     }
   ]
 }

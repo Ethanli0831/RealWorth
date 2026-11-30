@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-11-30T09:44:59Z",
-    "record_count": 136,
+    "updated_at": "2026-11-30T22:56:46Z",
+    "record_count": 139,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -3954,6 +3954,96 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "5a046607cd93bc9fa9182692739d552f633ed0e750f4bb6b44a9b6515ac87380"
+    },
+    {
+      "id": "5dcc51a33db36a116274ef20",
+      "first_observed_at": "2026-11-30T22:56:46Z",
+      "snapshot": {
+        "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-11-30T15:11:54Z",
+        "categories": [
+          "energy"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "66860f197c8255db1f19c13e877eac980364182082efcb4292825b56f295c472"
+    },
+    {
+      "id": "d3e584000166d77587ab69c9",
+      "first_observed_at": "2026-11-30T22:56:46Z",
+      "snapshot": {
+        "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+        "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+        "publisher": "European Central Bank",
+        "published_at": "2026-11-30T14:30:00Z",
+        "categories": [
+          "elections"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "d79379ec91755314977a0d11f665340ed09d3587c8c18078753684e5006357d4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "8b4cc9d8fff9e1d3eb2f456409e3d0c67fdf465e993a027ccf164fe1183e6250"
+    },
+    {
+      "id": "bbb6c6e64f227c77a910fab4",
+      "first_observed_at": "2026-11-30T22:56:46Z",
+      "snapshot": {
+        "title": "A simple way Democrats can ease energy prices – and fight the climate crisis | Aaron Regunberg",
+        "url": "https://www.theguardian.com/commentisfree/2026/nov/30/democrats-energy-prices-climate-crisis",
+        "publisher": "The Guardian US Politics",
+        "published_at": "2026-11-30T11:00:59Z",
+        "categories": [
+          "elections",
+          "energy"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "a091f80e471e0dc8fb7fafae304f27d2bcc870511d7777186742d4e909a08837",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "c3e21b10d01d5c604ac94f2ac8a34cbddfeea553da407fd42335137c4a215bb2"
     }
   ]
 }

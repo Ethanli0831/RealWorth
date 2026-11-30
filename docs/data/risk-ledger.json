@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-11-29T10:11:32Z",
-    "record_count": 135,
+    "updated_at": "2026-11-30T09:44:59Z",
+    "record_count": 136,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -3924,6 +3924,36 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "6cc890ab2da7053caa283a82984accafbe5c2d9224f392835f96591997a80ad9"
+    },
+    {
+      "id": "976c32d6efaccdecac527272",
+      "first_observed_at": "2026-11-30T09:44:59Z",
+      "snapshot": {
+        "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-11-30T09:13:09Z",
+        "categories": [
+          "energy"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "5a046607cd93bc9fa9182692739d552f633ed0e750f4bb6b44a9b6515ac87380"
     }
   ]
 }

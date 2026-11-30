@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-11-30T00:53:26Z",
-    "source_checked_at": "2026-11-30T00:53:20Z",
+    "built_at": "2026-11-30T09:44:59Z",
+    "source_checked_at": "2026-11-30T09:44:54Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -10,7 +10,7 @@
     "disclosure": "Risk chains are transparent scenarios, not verified causal effects, probability forecasts or AI price targets. No warnings are backdated.",
     "feeds_fetched": 8,
     "feeds_total": 9,
-    "ledger_records": 135
+    "ledger_records": 136
   },
   "events": [
     {
@@ -177,6 +177,34 @@
       "id": "2100a0292cd9b883191420e5",
       "first_observed_at": "2026-11-07T18:08:17Z",
       "digest": "479566df9a598e96ffb6d33a3fbe0615df7107cfdb112f53aa6a8b7530b121f0"
+    },
+    {
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC Business",
+      "published_at": "2026-11-30T09:13:09Z",
+      "categories": [
+        "energy"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY",
+        "TLT"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "976c32d6efaccdecac527272",
+      "first_observed_at": "2026-11-30T09:44:59Z",
+      "digest": "5a046607cd93bc9fa9182692739d552f633ed0e750f4bb6b44a9b6515ac87380"
     },
     {
       "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
@@ -654,7 +682,7 @@
         "Distinguish announcements from operating supply.",
         "Review power prices, water, transmission and customer location."
       ],
-      "event_count": 3,
+      "event_count": 4,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -931,8 +959,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-11-30T00:53:26Z",
-      "attempted_at": "2026-11-30T00:53:26Z",
+      "last_success": "2026-11-30T09:44:59Z",
+      "attempted_at": "2026-11-30T09:44:59Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1222,7 +1250,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-11-30T00:53:26Z",
+      "attempted_at": "2026-11-30T09:44:59Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1234,47 +1262,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-11-30T00:53:20Z",
+      "checked_at": "2026-11-30T09:44:54Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T00:53:20Z",
+      "last_success": "2026-11-30T09:44:54Z",
       "matched": 0
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-11-30T00:53:20Z",
+      "checked_at": "2026-11-30T09:44:54Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T00:53:20Z",
+      "last_success": "2026-11-30T09:44:54Z",
       "matched": 8
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-11-30T00:53:20Z",
+      "checked_at": "2026-11-30T09:44:54Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T00:53:20Z",
-      "matched": 4
+      "last_success": "2026-11-30T09:44:54Z",
+      "matched": 6
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-11-30T00:53:20Z",
+      "checked_at": "2026-11-30T09:44:54Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T00:53:20Z",
+      "last_success": "2026-11-30T09:44:54Z",
       "matched": 6
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-11-30T00:53:20Z",
+      "checked_at": "2026-11-30T09:44:54Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1284,40 +1312,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-11-30T00:53:20Z",
+      "checked_at": "2026-11-30T09:44:54Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T00:53:20Z",
+      "last_success": "2026-11-30T09:44:54Z",
       "matched": 1
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-11-30T00:53:20Z",
+      "checked_at": "2026-11-30T09:44:54Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T00:53:20Z",
+      "last_success": "2026-11-30T09:44:54Z",
       "matched": 1
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-11-30T00:53:20Z",
+      "checked_at": "2026-11-30T09:44:54Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T00:53:20Z",
+      "last_success": "2026-11-30T09:44:54Z",
       "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-11-30T00:53:20Z",
+      "checked_at": "2026-11-30T09:44:54Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T00:53:20Z",
+      "last_success": "2026-11-30T09:44:54Z",
       "matched": 0
     }
   ],

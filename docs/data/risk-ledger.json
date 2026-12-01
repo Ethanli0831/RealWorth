@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-11-30T22:56:46Z",
-    "record_count": 139,
+    "updated_at": "2026-12-01T11:41:33Z",
+    "record_count": 140,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -4044,6 +4044,36 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "c3e21b10d01d5c604ac94f2ac8a34cbddfeea553da407fd42335137c4a215bb2"
+    },
+    {
+      "id": "b2dafae8d96e4b23942ddabe",
+      "first_observed_at": "2026-12-01T11:41:33Z",
+      "snapshot": {
+        "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+        "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-01T09:43:07Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Proposal or possibility reported; not enacted law",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "7db61f588ef182376723383d0811ceb69f3e4c74642a8605aebc39f98a0d7416"
     }
   ]
 }

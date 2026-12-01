@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-11-30T22:56:41Z",
+    "checked_at": "2026-12-01T11:41:27Z",
     "region": "United States",
     "refresh": "15-minute scheduled scan; GitHub queue and publisher delays apply.",
     "model": "Transparent heuristic signals inspired by Dalio; not a Bridgewater model or official cycle call.",
@@ -8,7 +8,7 @@
     "analysis": "Headline-matched mechanism templates, not full-article reading, AI reporting or verified causal effects."
   },
   "macro": {
-    "checked_at": "2026-11-30T22:56:41Z",
+    "checked_at": "2026-12-01T11:41:27Z",
     "stale": false,
     "failures": [],
     "indicators": [
@@ -123,14 +123,14 @@
   },
   "news": [
     {
-      "title": "Trump family’s crypto venture under pressure after main token loses over half its value",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-token-value",
-      "published_at": "2026-11-30T16:49:18Z",
-      "source_id": "guardian_us_policy",
-      "publisher": "The Guardian US Politics",
+      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+      "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T09:43:07Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
       "source_kind": "Publisher headline",
       "topics": [
-        "crypto"
+        "inflation"
       ],
       "cached": false,
       "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
@@ -140,10 +140,39 @@
       },
       "related_reports": [
         {
-          "title": "Trump family’s crypto venture under pressure after main token loses over half its value",
-          "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-token-value",
-          "publisher": "The Guardian US Politics",
-          "published_at": "2026-11-30T16:49:18Z"
+          "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+          "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-01T09:43:07Z"
+        }
+      ]
+    },
+    {
+      "title": "Piero Cipollone: Interview with The Banker",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "published_at": "2026-12-01T08:00:00Z",
+      "source_id": "ecb",
+      "publisher": "European Central Bank",
+      "source_kind": "Primary institutional release",
+      "topics": [],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "No clear macro impact",
+        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
+      },
+      "related_reports": [
+        {
+          "title": "Piero Cipollone: Interview with The Banker",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+          "publisher": "European Central Bank",
+          "published_at": "2026-12-01T08:00:00Z"
+        },
+        {
+          "title": "Piero Cipollone: Interview with The Asian Banker",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+          "publisher": "European Central Bank",
+          "published_at": "2026-11-30T10:00:00Z"
         }
       ]
     },
@@ -266,29 +295,6 @@
           "url": "https://www.theguardian.com/commentisfree/2026/nov/30/democrats-energy-prices-climate-crisis",
           "publisher": "The Guardian US Politics",
           "published_at": "2026-11-30T11:00:59Z"
-        }
-      ]
-    },
-    {
-      "title": "Piero Cipollone: Interview with The Asian Banker",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-      "published_at": "2026-11-30T10:00:00Z",
-      "source_id": "ecb",
-      "publisher": "European Central Bank",
-      "source_kind": "Primary institutional release",
-      "topics": [],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "No clear macro impact",
-        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
-      },
-      "related_reports": [
-        {
-          "title": "Piero Cipollone: Interview with The Asian Banker",
-          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-          "publisher": "European Central Bank",
-          "published_at": "2026-11-30T10:00:00Z"
         }
       ]
     },
@@ -715,31 +721,6 @@
           "published_at": "2026-11-18T09:00:00Z"
         }
       ]
-    },
-    {
-      "title": "Philip R. Lane: The practice and science of monetary policy communication: the ECB experience",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261117~7f5d3b1a0e.en.pdf",
-      "published_at": "2026-11-17T18:30:00Z",
-      "source_id": "ecb",
-      "publisher": "European Central Bank",
-      "source_kind": "Primary institutional release",
-      "topics": [
-        "policy"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Philip R. Lane: The practice and science of monetary policy communication: the ECB experience",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261117~7f5d3b1a0e.en.pdf",
-          "publisher": "European Central Bank",
-          "published_at": "2026-11-17T18:30:00Z"
-        }
-      ]
     }
   ],
   "feed_health": [
@@ -747,47 +728,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-11-30T22:56:41Z",
+      "checked_at": "2026-12-01T11:41:27Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T22:56:41Z",
+      "last_success": "2026-12-01T11:41:27Z",
       "matched": 0
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-11-30T22:56:41Z",
+      "checked_at": "2026-12-01T11:41:27Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T22:56:41Z",
+      "last_success": "2026-12-01T11:41:27Z",
       "matched": 9
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-11-30T22:56:41Z",
+      "checked_at": "2026-12-01T11:41:27Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T22:56:41Z",
-      "matched": 5
+      "last_success": "2026-12-01T11:41:27Z",
+      "matched": 6
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-11-30T22:56:41Z",
+      "checked_at": "2026-12-01T11:41:27Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T22:56:41Z",
+      "last_success": "2026-12-01T11:41:27Z",
       "matched": 6
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-11-30T22:56:41Z",
+      "checked_at": "2026-12-01T11:41:27Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -797,40 +778,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-11-30T22:56:41Z",
+      "checked_at": "2026-12-01T11:41:27Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T22:56:41Z",
+      "last_success": "2026-12-01T11:41:27Z",
       "matched": 1
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-11-30T22:56:41Z",
+      "checked_at": "2026-12-01T11:41:27Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T22:56:41Z",
+      "last_success": "2026-12-01T11:41:27Z",
       "matched": 3
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-11-30T22:56:41Z",
+      "checked_at": "2026-12-01T11:41:27Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T22:56:41Z",
-      "matched": 2
+      "last_success": "2026-12-01T11:41:27Z",
+      "matched": 1
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-11-30T22:56:41Z",
+      "checked_at": "2026-12-01T11:41:27Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-11-30T22:56:41Z",
+      "last_success": "2026-12-01T11:41:27Z",
       "matched": 0
     }
   ],

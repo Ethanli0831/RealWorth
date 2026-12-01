@@ -1,10 +1,10 @@
 {
   "meta": {
-    "checked_at": "2026-11-30T16:06:11Z",
-    "scan_started_at": "2026-11-30T15:59:55Z",
+    "checked_at": "2026-12-01T07:21:07Z",
+    "scan_started_at": "2026-12-01T07:12:00Z",
     "provider_requested": "local",
     "article_reads": 10,
-    "ai_interpretations": 7,
+    "ai_interpretations": 4,
     "new_interpretations": 0,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
@@ -19,12 +19,24 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "publisher": "European Central Bank",
+      "published_at": "2026-11-27T14:00:00Z",
+      "historical": null,
+      "read_at": "2026-12-01T07:12:02Z",
+      "body_sha256": "c1d2b9c96e7a44398611125f6e1b320afe5b4b9d7826eee3328cdb50ea7b631f",
+      "body_characters": 7169,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
       "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
       "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
       "publisher": "The Guardian Business",
       "published_at": "2026-11-26T12:00:22Z",
       "historical": null,
-      "read_at": "2026-11-30T15:59:05Z",
+      "read_at": "2026-12-01T07:11:15Z",
       "body_sha256": "f719bfda9fd4f744723580f46aea4afbab3d4e333d79732f7409dc20c634ac9f",
       "body_characters": 6974,
       "model_context_characters": 4500,
@@ -60,120 +72,38 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-      "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-      "publisher": "BBC Business",
-      "published_at": "2026-11-26T19:55:58Z",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-token-value",
+      "title": "Trump family’s crypto venture under pressure after main token loses over half its value",
+      "publisher": "The Guardian US Politics",
+      "published_at": "2026-11-30T16:49:18Z",
       "historical": null,
-      "read_at": "2026-11-30T15:59:06Z",
-      "body_sha256": "08bb33c3ec446bc98ef8dc7155a181d45435518177ba0b0bc6fa3febb7c3cef4",
-      "body_characters": 4541,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Trump announces new tariffs but the announcement is more about legal underpinning than a fundamental change in trade policy.",
-        "evidence_ids": [
-          "E1",
-          "E5"
-        ],
-        "chain": [
-          "reported_event: Trump announces new tariffs",
-          "financial_channel: If the tariffs are seen as less of a threat, risk appetite may increase",
-          "asset_hypothesis: If risk appetite increases, gold may be seen as less of a safe haven"
-        ],
-        "gold": {
-          "direction": "down",
-          "condition": "If the tariffs are seen as less of a threat, risk appetite may increase, reducing demand for gold as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite increases, Bitcoin may also see some gains as an alternative to traditional assets, but if the tariffs are seen as less impactful, Bitcoin may underperform."
-        },
-        "uncertainty": "If the tariffs are indeed seen as a significant threat, risk appetite could decrease, leading to an increase in gold and Bitcoin demand."
-      },
-      "evidence": {
-        "E1": "The Chinese rate of 20% is the truce rate from last year's",
-        "E5": "There was none of last April's fanfare, the Rose Garden reveal, the"
-      },
-      "analyzed_at": "2026-11-27T15:35:01Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-      "publisher": "European Central Bank",
-      "published_at": "2026-11-25T17:30:00Z",
-      "historical": null,
-      "read_at": "2026-11-30T15:59:57Z",
-      "body_sha256": "9ec7b3c11538fd00fcdc3ebcd5197841460188bcee22d901e72e6610fe6b80f1",
-      "body_characters": 2270,
-      "model_context_characters": 2270,
-      "status": "Unavailable: AI reported event does not match the article topic"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
-      "title": "UK food inflation could hit 5% next year, Bank of England says",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-11-25T19:25:57Z",
-      "historical": null,
-      "read_at": "2026-11-30T15:59:07Z",
-      "body_sha256": "23756bd95f03e9892dd30204f6dbd3d0c914980e941d23a4007b69a89b70b307",
-      "body_characters": 3938,
-      "model_context_characters": 3938,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The Bank of England expects UK food price inflation to reach 5% next year due to cost pressures and energy price cap hikes.",
-        "evidence_ids": [
-          "E6",
-          "E8"
-        ],
-        "chain": [
-          "reported_event: Bank of England inflation forecast",
-          "financial_channel: If food prices rise, risk appetite may decrease",
-          "asset_hypothesis: If risk appetite decreases, gold may see an up direction"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If risk appetite decreases due to higher food prices, investors may seek gold as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, Bitcoin may underperform traditional safe-havens like gold."
-        },
-        "uncertainty": "If energy prices stabilize, the impact on food prices may be mitigated, reducing inflationary pressures."
-      },
-      "evidence": {
-        "E6": "Food price inflation in the UK could hit 5% next year, the",
-        "E8": "But she said the Bank expected food price inflation to rise sharply"
-      },
-      "analyzed_at": "2026-11-29T13:49:10Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+      "read_at": "2026-12-01T07:17:10Z",
+      "body_sha256": "bd8c7c4130fa8e0deecdb0824bf382eacfa02320cdb2ddca6599f493b6564463",
+      "body_characters": 3523,
+      "model_context_characters": 3523,
+      "status": "Unavailable: AI numerical statements require exact cited source support"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
       "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
       "publisher": "BBC Business",
-      "published_at": "2026-11-30T09:13:09Z",
+      "published_at": "2026-11-30T15:11:54Z",
       "historical": null,
-      "read_at": "2026-11-30T16:02:46Z",
+      "read_at": "2026-12-01T07:21:07Z",
       "body_sha256": "95acbafc6cf3d5940a83117c98fe7c26047a9a3f197b57c5ba1a6434b7959b85",
       "body_characters": 6104,
       "model_context_characters": 4500,
-      "status": "Unavailable: AI chain contains no financial transmission mechanism"
+      "status": "Public body read; queued for AI"
     },
     {
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "publisher": "European Central Bank",
-      "published_at": "2026-11-27T14:00:00Z",
+      "published_at": "2026-11-30T14:30:00Z",
       "historical": null,
-      "read_at": "2026-11-30T16:06:11Z",
-      "body_sha256": "c1d2b9c96e7a44398611125f6e1b320afe5b4b9d7826eee3328cdb50ea7b631f",
-      "body_characters": 7169,
+      "read_at": "2026-12-01T07:21:07Z",
+      "body_sha256": "1b11ca3f2a5259b4984b9e5c2153f4656ecd68b6317fcfa7f92c641a58bedd22",
+      "body_characters": 11272,
       "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
     },
@@ -260,6 +190,30 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
+      "url": "https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech",
+      "title": "A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-11-26T10:00:52Z",
+      "historical": null,
+      "read_at": "2026-12-01T07:21:07Z",
+      "body_sha256": "c160b5832c94a6958b395e982e5eec1ab0c6930ac829c2aa813b9eb7462ac2a2",
+      "body_characters": 5308,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/democrats-energy-prices-climate-crisis",
+      "title": "A simple way Democrats can ease energy prices – and fight the climate crisis | Aaron Regunberg",
+      "publisher": "The Guardian US Politics",
+      "published_at": "2026-11-30T11:00:59Z",
+      "historical": null,
+      "read_at": "2026-12-01T07:21:07Z",
+      "body_sha256": "d870b3c17188b46f0d5755fe16199e59d9c5a199552dfd426c18265d938c1aac",
+      "body_characters": 5381,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
       "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
       "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
       "publisher": "BBC Business",
@@ -296,47 +250,6 @@
         "E6": "Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it"
       },
       "analyzed_at": "2026-11-29T21:57:05Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-      "title": "ECB Consumer Expectations Survey results – October 2026",
-      "publisher": "European Central Bank",
-      "published_at": "2026-11-27T09:00:00Z",
-      "historical": null,
-      "read_at": "2026-11-29T13:41:35Z",
-      "body_sha256": "d62fad4a72b5d87b7ea0c48cadd2614199bbb8268b557ddcf5d6b167a2d71c85",
-      "body_characters": 4156,
-      "model_context_characters": 4156,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The ECB's October Consumer Expectations Survey showed higher inflation and spending expectations, with bottom income quintile respondents reporting higher inflation perceptions.",
-        "evidence_ids": [
-          "E1",
-          "E3"
-        ],
-        "chain": [
-          "reported_event: Inflation and spending expectations rose",
-          "financial_channel: If inflation expectations rise, gold demand may increase",
-          "asset_hypothesis: If spending expectations rise, Bitcoin may be seen as a better store of value"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If inflation expectations rise, gold demand may increase due to its traditional role as a hedge against inflation."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If spending expectations rise, Bitcoin may be seen as a better store of value, but overall risk appetite is mixed."
-        },
-        "uncertainty": "If the economy improves, spending and inflation expectations may fall, reducing demand for both gold and Bitcoin."
-      },
-      "evidence": {
-        "E1": "In October the median rate of perceived inflation over the previous 12",
-        "E3": "As observed in previous months, households in the bottom income quintile expected"
-      },
-      "analyzed_at": "2026-11-27T15:32:29Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-12-01T11:41:33Z",
-    "source_checked_at": "2026-12-01T11:41:27Z",
+    "built_at": "2026-12-02T09:30:55Z",
+    "source_checked_at": "2026-12-02T09:30:51Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -10,9 +10,35 @@
     "disclosure": "Risk chains are transparent scenarios, not verified causal effects, probability forecasts or AI price targets. No warnings are backdated.",
     "feeds_fetched": 8,
     "feeds_total": 9,
-    "ledger_records": 140
+    "ledger_records": 143
   },
   "events": [
+    {
+      "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
+      "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-02T00:50:46Z",
+      "categories": [
+        "ai_regulation"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "SPY"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "073e61143258c3857d8834a6",
+      "first_observed_at": "2026-12-02T09:30:55Z",
+      "digest": "17d92c91dc88ea13c772ceb69c1067b2c08058c57d2e16aa2f06d9f15e1014c3"
+    },
     {
       "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
@@ -41,35 +67,6 @@
       "digest": "8b4cc9d8fff9e1d3eb2f456409e3d0c67fdf465e993a027ccf164fe1183e6250"
     },
     {
-      "title": "A simple way Democrats can ease energy prices – and fight the climate crisis | Aaron Regunberg",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/democrats-energy-prices-climate-crisis",
-      "publisher": "The Guardian US Politics",
-      "published_at": "2026-11-30T11:00:59Z",
-      "categories": [
-        "elections",
-        "energy"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "a091f80e471e0dc8fb7fafae304f27d2bcc870511d7777186742d4e909a08837",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "bbb6c6e64f227c77a910fab4",
-      "first_observed_at": "2026-11-30T22:56:46Z",
-      "digest": "c3e21b10d01d5c604ac94f2ac8a34cbddfeea553da407fd42335137c4a215bb2"
-    },
-    {
       "title": "‘It’s not helping’: calls for guardrails and regulations as AI use rises at US retailers",
       "url": "https://www.theguardian.com/us-news/2026/nov/27/ai-retailer-consumer-guardrails",
       "publisher": "The Guardian Business",
@@ -96,60 +93,6 @@
       "digest": "5745033c51f91cf20a578470da9ce7d2854b8b61573fac0d17cab026779634f7"
     },
     {
-      "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-      "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC Business",
-      "published_at": "2026-11-26T19:55:58Z",
-      "categories": [
-        "trade"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "3dd28088d5cd9fa6c2ddfd743c9cf5ec4b68eb099ba50df689f0464ff2d9c3bc",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "534b4c275de7c2b0ebf7849b",
-      "first_observed_at": "2026-11-26T21:59:01Z",
-      "digest": "6e26805e2660389ab10cc39936d97843ce860a873c8fb9e2dc21861d39c1e2cc"
-    },
-    {
-      "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
-      "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-11-26T12:00:22Z",
-      "categories": [
-        "trade"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Proposal or possibility reported; not enacted law",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "3dd28088d5cd9fa6c2ddfd743c9cf5ec4b68eb099ba50df689f0464ff2d9c3bc",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "643a903adec640835c835c24",
-      "first_observed_at": "2026-11-26T21:59:01Z",
-      "digest": "6345222e8a0b358088c9749b71f07178b13e645af3e3a81caaefa50f12293874"
-    },
-    {
       "title": "A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
       "url": "https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech",
       "publisher": "The Guardian Technology",
@@ -174,63 +117,6 @@
       "id": "843923e6ed52bc59e2b173d7",
       "first_observed_at": "2026-11-26T12:50:46Z",
       "digest": "7c1905c3830165fb97e09797be7f85ed2a7e66500de85b12c894400124b846c0"
-    },
-    {
-      "title": "AI demand will push up interest rates around the world, IMF head warns",
-      "url": "https://www.theguardian.com/world/2026/nov/19/imf-head-warns-ai-demand-push-up-interest-rates-apec",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-11-19T15:15:14Z",
-      "categories": [
-        "ai_economics",
-        "rates"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "5fee3fe9d46796a58c47825ce767e0ee0f5f351057c2046194672c86140a1ad2",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "313c6456fcdb13e27c3954a3",
-      "first_observed_at": "2026-11-19T21:23:51Z",
-      "digest": "ff6861cd0ad58c6a645030e5f8eda9298fcb61193d5bb407f1e7a0504fff9d84"
-    },
-    {
-      "title": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
-      "publisher": "European Central Bank",
-      "published_at": "2026-11-18T09:00:00Z",
-      "categories": [
-        "credit"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "f5f4760772f0c35a2d196bc569fef97edf52a7a0b595417ecebf49d00ed89304",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "c007a848b85ed60218c49245",
-      "first_observed_at": "2026-11-18T16:32:20Z",
-      "digest": "c8a23326c0cd7d5b400491eace2df6f5f9aff0c393056c0a38fb8e516bfd93c6"
     },
     {
       "title": "Scheduled FOMC meeting final day",
@@ -261,10 +147,38 @@
       "digest": "479566df9a598e96ffb6d33a3fbe0615df7107cfdb112f53aa6a8b7530b121f0"
     },
     {
+      "title": "ECB publishes new digital euro progress report",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-02T09:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY",
+        "TLT"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "9f9ac67b8c5fcfe6cb2ebbf7",
+      "first_observed_at": "2026-12-02T09:30:55Z",
+      "digest": "fe299fbfa17dda57de80aeca9a752004754310d312cf55f2629785712e465f3c"
+    },
+    {
       "title": "Below-inflation public sector pay would be a 'disgrace', union says",
       "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC Business",
-      "published_at": "2026-12-01T09:43:07Z",
+      "published_at": "2026-12-01T16:46:54Z",
       "categories": [
         "rates"
       ],
@@ -284,9 +198,9 @@
       "framework_version": "event-risk-v1",
       "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
       "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "b2dafae8d96e4b23942ddabe",
-      "first_observed_at": "2026-12-01T11:41:33Z",
-      "digest": "7db61f588ef182376723383d0811ceb69f3e4c74642a8605aebc39f98a0d7416"
+      "id": "3f429f81bef2a654f2f7d1ff",
+      "first_observed_at": "2026-12-02T09:30:55Z",
+      "digest": "a2c723fda148de541756d1911e965b4992537b2630aab5390dd53e96f63f71ad"
     },
     {
       "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
@@ -429,34 +343,6 @@
       "digest": "d551ce5a8562257538060b4ab81fd4effe27c22cd2fffd96fc1831b858bdf4c4"
     },
     {
-      "title": "UK food inflation could hit 5% next year, Bank of England says",
-      "url": "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-11-25T19:25:57Z",
-      "categories": [
-        "rates"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Proposal or possibility reported; not enacted law",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "bbb9f45b1be6f5c1a0cc8b24",
-      "first_observed_at": "2026-11-26T03:13:42Z",
-      "digest": "cead89556204b889b09461a39901199cc88a4ec59940c2e88054586cbd03f49c"
-    },
-    {
       "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
       "publisher": "European Central Bank",
@@ -483,34 +369,6 @@
       "id": "1a489d2b9891596528ae4aac",
       "first_observed_at": "2026-11-25T20:41:50Z",
       "digest": "49fe003ccd6169f9c9df9f3dcc84c87318fc061d7a9d75e0436e2edca385cd7b"
-    },
-    {
-      "title": "US inflation hits highest since May after prices climb 3.8% over the last year",
-      "url": "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-11-25T15:46:15Z",
-      "categories": [
-        "rates"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Proposal or possibility reported; not enacted law",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "2615ddd948d2ab8bff7a6d56",
-      "first_observed_at": "2026-11-25T20:41:50Z",
-      "digest": "7a569d62b364ce8d13ad14d2c9d0fd12660c59561348bb496fd2e480df928e68"
     },
     {
       "title": "Philip R. Lane: Climate change and monetary policy",
@@ -567,34 +425,6 @@
       "id": "94dad8763baef9bc5c15a5fe",
       "first_observed_at": "2026-11-23T11:09:07Z",
       "digest": "f44460ae1d2b3e6cd9a777d2cd6139a92a5031a5a0830cdbda3568988fbb6e7f"
-    },
-    {
-      "title": "‘Once installed, there’s no getting rid of it’: what Falklands oil plans mean for its seals, whales and penguins",
-      "url": "https://www.theguardian.com/global-development/2026/nov/23/falkland-islands-argentina-sea-lion-oil-environment-sovereignty-wildlife-pollution",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-11-23T06:00:49Z",
-      "categories": [
-        "energy"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "7b21c27ec919e0e1897e881c",
-      "first_observed_at": "2026-11-23T22:44:04Z",
-      "digest": "d05169c7d5b9bec2e9370c9fb5dc3ea31cc18a7f0f84cb81f55f0fe368ced7cf"
     }
   ],
   "categories": [
@@ -619,7 +449,7 @@
         "Separate campaign promises, introduced bills, enacted law and effective dates.",
         "Check company exposures rather than treating a party as an automatic buy/sell signal."
       ],
-      "event_count": 2,
+      "event_count": 1,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -642,7 +472,7 @@
         "Check whether it concerns model use, chip exports, electricity costs or construction.",
         "Verify effective dates and company guidance; do not infer a global ban."
       ],
-      "event_count": 1,
+      "event_count": 2,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -665,7 +495,7 @@
         "Check utilization, order cancellations, financing and customer concentration.",
         "Distinguish a lower share valuation from cash automatically moving to another country."
       ],
-      "event_count": 2,
+      "event_count": 1,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -689,8 +519,8 @@
         "Map supplier revenue by customer and destination.",
         "Review retaliation, substitution and currency exposure."
       ],
-      "event_count": 2,
-      "coverage": "Limited selected-headline coverage"
+      "event_count": 0,
+      "coverage": "No matching evidence in selected feeds; risk not ruled out"
     },
     {
       "id": "rates",
@@ -714,7 +544,7 @@
         "Check real yields, dollar funding and the policy response.",
         "Separate a growth shock from an inflation shock."
       ],
-      "event_count": 10,
+      "event_count": 8,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -739,8 +569,8 @@
         "Separate an isolated borrower from systemic funding stress.",
         "Inspect policy support, liquidity and currency denomination."
       ],
-      "event_count": 1,
-      "coverage": "Limited selected-headline coverage"
+      "event_count": 0,
+      "coverage": "No matching evidence in selected feeds; risk not ruled out"
     },
     {
       "id": "energy",
@@ -764,7 +594,7 @@
         "Distinguish announcements from operating supply.",
         "Review power prices, water, transmission and customer location."
       ],
-      "event_count": 5,
+      "event_count": 3,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -1041,8 +871,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-12-01T11:41:33Z",
-      "attempted_at": "2026-12-01T11:41:33Z",
+      "last_success": "2026-12-02T09:30:55Z",
+      "attempted_at": "2026-12-02T09:30:55Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1332,7 +1162,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-12-01T11:41:33Z",
+      "attempted_at": "2026-12-02T09:30:55Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1344,47 +1174,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-01T11:41:27Z",
+      "checked_at": "2026-12-02T09:30:51Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-01T11:41:27Z",
+      "last_success": "2026-12-02T09:30:51Z",
       "matched": 0
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-01T11:41:27Z",
+      "checked_at": "2026-12-02T09:30:51Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-01T11:41:27Z",
+      "last_success": "2026-12-02T09:30:51Z",
       "matched": 9
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-01T11:41:27Z",
+      "checked_at": "2026-12-02T09:30:51Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-01T11:41:27Z",
-      "matched": 6
+      "last_success": "2026-12-02T09:30:51Z",
+      "matched": 4
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-01T11:41:27Z",
+      "checked_at": "2026-12-02T09:30:51Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-01T11:41:27Z",
-      "matched": 6
+      "last_success": "2026-12-02T09:30:51Z",
+      "matched": 2
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-01T11:41:27Z",
+      "checked_at": "2026-12-02T09:30:51Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1394,40 +1224,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-01T11:41:27Z",
+      "checked_at": "2026-12-02T09:30:51Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-01T11:41:27Z",
+      "last_success": "2026-12-02T09:30:51Z",
       "matched": 1
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-01T11:41:27Z",
+      "checked_at": "2026-12-02T09:30:51Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-01T11:41:27Z",
-      "matched": 3
+      "last_success": "2026-12-02T09:30:51Z",
+      "matched": 2
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-01T11:41:27Z",
+      "checked_at": "2026-12-02T09:30:51Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-01T11:41:27Z",
-      "matched": 1
+      "last_success": "2026-12-02T09:30:51Z",
+      "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-01T11:41:27Z",
+      "checked_at": "2026-12-02T09:30:51Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-01T11:41:27Z",
+      "last_success": "2026-12-02T09:30:51Z",
       "matched": 0
     }
   ],

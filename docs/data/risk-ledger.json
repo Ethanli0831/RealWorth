@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-01T11:41:33Z",
-    "record_count": 140,
+    "updated_at": "2026-12-02T09:30:55Z",
+    "record_count": 143,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -4074,6 +4074,94 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "7db61f588ef182376723383d0811ceb69f3e4c74642a8605aebc39f98a0d7416"
+    },
+    {
+      "id": "9f9ac67b8c5fcfe6cb2ebbf7",
+      "first_observed_at": "2026-12-02T09:30:55Z",
+      "snapshot": {
+        "title": "ECB publishes new digital euro progress report",
+        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+        "publisher": "European Central Bank",
+        "published_at": "2026-12-02T09:00:00Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "fe299fbfa17dda57de80aeca9a752004754310d312cf55f2629785712e465f3c"
+    },
+    {
+      "id": "073e61143258c3857d8834a6",
+      "first_observed_at": "2026-12-02T09:30:55Z",
+      "snapshot": {
+        "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
+        "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-02T00:50:46Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "17d92c91dc88ea13c772ceb69c1067b2c08058c57d2e16aa2f06d9f15e1014c3"
+    },
+    {
+      "id": "3f429f81bef2a654f2f7d1ff",
+      "first_observed_at": "2026-12-02T09:30:55Z",
+      "snapshot": {
+        "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+        "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-01T16:46:54Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Proposal or possibility reported; not enacted law",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "a2c723fda148de541756d1911e965b4992537b2630aab5390dd53e96f63f71ad"
     }
   ]
 }

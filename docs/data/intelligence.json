@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checked_at": "2026-12-02T04:58:05Z",
-    "scan_started_at": "2026-12-02T04:53:09Z",
+    "checked_at": "2026-12-03T05:32:40Z",
+    "scan_started_at": "2026-12-03T05:29:33Z",
     "provider_requested": "local",
     "article_reads": 10,
     "ai_interpretations": 6,
@@ -19,6 +19,88 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "title": "ECB publishes new digital euro progress report",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-02T09:00:00Z",
+      "historical": null,
+      "read_at": "2026-12-03T05:29:36Z",
+      "body_sha256": "82ec14b1ca02752bb598d85fc1220ef2d7eef0700ca2c6e2f8043fa94975903a",
+      "body_characters": 2483,
+      "model_context_characters": 2483,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "The ECB published the first progress report on the digital euro project, focusing on technical advancements and stakeholder engagement.",
+        "evidence_ids": [
+          "E2",
+          "E3"
+        ],
+        "chain": [
+          "reported_event: ECB publishes progress report",
+          "financial_channel: If the digital euro is launched, it could affect liquidity and risk appetite.",
+          "asset_hypothesis: If the digital euro is widely adopted, it could reduce demand for gold."
+        ],
+        "gold": {
+          "direction": "down",
+          "condition": "If the digital euro is launched and widely adopted, it could reduce demand for gold as a store of value."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If the digital euro is launched, it could shift some risk appetite away from Bitcoin but also increase overall liquidity."
+        },
+        "uncertainty": "If the digital euro project is delayed or fails, it could have no impact on gold or Bitcoin."
+      },
+      "evidence": {
+        "E2": "The European Central Bank (ECB) has published the first progress report on",
+        "E3": "During the reporting period from 1 November 2025 to 31 October 2026,"
+      },
+      "analyzed_at": "2026-12-03T05:31:05Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+      "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-02T00:50:46Z",
+      "historical": null,
+      "read_at": "2026-12-03T05:31:05Z",
+      "body_sha256": "8a85a3f1e9c50ee970f33c953554d2b9d18dcc0c40760d63dbe38c2bdbbb4a8d",
+      "body_characters": 7111,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "US export controls on advanced semiconductors have led to alleged diversion of Nvidia chips to China, impacting global stock markets.",
+        "evidence_ids": [
+          "E1",
+          "E6"
+        ],
+        "chain": [
+          "reported_event: US export controls on advanced semiconductors",
+          "financial_channel: If supply constraints increase, gold may rise as a hedge.",
+          "asset_hypothesis: If China's AI advancement is hindered, alternative hedge channels may be sought."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If supply constraints increase, gold may rise as a hedge."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If China's AI advancement is hindered, Bitcoin may be seen as an alternative hedge, but liquidity and risk appetite are mixed."
+        },
+        "uncertainty": "If the US export controls are effectively enforced, the diversion of Nvidia chips to China may be curtailed."
+      },
+      "evidence": {
+        "E1": "Ever since the Biden administration imposed sweeping export controls on advanced semiconductors",
+        "E6": "Allegations Nvidia’s chips have been continually diverted to China have rocked the"
+      },
+      "analyzed_at": "2026-12-03T05:32:39Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
       "title": "Below-inflation public sector pay would be a 'disgrace', union says",
       "publisher": "BBC Business",
@@ -28,7 +110,7 @@
       "body_sha256": "43b59e35f6cbf172643988af85d4a2bb7d9abab5df4720bbe5cb849687ab1df1",
       "body_characters": 4052,
       "model_context_characters": 4052,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "UK unions protest against below-inflation public sector pay increases amid cost-of-living crisis.",
         "evidence_ids": [
@@ -60,6 +142,59 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-token-value",
+      "title": "Trump family’s crypto venture under pressure after main token loses over half its value",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-11-30T16:49:18Z",
+      "historical": null,
+      "read_at": "2026-12-03T05:32:39Z",
+      "body_sha256": "bd8c7c4130fa8e0deecdb0824bf382eacfa02320cdb2ddca6599f493b6564463",
+      "body_characters": 3523,
+      "model_context_characters": 3523,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
+      "publisher": "ScienceDaily Physics",
+      "published_at": "2026-11-27T09:52:24Z",
+      "historical": null,
+      "read_at": "2026-11-30T03:43:01Z",
+      "body_sha256": "00be6d73cc9ca29753b6e4c6d1052dd0e7c1f3daf8150ea3534f41577cc188e4",
+      "body_characters": 7495,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Researchers at Virginia Tech have developed a process to transform PVC into high-performance lubricants, addressing plastic waste and lubricant demand.",
+        "evidence_ids": [
+          "E8",
+          "E3"
+        ],
+        "chain": [
+          "reported_event: New chemical process developed",
+          "financial_channel: If supply of lubricants increases, demand may shift",
+          "asset_hypothesis: If PVC recycling improves, alternative materials may decrease"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global demand for lubricants continues to grow, gold may benefit as a hedge against inflation."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite increases due to new lubricant supply, Bitcoin may see inflows; otherwise, it may remain unclear."
+        },
+        "uncertainty": "If the process does not scale, the impact on lubricant supply and demand may be limited."
+      },
+      "evidence": {
+        "E8": "Researchers at Virginia Tech have developed a new chemical process that transforms",
+        "E3": "Meanwhile, global demand for lubricants continues to grow, and producing these materials"
+      },
+      "analyzed_at": "2026-11-30T03:45:23Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
       "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "publisher": "European Central Bank",
@@ -69,7 +204,7 @@
       "body_sha256": "1b11ca3f2a5259b4984b9e5c2153f4656ecd68b6317fcfa7f92c641a58bedd22",
       "body_characters": 11272,
       "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "Christine Lagarde discusses the ECB's monetary policy and the euro area's economic outlook, emphasizing the impact of industrial policy on growth and inflation.",
         "evidence_ids": [
@@ -101,14 +236,26 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/democrats-energy-prices-climate-crisis",
-      "title": "A simple way Democrats can ease energy prices – and fight the climate crisis | Aaron Regunberg",
-      "publisher": "The Guardian US Politics",
-      "published_at": "2026-11-30T11:00:59Z",
+      "url": "https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech",
+      "title": "A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-11-26T10:00:52Z",
       "historical": null,
-      "read_at": "2026-12-02T04:58:03Z",
-      "body_sha256": "d870b3c17188b46f0d5755fe16199e59d9c5a199552dfd426c18265d938c1aac",
-      "body_characters": 5381,
+      "read_at": "2026-12-03T05:32:39Z",
+      "body_sha256": "c160b5832c94a6958b395e982e5eec1ab0c6930ac829c2aa813b9eb7462ac2a2",
+      "body_characters": 5308,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+      "publisher": "BBC Business",
+      "published_at": "2026-11-30T15:11:54Z",
+      "historical": null,
+      "read_at": "2026-12-03T05:32:40Z",
+      "body_sha256": "95acbafc6cf3d5940a83117c98fe7c26047a9a3f197b57c5ba1a6434b7959b85",
+      "body_characters": 6104,
       "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
     },
@@ -154,163 +301,16 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-      "publisher": "ScienceDaily Physics",
-      "published_at": "2026-11-27T09:52:24Z",
-      "historical": null,
-      "read_at": "2026-11-30T03:43:01Z",
-      "body_sha256": "00be6d73cc9ca29753b6e4c6d1052dd0e7c1f3daf8150ea3534f41577cc188e4",
-      "body_characters": 7495,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Researchers at Virginia Tech have developed a process to transform PVC into high-performance lubricants, addressing plastic waste and lubricant demand.",
-        "evidence_ids": [
-          "E8",
-          "E3"
-        ],
-        "chain": [
-          "reported_event: New chemical process developed",
-          "financial_channel: If supply of lubricants increases, demand may shift",
-          "asset_hypothesis: If PVC recycling improves, alternative materials may decrease"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global demand for lubricants continues to grow, gold may benefit as a hedge against inflation."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite increases due to new lubricant supply, Bitcoin may see inflows; otherwise, it may remain unclear."
-        },
-        "uncertainty": "If the process does not scale, the impact on lubricant supply and demand may be limited."
-      },
-      "evidence": {
-        "E8": "Researchers at Virginia Tech have developed a new chemical process that transforms",
-        "E3": "Meanwhile, global demand for lubricants continues to grow, and producing these materials"
-      },
-      "analyzed_at": "2026-11-30T03:45:23Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech",
-      "title": "A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-11-26T10:00:52Z",
-      "historical": null,
-      "read_at": "2026-12-02T04:58:04Z",
-      "body_sha256": "c160b5832c94a6958b395e982e5eec1ab0c6930ac829c2aa813b9eb7462ac2a2",
-      "body_characters": 5308,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-      "publisher": "BBC Business",
-      "published_at": "2026-11-30T15:11:54Z",
-      "historical": null,
-      "read_at": "2026-12-02T04:58:04Z",
-      "body_sha256": "95acbafc6cf3d5940a83117c98fe7c26047a9a3f197b57c5ba1a6434b7959b85",
-      "body_characters": 6104,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
       "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
       "publisher": "European Central Bank",
       "published_at": "2026-11-27T14:00:00Z",
       "historical": null,
-      "read_at": "2026-12-02T04:58:05Z",
+      "read_at": "2026-12-03T05:32:40Z",
       "body_sha256": "c1d2b9c96e7a44398611125f6e1b320afe5b4b9d7826eee3328cdb50ea7b631f",
       "body_characters": 7169,
       "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
-      "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-11-26T12:00:22Z",
-      "historical": null,
-      "read_at": "2026-12-01T07:11:15Z",
-      "body_sha256": "f719bfda9fd4f744723580f46aea4afbab3d4e333d79732f7409dc20c634ac9f",
-      "body_characters": 6974,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "US proposes new tariffs on 14 trading partners, including China and EU, amid global backlash.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: US proposes new tariffs",
-          "financial_channel: If trade tensions escalate, risk appetite may decline",
-          "asset_hypothesis: If risk appetite declines, gold may see an up direction"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If trade tensions escalate, risk appetite may decline, leading to increased demand for gold as a safe-haven asset"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite declines, some investors may shift to traditional safe-havens like gold, but others may seek alternative-hedge channels"
-        },
-        "uncertainty": "If the US and China reach a new trade agreement before the tariffs take effect, the proposed tariffs may be rescinded."
-      },
-      "evidence": {
-        "E1": "It would face the highest capped rate of 20%, which in some",
-        "E2": "The Trump administration’s new tariff rates would be capped at lower ​levels"
-      },
-      "analyzed_at": "2026-11-27T23:44:16Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-      "publisher": "BBC Business",
-      "published_at": "2026-11-29T08:54:20Z",
-      "historical": null,
-      "read_at": "2026-11-29T21:54:19Z",
-      "body_sha256": "77c6aae666bc2d5d2bf389761e9f08b73c7915f7519d04cc56c2a19e9d25f178",
-      "body_characters": 3584,
-      "model_context_characters": 3584,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The IEA warns of potential higher energy prices due to a harsh winter in Europe amid the Iran war conflict.",
-        "evidence_ids": [
-          "E5",
-          "E6"
-        ],
-        "chain": [
-          "reported_event: harsh winter in Europe",
-          "financial_channel: If winter is harsh, demand for energy will increase",
-          "asset_hypothesis: If demand increases, energy prices will rise"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global energy prices rise, gold may be seen as a hedge against inflation."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If energy prices rise, risk appetite may decrease, but liquidity concerns could also increase, affecting Bitcoin's direction."
-        },
-        "uncertainty": "If the conflict in Iran is resolved, energy prices may not rise as much, reducing the need for a hedge."
-      },
-      "evidence": {
-        "E5": "The head of the International Energy Agency has warned \"even higher\" energy",
-        "E6": "Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it"
-      },
-      "analyzed_at": "2026-11-29T21:57:05Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     }
   ]
 }

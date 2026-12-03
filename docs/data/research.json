@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-02T09:30:51Z",
+    "checked_at": "2026-12-03T11:59:37Z",
     "region": "United States",
     "refresh": "15-minute scheduled scan; GitHub queue and publisher delays apply.",
     "model": "Transparent heuristic signals inspired by Dalio; not a Bridgewater model or official cycle call.",
@@ -8,7 +8,7 @@
     "analysis": "Headline-matched mechanism templates, not full-article reading, AI reporting or verified causal effects."
   },
   "macro": {
-    "checked_at": "2026-12-02T09:30:51Z",
+    "checked_at": "2026-12-03T11:59:37Z",
     "stale": false,
     "failures": [],
     "indicators": [
@@ -85,31 +85,31 @@
       {
         "id": "BAMLH0A0HYM2",
         "name": "US high-yield credit spread",
-        "value": 3.6,
+        "value": 3.51,
         "unit": "percentage points",
-        "period": "2026-11-30",
+        "period": "2026-12-01",
         "stale": false,
-        "change": 0.88,
+        "change": 0.79,
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
       },
       {
         "id": "DFII10",
         "name": "10-year Treasury real yield",
-        "value": 2.78,
+        "value": 2.88,
         "unit": "%",
-        "period": "2026-11-30",
+        "period": "2026-12-01",
         "stale": false,
-        "change": 0.71,
+        "change": 0.81,
         "source": "https://fred.stlouisfed.org/series/DFII10"
       },
       {
         "id": "T10Y3M",
         "name": "10-year minus 3-month Treasury yield",
-        "value": 0.61,
+        "value": 0.74,
         "unit": "percentage points",
-        "period": "2026-11-30",
+        "period": "2026-12-02",
         "stale": false,
-        "change": -0.15,
+        "change": 0.05,
         "source": "https://fred.stlouisfed.org/series/T10Y3M"
       }
     ],
@@ -122,6 +122,125 @@
     "outlook": "If growth keeps slowing while inflation rises, watch for a policy trade-off. If inflation eases without worsening credit or employment, a softer adjustment is more plausible. These are conditional scenarios, not probability forecasts."
   },
   "news": [
+    {
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T10:18:30Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "No clear macro impact",
+        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
+      },
+      "related_reports": [
+        {
+          "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+          "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-03T10:18:30Z"
+        }
+      ]
+    },
+    {
+      "title": "'I'm on a low income - this economy's like a bin fire'",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T06:39:10Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "No clear macro impact",
+        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
+      },
+      "related_reports": [
+        {
+          "title": "'I'm on a low income - this economy's like a bin fire'",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-03T06:39:10Z"
+        }
+      ]
+    },
+    {
+      "title": "The risks of selling your gold in 'Wild West' market",
+      "url": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T06:24:57Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "gold"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "The risks of selling your gold in 'Wild West' market",
+          "url": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-03T06:24:57Z"
+        }
+      ]
+    },
+    {
+      "title": "Decision on Rosebank oil field likely to be pushed into next year",
+      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-02T22:37:03Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "energy"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Decision on Rosebank oil field likely to be pushed into next year",
+          "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-02T22:37:03Z"
+        }
+      ]
+    },
+    {
+      "title": "Open second bank account in case of cyber shutdown, Britons told",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-02T14:48:03Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "No clear macro impact",
+        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
+      },
+      "related_reports": [
+        {
+          "title": "Open second bank account in case of cyber shutdown, Britons told",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-02T14:48:03Z"
+        }
+      ]
+    },
     {
       "title": "ECB publishes new digital euro progress report",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
@@ -227,56 +346,6 @@
       ]
     },
     {
-      "title": "Trump family’s crypto venture under pressure after main token loses over half its value",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-token-value",
-      "published_at": "2026-11-30T16:49:18Z",
-      "source_id": "guardian",
-      "publisher": "The Guardian Business",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "crypto"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Trump family’s crypto venture under pressure after main token loses over half its value",
-          "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-token-value",
-          "publisher": "The Guardian Business",
-          "published_at": "2026-11-30T16:49:18Z"
-        }
-      ]
-    },
-    {
-      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-30T15:11:54Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "energy"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-11-30T15:11:54Z"
-        }
-      ]
-    },
-    {
       "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
       "published_at": "2026-11-30T14:30:00Z",
@@ -302,31 +371,6 @@
       ]
     },
     {
-      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T08:54:20Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "energy"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-          "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-11-29T08:54:20Z"
-        }
-      ]
-    },
-    {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
       "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
       "published_at": "2026-11-27T14:00:00Z",
@@ -348,31 +392,6 @@
           "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
           "publisher": "European Central Bank",
           "published_at": "2026-11-27T14:00:00Z"
-        }
-      ]
-    },
-    {
-      "title": "‘It’s not helping’: calls for guardrails and regulations as AI use rises at US retailers",
-      "url": "https://www.theguardian.com/us-news/2026/nov/27/ai-retailer-consumer-guardrails",
-      "published_at": "2026-11-27T10:00:02Z",
-      "source_id": "guardian",
-      "publisher": "The Guardian Business",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "ai_regulation"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "‘It’s not helping’: calls for guardrails and regulations as AI use rises at US retailers",
-          "url": "https://www.theguardian.com/us-news/2026/nov/27/ai-retailer-consumer-guardrails",
-          "publisher": "The Guardian Business",
-          "published_at": "2026-11-27T10:00:02Z"
         }
       ]
     },
@@ -427,29 +446,6 @@
       ]
     },
     {
-      "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-      "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-27T00:58:49Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
-      "topics": [],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "No clear macro impact",
-        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
-      },
-      "related_reports": [
-        {
-          "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-          "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-11-27T00:58:49Z"
-        }
-      ]
-    },
-    {
       "title": "A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
       "url": "https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech",
       "published_at": "2026-11-26T10:00:52Z",
@@ -498,56 +494,6 @@
           "published_at": "2026-11-25T17:30:00Z"
         }
       ]
-    },
-    {
-      "title": "Philip R. Lane: Climate change and monetary policy",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
-      "published_at": "2026-11-23T14:30:00Z",
-      "source_id": "ecb",
-      "publisher": "European Central Bank",
-      "source_kind": "Primary institutional release",
-      "topics": [
-        "policy"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Philip R. Lane: Climate change and monetary policy",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
-          "publisher": "European Central Bank",
-          "published_at": "2026-11-23T14:30:00Z"
-        }
-      ]
-    },
-    {
-      "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-      "published_at": "2026-11-23T10:00:00Z",
-      "source_id": "ecb",
-      "publisher": "European Central Bank",
-      "source_kind": "Primary institutional release",
-      "topics": [
-        "policy"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-          "publisher": "European Central Bank",
-          "published_at": "2026-11-23T10:00:00Z"
-        }
-      ]
     }
   ],
   "feed_health": [
@@ -555,47 +501,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-02T09:30:51Z",
+      "checked_at": "2026-12-03T11:59:37Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-02T09:30:51Z",
+      "last_success": "2026-12-03T11:59:37Z",
       "matched": 0
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-02T09:30:51Z",
+      "checked_at": "2026-12-03T11:59:37Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-02T09:30:51Z",
-      "matched": 9
+      "last_success": "2026-12-03T11:59:37Z",
+      "matched": 7
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-02T09:30:51Z",
+      "checked_at": "2026-12-03T11:59:37Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-02T09:30:51Z",
-      "matched": 4
+      "last_success": "2026-12-03T11:59:37Z",
+      "matched": 7
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-02T09:30:51Z",
+      "checked_at": "2026-12-03T11:59:37Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-02T09:30:51Z",
-      "matched": 2
+      "last_success": "2026-12-03T11:59:37Z",
+      "matched": 0
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-02T09:30:51Z",
+      "checked_at": "2026-12-03T11:59:37Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -605,40 +551,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-02T09:30:51Z",
+      "checked_at": "2026-12-03T11:59:37Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-02T09:30:51Z",
+      "last_success": "2026-12-03T11:59:37Z",
       "matched": 1
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-02T09:30:51Z",
+      "checked_at": "2026-12-03T11:59:37Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-02T09:30:51Z",
+      "last_success": "2026-12-03T11:59:37Z",
       "matched": 2
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-02T09:30:51Z",
+      "checked_at": "2026-12-03T11:59:37Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-02T09:30:51Z",
+      "last_success": "2026-12-03T11:59:37Z",
       "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-02T09:30:51Z",
+      "checked_at": "2026-12-03T11:59:37Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-02T09:30:51Z",
+      "last_success": "2026-12-03T11:59:37Z",
       "matched": 0
     }
   ],

@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-04T06:27:05Z",
-    "scan_started_at": "2026-12-04T06:19:41Z",
+    "checked_at": "2026-12-04T15:20:09Z",
+    "scan_started_at": "2026-12-04T15:15:08Z",
     "provider_requested": "local",
-    "article_reads": 9,
-    "ai_interpretations": 6,
-    "new_interpretations": 1,
+    "article_reads": 5,
+    "ai_interpretations": 5,
+    "new_interpretations": 2,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,110 +19,127 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "title": "Decision on Rosebank oil field likely to be pushed into next year",
       "publisher": "BBC Business",
-      "published_at": "2026-12-01T09:43:07Z",
+      "published_at": "2026-12-02T22:37:03Z",
       "historical": null,
-      "read_at": "2026-12-04T06:16:29Z",
-      "body_sha256": "43b59e35f6cbf172643988af85d4a2bb7d9abab5df4720bbe5cb849687ab1df1",
-      "body_characters": 4052,
-      "model_context_characters": 4052,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "UK unions protest against below-inflation public sector pay increases amid cost-of-living crisis.",
-        "evidence_ids": [
-          "E1",
-          "E5"
-        ],
-        "chain": [
-          "reported_event: public sector pay protests",
-          "financial_channel: If real wages fall, risk appetite may decline",
-          "asset_hypothesis: If risk appetite declines, gold may rise"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If real wages fall, risk appetite may decline, leading to increased demand for gold as a safe-haven."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If risk appetite declines, Bitcoin may also see mixed reactions as it is not a traditional safe-haven."
-        },
-        "uncertainty": "If the government increases public sector pay, the need for safe-haven assets like gold and Bitcoin may decrease."
-      },
-      "evidence": {
-        "E1": "The union said in a statement that below-inflation pay increases \"will create",
-        "E5": "The leader of one of the UK's largest unions has accused the"
-      },
-      "analyzed_at": "2026-12-02T04:55:44Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "publisher": "European Central Bank",
-      "published_at": "2026-11-27T14:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-04T06:19:44Z",
-      "body_sha256": "c1d2b9c96e7a44398611125f6e1b320afe5b4b9d7826eee3328cdb50ea7b631f",
-      "body_characters": 7169,
+      "read_at": "2026-12-04T15:15:09Z",
+      "body_sha256": "e560921d5d6321577d9ef51234007855c40eddbc62f4881f2a3ed61646b569b5",
+      "body_characters": 5411,
       "model_context_characters": 4500,
-      "status": "Unavailable: AI reported event does not match the article topic"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-      "title": "ECB Consumer Expectations Survey results – October 2026",
-      "publisher": "European Central Bank",
-      "published_at": "2026-11-27T09:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-04T06:24:51Z",
-      "body_sha256": "d62fad4a72b5d87b7ea0c48cadd2614199bbb8268b557ddcf5d6b167a2d71c85",
-      "body_characters": 4156,
-      "model_context_characters": 4156,
       "status": "AI interpretation generated · not independently verified",
       "analysis": {
-        "summary": "ECB's October Consumer Expectations Survey showed higher inflation and spending expectations, with bottom income quintile reporting higher inflation perceptions.",
+        "summary": "The UK government is likely to delay a decision on the Rosebank oil field until 2027, according to insiders.",
         "evidence_ids": [
-          "E1",
-          "E3"
+          "E2",
+          "E7"
         ],
         "chain": [
-          "reported_event: Inflation and spending expectations rose",
-          "financial_channel: If inflation expectations rise, gold demand may increase",
-          "asset_hypothesis: If spending expectations rise, Bitcoin may see increased liquidity"
+          "reported_event: decision delay",
+          "financial_channel: If the decision is delayed, it may affect risk appetite.",
+          "asset_hypothesis: If the decision is delayed, it may impact oil and gas assets."
         ],
         "gold": {
           "direction": "up",
-          "condition": "If inflation expectations rise, gold demand may increase due to its safe-haven status."
+          "condition": "If the decision is delayed, it may increase uncertainty and demand for gold as a safe-haven."
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If spending expectations rise, Bitcoin may see increased liquidity, but mixed signals for risk appetite."
+          "condition": "If the decision is delayed, it may reduce risk appetite but also increase liquidity in other assets."
         },
-        "uncertainty": "If the conflict in the Middle East ends, inflation expectations may decrease, reducing gold's appeal."
+        "uncertainty": "If the government decides to approve the project sooner, it could reduce the delay and impact on risk appetite."
       },
       "evidence": {
-        "E1": "In October the median rate of perceived inflation over the previous 12",
-        "E3": "As observed in previous months, households in the bottom income quintile expected"
+        "E2": "A decision on the controversial Rosebank oil field is likely to be",
+        "E7": "But insiders have now told the BBC that Fahnbulleh has suggested privately"
       },
-      "analyzed_at": "2026-12-04T06:27:05Z",
+      "analyzed_at": "2026-12-04T15:17:50Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo?at_medium=RSS&at_campaign=rss",
-      "title": "The risks of selling your gold in 'Wild West' market",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-03T06:24:57Z",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "publisher": "European Central Bank",
+      "published_at": "2026-11-30T14:30:00Z",
       "historical": null,
-      "read_at": "2026-12-04T06:27:05Z",
-      "body_sha256": "ca9d21233ebb573f4f501ce06b49f3e45209ed4b1763d957a00536ea318a2374",
-      "body_characters": 5385,
+      "read_at": "2026-12-04T15:14:10Z",
+      "body_sha256": "1b11ca3f2a5259b4984b9e5c2153f4656ecd68b6317fcfa7f92c641a58bedd22",
+      "body_characters": 11272,
       "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Christine Lagarde discusses the ECB's monetary policy and the euro area's economic outlook, emphasizing the impact of industrial policy on growth and inflation.",
+        "evidence_ids": [
+          "E2",
+          "E3"
+        ],
+        "chain": [
+          "reported_event: Lagarde's ECB policy discussion",
+          "financial_channel: If inflationary pressures persist, it could affect monetary policy",
+          "asset_hypothesis: If industrial policy supports growth, it could mitigate inflation risks"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global economic uncertainties increase, investors may seek safety in gold."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite remains stable, Bitcoin may not see significant changes; otherwise, it could fluctuate."
+        },
+        "uncertainty": "If energy prices stabilize, the inflation outlook could improve, reducing pressure on monetary policy."
+      },
+      "evidence": {
+        "E2": "Turning to inflation, headline inflation increased to 4.0% in October, from 3.8%",
+        "E3": "This reflects continued increases in the annual rates for gas and electricity"
+      },
+      "analyzed_at": "2026-12-02T04:58:03Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-04T07:45:17Z",
+      "historical": null,
+      "read_at": "2026-12-04T15:17:50Z",
+      "body_sha256": "f4af65c65a4d624fd469af050b4951ab2fceb1d60733b6e60c35c724ca8b69a6",
+      "body_characters": 4848,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Bitcoin fell to a two-year low due to AI encryption concerns from tech firms.",
+        "evidence_ids": [
+          "E1",
+          "E7"
+        ],
+        "chain": [
+          "reported_event: Bitcoin hit a two-year low",
+          "financial_channel: If tech firms' concerns about AI encryption persist, risk appetite may decline.",
+          "asset_hypothesis: If tech firms' concerns about AI encryption persist, Bitcoin may be seen as less secure."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If inflationary pressures increase, gold may be seen as a hedge against uncertainty."
+        },
+        "bitcoin": {
+          "direction": "down",
+          "condition": "If tech firms' concerns about AI encryption persist, risk appetite may decline, leading to a decrease in Bitcoin's price."
+        },
+        "uncertainty": "If AI encryption concerns are resolved quickly, Bitcoin's price may recover."
+      },
+      "evidence": {
+        "E1": "Bitcoin has hit a two-year low due to concerns about the potential",
+        "E7": "The world's biggest cryptocurrency has fallen by more than 14% since Thursday"
+      },
+      "analyzed_at": "2026-12-04T15:20:09Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
@@ -202,100 +219,6 @@
         "E6": "Allegations Nvidia’s chips have been continually diverted to China have rocked the"
       },
       "analyzed_at": "2026-12-03T05:32:39Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-      "publisher": "ScienceDaily Physics",
-      "published_at": "2026-11-27T09:52:24Z",
-      "historical": null,
-      "read_at": "2026-11-30T03:43:01Z",
-      "body_sha256": "00be6d73cc9ca29753b6e4c6d1052dd0e7c1f3daf8150ea3534f41577cc188e4",
-      "body_characters": 7495,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Researchers at Virginia Tech have developed a process to transform PVC into high-performance lubricants, addressing plastic waste and lubricant demand.",
-        "evidence_ids": [
-          "E8",
-          "E3"
-        ],
-        "chain": [
-          "reported_event: New chemical process developed",
-          "financial_channel: If supply of lubricants increases, demand may shift",
-          "asset_hypothesis: If PVC recycling improves, alternative materials may decrease"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global demand for lubricants continues to grow, gold may benefit as a hedge against inflation."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite increases due to new lubricant supply, Bitcoin may see inflows; otherwise, it may remain unclear."
-        },
-        "uncertainty": "If the process does not scale, the impact on lubricant supply and demand may be limited."
-      },
-      "evidence": {
-        "E8": "Researchers at Virginia Tech have developed a new chemical process that transforms",
-        "E3": "Meanwhile, global demand for lubricants continues to grow, and producing these materials"
-      },
-      "analyzed_at": "2026-11-30T03:45:23Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-      "title": "Decision on Rosebank oil field likely to be pushed into next year",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-02T22:37:03Z",
-      "historical": null,
-      "read_at": "2026-12-04T06:27:05Z",
-      "body_sha256": "e560921d5d6321577d9ef51234007855c40eddbc62f4881f2a3ed61646b569b5",
-      "body_characters": 5411,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "publisher": "European Central Bank",
-      "published_at": "2026-11-30T14:30:00Z",
-      "historical": null,
-      "read_at": "2026-12-02T04:55:45Z",
-      "body_sha256": "1b11ca3f2a5259b4984b9e5c2153f4656ecd68b6317fcfa7f92c641a58bedd22",
-      "body_characters": 11272,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Christine Lagarde discusses the ECB's monetary policy and the euro area's economic outlook, emphasizing the impact of industrial policy on growth and inflation.",
-        "evidence_ids": [
-          "E2",
-          "E3"
-        ],
-        "chain": [
-          "reported_event: Lagarde's ECB policy discussion",
-          "financial_channel: If inflationary pressures persist, it could affect monetary policy",
-          "asset_hypothesis: If industrial policy supports growth, it could mitigate inflation risks"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global economic uncertainties increase, investors may seek safety in gold."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite remains stable, Bitcoin may not see significant changes; otherwise, it could fluctuate."
-        },
-        "uncertainty": "If energy prices stabilize, the inflation outlook could improve, reducing pressure on monetary policy."
-      },
-      "evidence": {
-        "E2": "Turning to inflation, headline inflation increased to 4.0% in October, from 3.8%",
-        "E3": "This reflects continued increases in the annual rates for gas and electricity"
-      },
-      "analyzed_at": "2026-12-02T04:58:03Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"

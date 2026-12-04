@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-04T13:57:52.052051+00:00",
+    "checked_at": "2026-12-04T23:33:24.049908+00:00",
     "refresh": "Every four hours requested; source publication and GitHub delays apply.",
     "scope": "Selected free public sources. Missing/paid sources are not substituted with estimates."
   },
@@ -17,7 +17,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-04T13:57:52.052051+00:00",
+      "last_success": "2026-12-04T23:33:24.049908+00:00",
       "history": [
         {
           "date": "2026-10-22",
@@ -169,12 +169,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "Deribit BTC-PERPETUAL only; 8-hour funding is not annualised. Positive funding is not a directional forecast.",
       "unit": "% / 8 hours",
-      "value": -0.031686,
+      "value": -0.027905,
       "period": "2026-12-04",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-04T13:57:52.052051+00:00",
+      "last_success": "2026-12-04T23:33:24.049908+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -334,7 +334,7 @@
         },
         {
           "date": "2026-12-04",
-          "value": -0.031686
+          "value": -0.027905
         }
       ],
       "percentile": null,
@@ -348,12 +348,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "USD notional can rise from price changes. One exchange does not measure all leverage.",
       "unit": "USD notional",
-      "value": 917612140.0,
+      "value": 936868490.0,
       "period": "2026-12-04",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-04T13:57:52.052051+00:00",
+      "last_success": "2026-12-04T23:33:24.049908+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -513,7 +513,7 @@
         },
         {
           "date": "2026-12-04",
-          "value": 917612140.0
+          "value": 936868490.0
         }
       ],
       "percentile": null,
@@ -532,7 +532,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-04T13:57:52.052051+00:00",
+      "last_success": "2026-12-04T23:33:24.049908+00:00",
       "history": [
         {
           "date": "2025-12-02",
@@ -2019,7 +2019,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-04T13:57:52.052051+00:00",
+      "last_success": "2026-12-04T23:33:24.049908+00:00",
       "history": [
         {
           "date": "2025-12-02",
@@ -3506,7 +3506,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-04T13:57:52.052051+00:00",
+      "last_success": "2026-12-04T23:33:24.049908+00:00",
       "history": [
         {
           "date": "2025-12-02",
@@ -4993,7 +4993,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-04T13:57:52.052051+00:00",
+      "last_success": "2026-12-04T23:33:24.049908+00:00",
       "history": [
         {
           "date": "2025-12-02",
@@ -6480,7 +6480,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-04T13:57:52.052051+00:00",
+      "last_success": "2026-12-04T23:33:24.049908+00:00",
       "history": [
         {
           "date": "2025-12-02",
@@ -7967,7 +7967,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-04T13:57:52.052051+00:00",
+      "last_success": "2026-12-04T23:33:24.049908+00:00",
       "history": [
         {
           "date": "2025-10-01",
@@ -8038,7 +8038,7 @@
       "status": "Fetched",
       "error": null,
       "stale": true,
-      "last_success": "2026-12-04T13:57:52.052051+00:00",
+      "last_success": "2026-12-04T23:33:24.049908+00:00",
       "history": [
         {
           "date": "2025-11-26",
@@ -9056,12 +9056,12 @@
       "source": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
       "note": "COMEX gold futures-only managed-money longs minus shorts. Weekly positions are released with a lag; categories are not one unified institution.",
       "unit": "contracts net long",
-      "value": 101411.0,
-      "period": "2026-11-24",
+      "value": 92294.0,
+      "period": "2026-12-01",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-04T13:57:52.052051+00:00",
+      "last_success": "2026-12-04T23:33:24.049908+00:00",
       "history": [
         {
           "date": "2026-10-20",
@@ -9086,11 +9086,15 @@
         {
           "date": "2026-11-24",
           "value": 101411.0
+        },
+        {
+          "date": "2026-12-01",
+          "value": 92294.0
         }
       ],
       "percentile": null,
       "percentile_minimum": 48,
-      "observations": 6
+      "observations": 7
     }
   ],
   "directory": [

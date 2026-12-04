@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-03T11:59:42Z",
-    "record_count": 144,
+    "updated_at": "2026-12-04T16:27:02Z",
+    "record_count": 150,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -4192,6 +4192,182 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "f16e65f0e7ea9c4e27b7734cf74f09a5a9df5dd58ddff49740dbfbc975617514"
+    },
+    {
+      "id": "cda1577ad46923ef02cb0e8d",
+      "first_observed_at": "2026-12-04T16:27:02Z",
+      "snapshot": {
+        "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-04T14:59:42Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "f54b0d1081d9ebdbed96d1820e9b789b42716701312a8b2d06509db37830b5e8"
+    },
+    {
+      "id": "b2cb90f4504fe8ba11670a91",
+      "first_observed_at": "2026-12-04T16:27:02Z",
+      "snapshot": {
+        "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+        "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-04T14:47:55Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Proposal or possibility reported; not enacted law",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "5567cb1cd2d6334bf7e66a99f16da2bfc5b4f33300fd2a7db34f7d5c138fa470"
+    },
+    {
+      "id": "e016c5136158d999fec515d7",
+      "first_observed_at": "2026-12-04T16:27:02Z",
+      "snapshot": {
+        "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
+        "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-04T13:06:12Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "b4374e52f466a31c21fee453ca274b09c030e4ad6b52e280d6f71e5919bf9a08"
+    },
+    {
+      "id": "2698de4616d2950981ec51ee",
+      "first_observed_at": "2026-12-04T16:27:02Z",
+      "snapshot": {
+        "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+        "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+        "publisher": "European Central Bank",
+        "published_at": "2026-12-04T13:00:00Z",
+        "categories": [
+          "credit"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "f5f4760772f0c35a2d196bc569fef97edf52a7a0b595417ecebf49d00ed89304",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "429dfa6c05f4cff24c44e897887b15b7824494bf816d4d88ed6b307474ea53e6"
+    },
+    {
+      "id": "042f67989bcd17f0f865e0f0",
+      "first_observed_at": "2026-12-04T16:27:02Z",
+      "snapshot": {
+        "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+        "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-04T12:17:21Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "4ec062791f4c117b5edb7cc130439610be0044b497221d35a9781c0ebe7c3022"
+    },
+    {
+      "id": "605732831eb8b656550ecf28",
+      "first_observed_at": "2026-12-04T16:27:02Z",
+      "snapshot": {
+        "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+        "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+        "publisher": "European Central Bank",
+        "published_at": "2026-12-04T08:15:00Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "ef3a24450aec8665bb5d222559b9d1efa1aecb26688bee83e993a9037dbc90ff"
     }
   ]
 }

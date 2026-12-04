@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-04T15:20:09Z",
-    "scan_started_at": "2026-12-04T15:15:08Z",
+    "checked_at": "2026-12-04T22:49:51Z",
+    "scan_started_at": "2026-12-04T22:41:40Z",
     "provider_requested": "local",
-    "article_reads": 5,
-    "ai_interpretations": 5,
-    "new_interpretations": 2,
+    "article_reads": 9,
+    "ai_interpretations": 4,
+    "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,86 +19,77 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-      "title": "Decision on Rosebank oil field likely to be pushed into next year",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-02T22:37:03Z",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-04T13:00:00Z",
       "historical": null,
-      "read_at": "2026-12-04T15:15:09Z",
-      "body_sha256": "e560921d5d6321577d9ef51234007855c40eddbc62f4881f2a3ed61646b569b5",
-      "body_characters": 5411,
+      "status": "Unavailable: No readable article container"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-04T12:17:21Z",
+      "historical": null,
+      "read_at": "2026-12-04T22:41:42Z",
+      "body_sha256": "d11e3aa1cddd34291992dce8bbba61bd81697daf152f8d1a4ca089db7b18d16d",
+      "body_characters": 5111,
       "model_context_characters": 4500,
       "status": "AI interpretation generated · not independently verified",
       "analysis": {
-        "summary": "The UK government is likely to delay a decision on the Rosebank oil field until 2027, according to insiders.",
+        "summary": "The OECD upgraded the UK's growth outlook for 2027 but warned of inflation risks.",
         "evidence_ids": [
-          "E2",
-          "E7"
+          "E1",
+          "E2"
         ],
         "chain": [
-          "reported_event: decision delay",
-          "financial_channel: If the decision is delayed, it may affect risk appetite.",
-          "asset_hypothesis: If the decision is delayed, it may impact oil and gas assets."
+          "reported_event: OECD upgraded UK growth outlook",
+          "financial_channel: If inflation risks remain, real yields may increase",
+          "asset_hypothesis: If growth expectations improve, risk appetite may increase"
         ],
         "gold": {
           "direction": "up",
-          "condition": "If the decision is delayed, it may increase uncertainty and demand for gold as a safe-haven."
+          "condition": "If inflation risks persist, gold may be seen as a hedge against inflation."
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If the decision is delayed, it may reduce risk appetite but also increase liquidity in other assets."
+          "condition": "If risk appetite increases, Bitcoin may face competition from other risk assets; if inflation risks rise, Bitcoin could be seen as a store of value."
         },
-        "uncertainty": "If the government decides to approve the project sooner, it could reduce the delay and impact on risk appetite."
+        "uncertainty": "If the AI boom sustains, it could offset inflationary pressures, reducing the need for higher interest rates."
       },
       "evidence": {
-        "E2": "A decision on the controversial Rosebank oil field is likely to be",
-        "E7": "But insiders have now told the BBC that Fahnbulleh has suggested privately"
+        "E1": "It expects UK growth to recover to 1.3% in 2028 as inflation",
+        "E2": "The OECD warned that interest rates should remain restrictive until policymakers are"
       },
-      "analyzed_at": "2026-12-04T15:17:50Z",
+      "analyzed_at": "2026-12-04T22:44:50Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "publisher": "European Central Bank",
-      "published_at": "2026-11-30T14:30:00Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+      "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-04T13:06:12Z",
       "historical": null,
-      "read_at": "2026-12-04T15:14:10Z",
-      "body_sha256": "1b11ca3f2a5259b4984b9e5c2153f4656ecd68b6317fcfa7f92c641a58bedd22",
-      "body_characters": 11272,
+      "read_at": "2026-12-04T22:44:50Z",
+      "body_sha256": "b3aadf47bd25b5edc41c135313835a8e79f0aa43c2a5202c727a672e0ec0769a",
+      "body_characters": 11164,
       "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Christine Lagarde discusses the ECB's monetary policy and the euro area's economic outlook, emphasizing the impact of industrial policy on growth and inflation.",
-        "evidence_ids": [
-          "E2",
-          "E3"
-        ],
-        "chain": [
-          "reported_event: Lagarde's ECB policy discussion",
-          "financial_channel: If inflationary pressures persist, it could affect monetary policy",
-          "asset_hypothesis: If industrial policy supports growth, it could mitigate inflation risks"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global economic uncertainties increase, investors may seek safety in gold."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite remains stable, Bitcoin may not see significant changes; otherwise, it could fluctuate."
-        },
-        "uncertainty": "If energy prices stabilize, the inflation outlook could improve, reducing pressure on monetary policy."
-      },
-      "evidence": {
-        "E2": "Turning to inflation, headline inflation increased to 4.0% in October, from 3.8%",
-        "E3": "This reflects continued increases in the annual rates for gas and electricity"
-      },
-      "analyzed_at": "2026-12-02T04:58:03Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-04T08:15:00Z",
+      "historical": null,
+      "read_at": "2026-12-04T22:49:50Z",
+      "body_sha256": "6ed8e122321809d1bec0c0fca7cbf3b574662c72078c0c1a457b62094432a146",
+      "body_characters": 12523,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
@@ -110,7 +101,7 @@
       "body_sha256": "f4af65c65a4d624fd469af050b4951ab2fceb1d60733b6e60c35c724ca8b69a6",
       "body_characters": 4848,
       "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "Bitcoin fell to a two-year low due to AI encryption concerns from tech firms.",
         "evidence_ids": [
@@ -140,6 +131,18 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings",
+      "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-03T16:52:27Z",
+      "historical": null,
+      "read_at": "2026-12-04T22:49:50Z",
+      "body_sha256": "f6160a37136215653eb0252d6a0ef3e21abb7681bf3e38abce6ad4770a21232e",
+      "body_characters": 5376,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
@@ -183,45 +186,69 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
-      "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-02T00:50:46Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "title": "Decision on Rosebank oil field likely to be pushed into next year",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-02T22:37:03Z",
       "historical": null,
-      "read_at": "2026-12-03T05:31:05Z",
-      "body_sha256": "8a85a3f1e9c50ee970f33c953554d2b9d18dcc0c40760d63dbe38c2bdbbb4a8d",
-      "body_characters": 7111,
+      "read_at": "2026-12-04T15:15:09Z",
+      "body_sha256": "e560921d5d6321577d9ef51234007855c40eddbc62f4881f2a3ed61646b569b5",
+      "body_characters": 5411,
       "model_context_characters": 4500,
       "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
-        "summary": "US export controls on advanced semiconductors have led to alleged diversion of Nvidia chips to China, impacting global stock markets.",
+        "summary": "The UK government is likely to delay a decision on the Rosebank oil field until 2027, according to insiders.",
         "evidence_ids": [
-          "E1",
-          "E6"
+          "E2",
+          "E7"
         ],
         "chain": [
-          "reported_event: US export controls on advanced semiconductors",
-          "financial_channel: If supply constraints increase, gold may rise as a hedge.",
-          "asset_hypothesis: If China's AI advancement is hindered, alternative hedge channels may be sought."
+          "reported_event: decision delay",
+          "financial_channel: If the decision is delayed, it may affect risk appetite.",
+          "asset_hypothesis: If the decision is delayed, it may impact oil and gas assets."
         ],
         "gold": {
           "direction": "up",
-          "condition": "If supply constraints increase, gold may rise as a hedge."
+          "condition": "If the decision is delayed, it may increase uncertainty and demand for gold as a safe-haven."
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If China's AI advancement is hindered, Bitcoin may be seen as an alternative hedge, but liquidity and risk appetite are mixed."
+          "condition": "If the decision is delayed, it may reduce risk appetite but also increase liquidity in other assets."
         },
-        "uncertainty": "If the US export controls are effectively enforced, the diversion of Nvidia chips to China may be curtailed."
+        "uncertainty": "If the government decides to approve the project sooner, it could reduce the delay and impact on risk appetite."
       },
       "evidence": {
-        "E1": "Ever since the Biden administration imposed sweeping export controls on advanced semiconductors",
-        "E6": "Allegations Nvidia’s chips have been continually diverted to China have rocked the"
+        "E2": "A decision on the controversial Rosebank oil field is likely to be",
+        "E7": "But insiders have now told the BBC that Fahnbulleh has suggested privately"
       },
-      "analyzed_at": "2026-12-03T05:32:39Z",
+      "analyzed_at": "2026-12-04T15:17:50Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-04T14:59:42Z",
+      "historical": null,
+      "read_at": "2026-12-04T22:49:51Z",
+      "body_sha256": "466c841e5467c14060f8fdd79dbd49c89ea0625a0a76c4f634fe714ac8379674",
+      "body_characters": 2417,
+      "model_context_characters": 2417,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+      "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-04T14:47:55Z",
+      "historical": null,
+      "read_at": "2026-12-04T22:49:51Z",
+      "body_sha256": "059ecc54f51a43c81afb6a99fbefca980b7fcfb2ee20e75b4bbf97e3e6c27948",
+      "body_characters": 7315,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
     }
   ]
 }

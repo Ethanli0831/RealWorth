@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-04T16:27:02Z",
-    "record_count": 150,
+    "updated_at": "2026-12-04T23:29:10Z",
+    "record_count": 151,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -4368,6 +4368,34 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "ef3a24450aec8665bb5d222559b9d1efa1aecb26688bee83e993a9037dbc90ff"
+    },
+    {
+      "id": "562415391f95f3be2643da3e",
+      "first_observed_at": "2026-12-04T23:29:10Z",
+      "snapshot": {
+        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-04T21:14:42Z",
+        "categories": [
+          "ai_economics"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "99fa17b2b75c805dc4040c307183a9b484aae37a8f93aa087665508cab945de7",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "e24000ff4d2bb711cb2700000d98172981605f77606b3c6e588d391105dbda07"
     }
   ]
 }

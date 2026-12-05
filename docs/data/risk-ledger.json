@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-04T23:29:10Z",
-    "record_count": 151,
+    "updated_at": "2026-12-05T21:36:23Z",
+    "record_count": 152,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -4396,6 +4396,35 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "e24000ff4d2bb711cb2700000d98172981605f77606b3c6e588d391105dbda07"
+    },
+    {
+      "id": "4f34bd81ca217224017b7b78",
+      "first_observed_at": "2026-12-05T21:36:23Z",
+      "snapshot": {
+        "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-05T15:20:27Z",
+        "categories": [
+          "ai_regulation",
+          "ai_economics"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "51d59ffd772b52ddab2816d6f43d03a7dedf8d0cab66ef7af05ddb3468d7e896",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "8504bd2fe50ab1b27b19ee7cae0b830654512468d25cc016f38c2b38e94c93d8"
     }
   ]
 }

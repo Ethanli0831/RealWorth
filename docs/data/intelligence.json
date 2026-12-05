@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-05T14:48:06Z",
-    "scan_started_at": "2026-12-05T14:39:03Z",
+    "checked_at": "2026-12-05T22:35:16Z",
+    "scan_started_at": "2026-12-05T22:27:03Z",
     "provider_requested": "local",
     "article_reads": 9,
-    "ai_interpretations": 3,
-    "new_interpretations": 0,
+    "ai_interpretations": 4,
+    "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,16 +19,89 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
-      "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
       "publisher": "The Guardian Technology",
-      "published_at": "2026-12-04T13:06:12Z",
+      "published_at": "2026-12-05T15:20:27Z",
       "historical": null,
-      "read_at": "2026-12-05T14:39:04Z",
-      "body_sha256": "b3aadf47bd25b5edc41c135313835a8e79f0aa43c2a5202c727a672e0ec0769a",
-      "body_characters": 11164,
+      "read_at": "2026-12-05T22:27:04Z",
+      "body_sha256": "f22cd1e2325f0725d823ec4f7d9773e02c7f63424fe1d72bca4b42242c32650b",
+      "body_characters": 5407,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Protesters in London and Manchester demand AI regulation, with groups from diverse backgrounds joining forces.",
+        "evidence_ids": [
+          "E1",
+          "E6"
+        ],
+        "chain": [
+          "reported_event: Protesters gather",
+          "financial_channel: If risk appetite decreases,",
+          "asset_hypothesis: If public sentiment shifts"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If public sentiment against AI increases, demand for gold as a safe-haven may rise."
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If risk appetite decreases, Bitcoin may face mixed reactions as a speculative asset."
+        },
+        "uncertainty": "If the government implements strict AI regulations, the protest movement may lose momentum."
+      },
+      "evidence": {
+        "E1": "A rave in London or a packed-out working men’s club in Manchester",
+        "E6": "These rag-tag meetings culminated on Saturday as protesters gathered in central London,"
+      },
+      "analyzed_at": "2026-12-05T22:29:56Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-04T21:14:42Z",
+      "historical": null,
+      "read_at": "2026-12-05T22:29:56Z",
+      "body_sha256": "99501df28786e42b2c9097c5386b86f419cc8147c5923ba4e0eff835319a6515",
+      "body_characters": 4921,
       "model_context_characters": 4500,
       "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-04T13:00:00Z",
+      "historical": null,
+      "status": "Unavailable: No readable article container"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+      "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-04T14:47:55Z",
+      "historical": null,
+      "read_at": "2026-12-05T22:35:16Z",
+      "body_sha256": "059ecc54f51a43c81afb6a99fbefca980b7fcfb2ee20e75b4bbf97e3e6c27948",
+      "body_characters": 7315,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-04T14:59:42Z",
+      "historical": null,
+      "read_at": "2026-12-05T22:35:16Z",
+      "body_sha256": "466c841e5467c14060f8fdd79dbd49c89ea0625a0a76c4f634fe714ac8379674",
+      "body_characters": 2417,
+      "model_context_characters": 2417,
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
@@ -36,11 +109,23 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-04T08:15:00Z",
       "historical": null,
-      "read_at": "2026-12-05T14:43:40Z",
+      "read_at": "2026-12-05T22:35:16Z",
       "body_sha256": "6ed8e122321809d1bec0c0fca7cbf3b574662c72078c0c1a457b62094432a146",
       "body_characters": 12523,
       "model_context_characters": 4500,
-      "status": "Unavailable: AI chain contains no financial transmission mechanism"
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+      "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-04T13:06:12Z",
+      "historical": null,
+      "read_at": "2026-12-05T22:35:16Z",
+      "body_sha256": "b3aadf47bd25b5edc41c135313835a8e79f0aa43c2a5202c727a672e0ec0769a",
+      "body_characters": 11164,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
@@ -164,62 +249,6 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "publisher": "European Central Bank",
-      "published_at": "2026-11-30T14:30:00Z",
-      "historical": null,
-      "read_at": "2026-12-05T14:48:04Z",
-      "body_sha256": "1b11ca3f2a5259b4984b9e5c2153f4656ecd68b6317fcfa7f92c641a58bedd22",
-      "body_characters": 11272,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-04T21:14:42Z",
-      "historical": null,
-      "read_at": "2026-12-05T14:48:05Z",
-      "body_sha256": "99501df28786e42b2c9097c5386b86f419cc8147c5923ba4e0eff835319a6515",
-      "body_characters": 4921,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
-      "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-04T14:47:55Z",
-      "historical": null,
-      "read_at": "2026-12-05T14:48:05Z",
-      "body_sha256": "059ecc54f51a43c81afb6a99fbefca980b7fcfb2ee20e75b4bbf97e3e6c27948",
-      "body_characters": 7315,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-04T13:00:00Z",
-      "historical": null,
-      "status": "Unavailable: No readable article container"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-04T14:59:42Z",
-      "historical": null,
-      "read_at": "2026-12-05T14:48:06Z",
-      "body_sha256": "466c841e5467c14060f8fdd79dbd49c89ea0625a0a76c4f634fe714ac8379674",
-      "body_characters": 2417,
-      "model_context_characters": 2417,
-      "status": "Public body read; queued for AI"
     }
   ]
 }

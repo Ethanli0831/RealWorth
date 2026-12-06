@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-06T10:57:34Z",
+    "checked_at": "2026-12-06T19:11:36Z",
     "region": "United States",
     "refresh": "15-minute scheduled scan; GitHub queue and publisher delays apply.",
     "model": "Transparent heuristic signals inspired by Dalio; not a Bridgewater model or official cycle call.",
@@ -8,7 +8,7 @@
     "analysis": "Headline-matched mechanism templates, not full-article reading, AI reporting or verified causal effects."
   },
   "macro": {
-    "checked_at": "2026-12-06T10:57:34Z",
+    "checked_at": "2026-12-06T19:11:36Z",
     "stale": false,
     "failures": [],
     "indicators": [
@@ -123,6 +123,31 @@
   },
   "news": [
     {
+      "title": "Business secretary warns against laws to slow AI development",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T14:43:37Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "ai_regulation"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Business secretary warns against laws to slow AI development",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-06T14:43:37Z"
+        }
+      ]
+    },
+    {
       "title": "UK business secretary rejects calls for new law to regulate AI",
       "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
       "published_at": "2026-12-06T10:28:41Z",
@@ -222,6 +247,31 @@
       ]
     },
     {
+      "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+      "published_at": "2026-12-05T12:00:26Z",
+      "source_id": "guardian",
+      "publisher": "The Guardian Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "trade"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+          "publisher": "The Guardian Business",
+          "published_at": "2026-12-05T12:00:26Z"
+        }
+      ]
+    },
+    {
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-04T21:14:42Z",
@@ -291,29 +341,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC Business",
           "published_at": "2026-12-04T14:59:42Z"
-        }
-      ]
-    },
-    {
-      "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
-      "published_at": "2026-12-04T14:00:56Z",
-      "source_id": "guardian_technology",
-      "publisher": "The Guardian Technology",
-      "source_kind": "Publisher headline",
-      "topics": [],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "No clear macro impact",
-        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
-      },
-      "related_reports": [
-        {
-          "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
-          "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
-          "publisher": "The Guardian Technology",
-          "published_at": "2026-12-04T14:00:56Z"
         }
       ]
     },
@@ -508,29 +535,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC Business",
           "published_at": "2026-12-04T01:51:56Z"
-        }
-      ]
-    },
-    {
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-03T10:18:30Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
-      "topics": [],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "No clear macro impact",
-        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
-      },
-      "related_reports": [
-        {
-          "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-          "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-12-03T10:18:30Z"
         }
       ]
     },
@@ -744,47 +748,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-06T10:57:34Z",
+      "checked_at": "2026-12-06T19:11:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-06T10:57:34Z",
+      "last_success": "2026-12-06T19:11:36Z",
       "matched": 0
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-06T10:57:34Z",
+      "checked_at": "2026-12-06T19:11:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-06T10:57:34Z",
+      "last_success": "2026-12-06T19:11:36Z",
       "matched": 9
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-06T10:57:34Z",
+      "checked_at": "2026-12-06T19:11:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-06T10:57:34Z",
+      "last_success": "2026-12-06T19:11:36Z",
       "matched": 9
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-06T10:57:34Z",
+      "checked_at": "2026-12-06T19:11:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-06T10:57:34Z",
-      "matched": 3
+      "last_success": "2026-12-06T19:11:36Z",
+      "matched": 4
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-06T10:57:34Z",
+      "checked_at": "2026-12-06T19:11:36Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -794,40 +798,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-06T10:57:34Z",
+      "checked_at": "2026-12-06T19:11:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-06T10:57:34Z",
+      "last_success": "2026-12-06T19:11:36Z",
       "matched": 1
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-06T10:57:34Z",
+      "checked_at": "2026-12-06T19:11:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-06T10:57:34Z",
-      "matched": 5
+      "last_success": "2026-12-06T19:11:36Z",
+      "matched": 4
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-06T10:57:34Z",
+      "checked_at": "2026-12-06T19:11:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-06T10:57:34Z",
-      "matched": 1
+      "last_success": "2026-12-06T19:11:36Z",
+      "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-06T10:57:34Z",
+      "checked_at": "2026-12-06T19:11:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-06T10:57:34Z",
+      "last_success": "2026-12-06T19:11:36Z",
       "matched": 2
     }
   ],

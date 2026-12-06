@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-06T02:43:09Z",
-    "record_count": 153,
+    "updated_at": "2026-12-06T10:57:43Z",
+    "record_count": 154,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -4455,6 +4455,34 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "043653771c274a7132ef71cbad38d6b0b3c5e77e54801ab221a7d4d9312dea12"
+    },
+    {
+      "id": "a515c450822c5857fa87f597",
+      "first_observed_at": "2026-12-06T10:57:43Z",
+      "snapshot": {
+        "title": "UK business secretary rejects calls for new law to regulate AI",
+        "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-06T10:28:41Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Proposal or possibility reported; not enacted law",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "e5116ac8e320345e16c7bf7ec778e4443773592dc9798db8cf4f186abf1d0341"
     }
   ]
 }

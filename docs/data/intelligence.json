@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-06T03:34:28Z",
-    "scan_started_at": "2026-12-06T03:27:06Z",
+    "checked_at": "2026-12-06T12:40:19Z",
+    "scan_started_at": "2026-12-06T12:29:43Z",
     "provider_requested": "local",
     "article_reads": 9,
     "ai_interpretations": 4,
-    "new_interpretations": 1,
+    "new_interpretations": 0,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,162 +19,12 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
-      "title": "People going without heating due to 'diabolical' price of oil",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-06T00:04:01Z",
-      "historical": null,
-      "read_at": "2026-12-06T03:27:07Z",
-      "body_sha256": "a51cc5a4a8a5fea7a0d0e584d9adec3a3dfebb7df79cb8a289fed762c580ec46",
-      "body_characters": 4771,
-      "model_context_characters": 4500,
-      "status": "Unavailable: AI reported event does not match the article topic"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-05T15:20:27Z",
-      "historical": null,
-      "read_at": "2026-12-06T03:26:12Z",
-      "body_sha256": "f22cd1e2325f0725d823ec4f7d9773e02c7f63424fe1d72bca4b42242c32650b",
-      "body_characters": 5407,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "Protesters in London and Manchester demand AI regulation, with groups from diverse backgrounds joining forces.",
-        "evidence_ids": [
-          "E1",
-          "E6"
-        ],
-        "chain": [
-          "reported_event: Protesters gather",
-          "financial_channel: If risk appetite decreases,",
-          "asset_hypothesis: If public sentiment shifts"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If public sentiment against AI increases, demand for gold as a safe-haven may rise."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If risk appetite decreases, Bitcoin may face mixed reactions as a speculative asset."
-        },
-        "uncertainty": "If the government implements strict AI regulations, the protest movement may lose momentum."
-      },
-      "evidence": {
-        "E1": "A rave in London or a packed-out working men’s club in Manchester",
-        "E6": "These rag-tag meetings culminated on Saturday as protesters gathered in central London,"
-      },
-      "analyzed_at": "2026-12-05T22:29:56Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-04T13:00:00Z",
-      "historical": null,
-      "status": "Unavailable: No readable article container"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-04T21:14:42Z",
-      "historical": null,
-      "read_at": "2026-12-06T03:31:01Z",
-      "body_sha256": "99501df28786e42b2c9097c5386b86f419cc8147c5923ba4e0eff835319a6515",
-      "body_characters": 4921,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "Tech firms, including Nvidia, experience significant declines due to AI concerns and potential revenue misses.",
-        "evidence_ids": [
-          "E1",
-          "E5"
-        ],
-        "chain": [
-          "reported_event: Tech firms experience declines",
-          "financial_channel: If AI concerns persist, risk appetite may decline",
-          "asset_hypothesis: If AI revenue projections miss, tech investment may reduce"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If inflationary pressures continue, gold may be seen as a hedge."
-        },
-        "bitcoin": {
-          "direction": "down",
-          "condition": "If tech firms reduce investment, alternative hedge demand may shift away from Bitcoin."
-        },
-        "uncertainty": "If AI technology proves more successful than feared, tech stocks and broader markets may recover."
-      },
-      "evidence": {
-        "E1": "\"A combination of rate hike fears and AI concerns is causing a",
-        "E5": "Cryptocurrencies have also taken a hit, with Bitcoin at a two-year low"
-      },
-      "analyzed_at": "2026-12-06T03:34:27Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
-      "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-04T14:47:55Z",
-      "historical": null,
-      "read_at": "2026-12-06T03:34:27Z",
-      "body_sha256": "059ecc54f51a43c81afb6a99fbefca980b7fcfb2ee20e75b4bbf97e3e6c27948",
-      "body_characters": 7315,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-04T08:15:00Z",
-      "historical": null,
-      "read_at": "2026-12-06T03:34:28Z",
-      "body_sha256": "6ed8e122321809d1bec0c0fca7cbf3b574662c72078c0c1a457b62094432a146",
-      "body_characters": 12523,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-04T14:59:42Z",
-      "historical": null,
-      "read_at": "2026-12-06T03:34:28Z",
-      "body_sha256": "466c841e5467c14060f8fdd79dbd49c89ea0625a0a76c4f634fe714ac8379674",
-      "body_characters": 2417,
-      "model_context_characters": 2417,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
-      "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-04T13:06:12Z",
-      "historical": null,
-      "read_at": "2026-12-06T03:34:28Z",
-      "body_sha256": "b3aadf47bd25b5edc41c135313835a8e79f0aa43c2a5202c727a672e0ec0769a",
-      "body_characters": 11164,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
       "title": "ECB publishes new digital euro progress report",
       "publisher": "European Central Bank",
       "published_at": "2026-12-02T09:00:00Z",
       "historical": null,
-      "read_at": "2026-12-03T05:29:36Z",
+      "read_at": "2026-12-06T12:28:49Z",
       "body_sha256": "82ec14b1ca02752bb598d85fc1220ef2d7eef0700ca2c6e2f8043fa94975903a",
       "body_characters": 2483,
       "model_context_characters": 2483,
@@ -215,7 +65,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-04T12:17:21Z",
       "historical": null,
-      "read_at": "2026-12-04T22:41:42Z",
+      "read_at": "2026-12-06T12:28:49Z",
       "body_sha256": "d11e3aa1cddd34291992dce8bbba61bd81697daf152f8d1a4ca089db7b18d16d",
       "body_characters": 5111,
       "model_context_characters": 4500,
@@ -249,6 +99,156 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "title": "UK business secretary rejects calls for new law to regulate AI",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-06T10:28:41Z",
+      "historical": null,
+      "read_at": "2026-12-06T12:29:45Z",
+      "body_sha256": "c571d810f03e0ef73d0dfbdab1b2a1a72a1a188cf62378fc25198fa1ae9d62ad",
+      "body_characters": 3762,
+      "model_context_characters": 3762,
+      "status": "Unavailable: AI chain contains no financial transmission mechanism"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-06T00:04:01Z",
+      "historical": null,
+      "read_at": "2026-12-06T12:34:50Z",
+      "body_sha256": "64dbfdb0db4a78e41465f179343d87d07906132abea653ee4643a8d5eed8a519",
+      "body_characters": 4767,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-04T13:00:00Z",
+      "historical": null,
+      "status": "Unavailable: No readable article container"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-05T15:20:27Z",
+      "historical": null,
+      "read_at": "2026-12-06T03:26:12Z",
+      "body_sha256": "f22cd1e2325f0725d823ec4f7d9773e02c7f63424fe1d72bca4b42242c32650b",
+      "body_characters": 5407,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Protesters in London and Manchester demand AI regulation, with groups from diverse backgrounds joining forces.",
+        "evidence_ids": [
+          "E1",
+          "E6"
+        ],
+        "chain": [
+          "reported_event: Protesters gather",
+          "financial_channel: If risk appetite decreases,",
+          "asset_hypothesis: If public sentiment shifts"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If public sentiment against AI increases, demand for gold as a safe-haven may rise."
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If risk appetite decreases, Bitcoin may face mixed reactions as a speculative asset."
+        },
+        "uncertainty": "If the government implements strict AI regulations, the protest movement may lose momentum."
+      },
+      "evidence": {
+        "E1": "A rave in London or a packed-out working men’s club in Manchester",
+        "E6": "These rag-tag meetings culminated on Saturday as protesters gathered in central London,"
+      },
+      "analyzed_at": "2026-12-05T22:29:56Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-04T21:14:42Z",
+      "historical": null,
+      "read_at": "2026-12-06T03:31:01Z",
+      "body_sha256": "99501df28786e42b2c9097c5386b86f419cc8147c5923ba4e0eff835319a6515",
+      "body_characters": 4921,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Tech firms, including Nvidia, experience significant declines due to AI concerns and potential revenue misses.",
+        "evidence_ids": [
+          "E1",
+          "E5"
+        ],
+        "chain": [
+          "reported_event: Tech firms experience declines",
+          "financial_channel: If AI concerns persist, risk appetite may decline",
+          "asset_hypothesis: If AI revenue projections miss, tech investment may reduce"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If inflationary pressures continue, gold may be seen as a hedge."
+        },
+        "bitcoin": {
+          "direction": "down",
+          "condition": "If tech firms reduce investment, alternative hedge demand may shift away from Bitcoin."
+        },
+        "uncertainty": "If AI technology proves more successful than feared, tech stocks and broader markets may recover."
+      },
+      "evidence": {
+        "E1": "\"A combination of rate hike fears and AI concerns is causing a",
+        "E5": "Cryptocurrencies have also taken a hit, with Bitcoin at a two-year low"
+      },
+      "analyzed_at": "2026-12-06T03:34:27Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-04T08:15:00Z",
+      "historical": null,
+      "read_at": "2026-12-06T12:40:18Z",
+      "body_sha256": "6ed8e122321809d1bec0c0fca7cbf3b574662c72078c0c1a457b62094432a146",
+      "body_characters": 12523,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+      "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-04T13:06:12Z",
+      "historical": null,
+      "read_at": "2026-12-06T12:40:19Z",
+      "body_sha256": "b3aadf47bd25b5edc41c135313835a8e79f0aa43c2a5202c727a672e0ec0769a",
+      "body_characters": 11164,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-04T14:59:42Z",
+      "historical": null,
+      "read_at": "2026-12-06T12:40:19Z",
+      "body_sha256": "466c841e5467c14060f8fdd79dbd49c89ea0625a0a76c4f634fe714ac8379674",
+      "body_characters": 2417,
+      "model_context_characters": 2417,
+      "status": "Public body read; queued for AI"
     }
   ]
 }

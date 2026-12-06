@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-05T21:36:23Z",
-    "record_count": 152,
+    "updated_at": "2026-12-06T02:43:09Z",
+    "record_count": 153,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -4425,6 +4425,36 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "8504bd2fe50ab1b27b19ee7cae0b830654512468d25cc016f38c2b38e94c93d8"
+    },
+    {
+      "id": "714b78cfee1e591dd760c9f4",
+      "first_observed_at": "2026-12-06T02:43:09Z",
+      "snapshot": {
+        "title": "People going without heating due to 'diabolical' price of oil",
+        "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-06T00:04:01Z",
+        "categories": [
+          "energy"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "043653771c274a7132ef71cbad38d6b0b3c5e77e54801ab221a7d4d9312dea12"
     }
   ]
 }

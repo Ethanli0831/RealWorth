@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-06T19:11:41Z",
-    "record_count": 156,
+    "updated_at": "2026-12-07T23:45:53Z",
+    "record_count": 159,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -4540,6 +4540,93 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "f0b8b0a274f4cdf73ae1ca1038fd0d9a3694edef5cfa1c49658403ccc881e0fb"
+    },
+    {
+      "id": "765a6a27d149e9277f50a456",
+      "first_observed_at": "2026-12-07T23:45:53Z",
+      "snapshot": {
+        "title": "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
+        "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-07T23:36:26Z",
+        "categories": [
+          "elections"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "d79379ec91755314977a0d11f665340ed09d3587c8c18078753684e5006357d4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "fe7972134ac7a28e0746b932c082f9a45f96ea8d4899916db72e7ea76b173441"
+    },
+    {
+      "id": "c1d72d7c4233672b7e68d708",
+      "first_observed_at": "2026-12-07T23:45:53Z",
+      "snapshot": {
+        "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+        "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-07T21:16:30Z",
+        "categories": [
+          "ai_economics"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "99fa17b2b75c805dc4040c307183a9b484aae37a8f93aa087665508cab945de7",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "92ff26270e0004bc98bc9158f701854cc6ed92223cc4b13b6ab7acc30e8f0f24"
+    },
+    {
+      "id": "195aceb1742ace876d35fa55",
+      "first_observed_at": "2026-12-07T23:45:53Z",
+      "snapshot": {
+        "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+        "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
+        "publisher": "The Guardian Business",
+        "published_at": "2026-12-07T11:00:23Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "9d5f7cfdb8aea2eb4cbe2066f83cdc29a7adc0aa53792284bdf52118358b1650"
     }
   ]
 }

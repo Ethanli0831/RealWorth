@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checked_at": "2026-12-07T02:58:56Z",
-    "scan_started_at": "2026-12-07T02:47:24Z",
+    "checked_at": "2026-12-07T14:11:30Z",
+    "scan_started_at": "2026-12-07T14:01:13Z",
     "provider_requested": "local",
     "article_reads": 9,
     "ai_interpretations": 2,
@@ -19,16 +19,48 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-04T08:15:00Z",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "title": "Business secretary warns against laws to slow AI development",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-06T14:43:37Z",
       "historical": null,
-      "read_at": "2026-12-07T02:47:26Z",
-      "body_sha256": "6ed8e122321809d1bec0c0fca7cbf3b574662c72078c0c1a457b62094432a146",
-      "body_characters": 12523,
+      "read_at": "2026-12-07T14:01:14Z",
+      "body_sha256": "0aeff07374bdfe8971a4c497359ed6fc7af9ee076e8ed0b36ec7557dbc48d78f",
+      "body_characters": 6035,
       "model_context_characters": 4500,
       "status": "Unavailable: AI chain contains no financial transmission mechanism"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "title": "UK business secretary rejects calls for new law to regulate AI",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-06T10:28:41Z",
+      "historical": null,
+      "read_at": "2026-12-07T14:06:45Z",
+      "body_sha256": "c571d810f03e0ef73d0dfbdab1b2a1a72a1a188cf62378fc25198fa1ae9d62ad",
+      "body_characters": 3762,
+      "model_context_characters": 3762,
+      "status": "Unavailable: AI chain contains no financial transmission mechanism"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+      "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-05T12:00:26Z",
+      "historical": null,
+      "read_at": "2026-12-07T14:11:28Z",
+      "body_sha256": "1988321a5a1a5a323ada56a1e5ace9a60d196b6627c16f990efb0c0c71b7df7b",
+      "body_characters": 6630,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-04T13:00:00Z",
+      "historical": null,
+      "status": "Unavailable: No readable article container"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
@@ -36,11 +68,76 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-06T00:04:01Z",
       "historical": null,
-      "read_at": "2026-12-07T02:53:15Z",
+      "read_at": "2026-12-07T14:11:29Z",
       "body_sha256": "64dbfdb0db4a78e41465f179343d87d07906132abea653ee4643a8d5eed8a519",
       "body_characters": 4767,
       "model_context_characters": 4500,
-      "status": "Unavailable: AI reported event does not match the article topic"
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-05T15:20:27Z",
+      "historical": null,
+      "read_at": "2026-12-06T20:52:40Z",
+      "body_sha256": "f22cd1e2325f0725d823ec4f7d9773e02c7f63424fe1d72bca4b42242c32650b",
+      "body_characters": 5407,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Protesters in London and Manchester demand AI regulation, with groups from diverse backgrounds joining forces.",
+        "evidence_ids": [
+          "E1",
+          "E6"
+        ],
+        "chain": [
+          "reported_event: Protesters gather",
+          "financial_channel: If risk appetite decreases,",
+          "asset_hypothesis: If public sentiment shifts"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If public sentiment against AI increases, demand for gold as a safe-haven may rise."
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If risk appetite decreases, Bitcoin may face mixed reactions as a speculative asset."
+        },
+        "uncertainty": "If the government implements strict AI regulations, the protest movement may lose momentum."
+      },
+      "evidence": {
+        "E1": "A rave in London or a packed-out working men’s club in Manchester",
+        "E6": "These rag-tag meetings culminated on Saturday as protesters gathered in central London,"
+      },
+      "analyzed_at": "2026-12-05T22:29:56Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-04T08:15:00Z",
+      "historical": null,
+      "read_at": "2026-12-07T14:11:30Z",
+      "body_sha256": "6ed8e122321809d1bec0c0fca7cbf3b574662c72078c0c1a457b62094432a146",
+      "body_characters": 12523,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-04T21:14:42Z",
+      "historical": null,
+      "read_at": "2026-12-07T14:11:30Z",
+      "body_sha256": "99501df28786e42b2c9097c5386b86f419cc8147c5923ba4e0eff835319a6515",
+      "body_characters": 4921,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
@@ -48,7 +145,7 @@
       "publisher": "The Guardian Technology",
       "published_at": "2026-12-04T13:06:12Z",
       "historical": null,
-      "read_at": "2026-12-07T02:58:54Z",
+      "read_at": "2026-12-07T14:11:30Z",
       "body_sha256": "b3aadf47bd25b5edc41c135313835a8e79f0aa43c2a5202c727a672e0ec0769a",
       "body_characters": 11164,
       "model_context_characters": 4500,
@@ -91,103 +188,6 @@
         "E3": "During the reporting period from 1 November 2025 to 31 October 2026,"
       },
       "analyzed_at": "2026-12-03T05:31:05Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-07T00:05:38Z",
-      "historical": null,
-      "read_at": "2026-12-07T02:58:55Z",
-      "body_sha256": "1a026bc38cec9be4ed9049f6a5c68c824d9aa7442e697899dc295d81a43a898c",
-      "body_characters": 5735,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-      "title": "UK business secretary rejects calls for new law to regulate AI",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-06T10:28:41Z",
-      "historical": null,
-      "read_at": "2026-12-07T02:58:55Z",
-      "body_sha256": "c571d810f03e0ef73d0dfbdab1b2a1a72a1a188cf62378fc25198fa1ae9d62ad",
-      "body_characters": 3762,
-      "model_context_characters": 3762,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
-      "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-05T12:00:26Z",
-      "historical": null,
-      "read_at": "2026-12-07T02:58:55Z",
-      "body_sha256": "1988321a5a1a5a323ada56a1e5ace9a60d196b6627c16f990efb0c0c71b7df7b",
-      "body_characters": 6630,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-04T13:00:00Z",
-      "historical": null,
-      "status": "Unavailable: No readable article container"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "title": "Business secretary warns against laws to slow AI development",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-06T14:43:37Z",
-      "historical": null,
-      "read_at": "2026-12-07T02:58:56Z",
-      "body_sha256": "0aeff07374bdfe8971a4c497359ed6fc7af9ee076e8ed0b36ec7557dbc48d78f",
-      "body_characters": 6035,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-05T15:20:27Z",
-      "historical": null,
-      "read_at": "2026-12-06T20:52:40Z",
-      "body_sha256": "f22cd1e2325f0725d823ec4f7d9773e02c7f63424fe1d72bca4b42242c32650b",
-      "body_characters": 5407,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Protesters in London and Manchester demand AI regulation, with groups from diverse backgrounds joining forces.",
-        "evidence_ids": [
-          "E1",
-          "E6"
-        ],
-        "chain": [
-          "reported_event: Protesters gather",
-          "financial_channel: If risk appetite decreases,",
-          "asset_hypothesis: If public sentiment shifts"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If public sentiment against AI increases, demand for gold as a safe-haven may rise."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If risk appetite decreases, Bitcoin may face mixed reactions as a speculative asset."
-        },
-        "uncertainty": "If the government implements strict AI regulations, the protest movement may lose momentum."
-      },
-      "evidence": {
-        "E1": "A rave in London or a packed-out working men’s club in Manchester",
-        "E6": "These rag-tag meetings culminated on Saturday as protesters gathered in central London,"
-      },
-      "analyzed_at": "2026-12-05T22:29:56Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"

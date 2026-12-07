@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-06T19:11:41Z",
+    "checked_at": "2026-12-07T01:17:12Z",
     "model": "empirical-log-return-quantiles-v2",
     "timezone": "America/Toronto",
     "today": "2026-12-06",
@@ -13,8 +13,8 @@
     {
       "ticker": "BTC-USD",
       "asset": "Bitcoin / USD",
-      "quote": 46104.12,
-      "quote_at": "2026-12-06T19:11:38Z",
+      "quote": 46316.76,
+      "quote_at": "2026-12-07T01:17:05Z",
       "quote_stale": false,
       "market_status": "Continuous trading; quote may be delayed by provider",
       "tomorrow_has_session": true,

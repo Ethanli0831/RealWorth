@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-07T14:11:30Z",
-    "scan_started_at": "2026-12-07T14:01:13Z",
+    "checked_at": "2026-12-08T03:47:45Z",
+    "scan_started_at": "2026-12-08T03:43:49Z",
     "provider_requested": "local",
     "article_reads": 9,
-    "ai_interpretations": 2,
-    "new_interpretations": 0,
+    "ai_interpretations": 3,
+    "new_interpretations": 2,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,60 +19,86 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "title": "Business secretary warns against laws to slow AI development",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-06T14:43:37Z",
-      "historical": null,
-      "read_at": "2026-12-07T14:01:14Z",
-      "body_sha256": "0aeff07374bdfe8971a4c497359ed6fc7af9ee076e8ed0b36ec7557dbc48d78f",
-      "body_characters": 6035,
-      "model_context_characters": 4500,
-      "status": "Unavailable: AI chain contains no financial transmission mechanism"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-      "title": "UK business secretary rejects calls for new law to regulate AI",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-06T10:28:41Z",
-      "historical": null,
-      "read_at": "2026-12-07T14:06:45Z",
-      "body_sha256": "c571d810f03e0ef73d0dfbdab1b2a1a72a1a188cf62378fc25198fa1ae9d62ad",
-      "body_characters": 3762,
-      "model_context_characters": 3762,
-      "status": "Unavailable: AI chain contains no financial transmission mechanism"
-    },
-    {
       "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
       "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
       "publisher": "The Guardian Business",
       "published_at": "2026-12-05T12:00:26Z",
       "historical": null,
-      "read_at": "2026-12-07T14:11:28Z",
+      "read_at": "2026-12-08T03:43:51Z",
       "body_sha256": "1988321a5a1a5a323ada56a1e5ace9a60d196b6627c16f990efb0c0c71b7df7b",
       "body_characters": 6630,
       "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "US small retailers are struggling with Trump tariffs on imports, particularly affecting holiday goods and increasing costs.",
+        "evidence_ids": [
+          "E3",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Trump tariffs on imports",
+          "financial_channel: If supply chain disruptions continue, prices will rise",
+          "asset_hypothesis: If retailers cannot pass costs to consumers, profits will decline"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global supply chain disruptions persist, gold may be seen as a safe haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite remains low but supply chain issues affect liquidity, Bitcoin may be seen as a hedge."
+        },
+        "uncertainty": "If the US economy strengthens, small retailers may benefit from increased consumer spending, reducing the impact of tariffs."
+      },
+      "evidence": {
+        "E3": "Store owners reliant on imported goods say slew of levies means they",
+        "E4": "“There’s no way to produce our goods in the USA, so a"
+      },
+      "analyzed_at": "2026-12-08T03:45:52Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
       "publisher": "European Central Bank",
-      "published_at": "2026-12-04T13:00:00Z",
+      "published_at": "2026-12-04T08:15:00Z",
       "historical": null,
-      "status": "Unavailable: No readable article container"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
-      "title": "People going without heating due to 'diabolical' price of oil",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-06T00:04:01Z",
-      "historical": null,
-      "read_at": "2026-12-07T14:11:29Z",
-      "body_sha256": "64dbfdb0db4a78e41465f179343d87d07906132abea653ee4643a8d5eed8a519",
-      "body_characters": 4767,
+      "read_at": "2026-12-08T03:45:53Z",
+      "body_sha256": "6ed8e122321809d1bec0c0fca7cbf3b574662c72078c0c1a457b62094432a146",
+      "body_characters": 12523,
       "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Boris Vujčić discusses the AI opportunity for the euro area and the ECB, emphasizing the need for Europe to develop its own AI infrastructure to avoid dependency on external providers.",
+        "evidence_ids": [
+          "E2",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: AI adoption reshapes policy environment",
+          "financial_channel: If AI adoption accelerates, central banks' policy decisions may change",
+          "asset_hypothesis: If Europe develops its own AI, it could reduce dependency on external providers"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If AI adoption leads to economic growth, central banks may tighten monetary policy, increasing gold demand as a hedge."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If AI adoption increases risk appetite, Bitcoin may face competition from other assets; if it slows risk appetite, Bitcoin could benefit as a safe-haven."
+        },
+        "uncertainty": "If AI development in Europe is delayed, the ECB may not achieve its goal of reducing dependency on external providers, potentially leaving the euro area vulnerable."
+      },
+      "evidence": {
+        "E2": "They also matter for central banks because these developments will ultimately reshape",
+        "E4": "The AI build-out is therefore shaping the policy environment in which central"
+      },
+      "analyzed_at": "2026-12-08T03:47:42Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
@@ -116,81 +142,84 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-04T08:15:00Z",
-      "historical": null,
-      "read_at": "2026-12-07T14:11:30Z",
-      "body_sha256": "6ed8e122321809d1bec0c0fca7cbf3b574662c72078c0c1a457b62094432a146",
-      "body_characters": 12523,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "publisher": "BBC Business",
       "published_at": "2026-12-04T21:14:42Z",
       "historical": null,
-      "read_at": "2026-12-07T14:11:30Z",
+      "read_at": "2026-12-08T03:47:42Z",
       "body_sha256": "99501df28786e42b2c9097c5386b86f419cc8147c5923ba4e0eff835319a6515",
       "body_characters": 4921,
       "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
-      "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "title": "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
       "publisher": "The Guardian Technology",
-      "published_at": "2026-12-04T13:06:12Z",
+      "published_at": "2026-12-07T23:36:26Z",
       "historical": null,
-      "read_at": "2026-12-07T14:11:30Z",
-      "body_sha256": "b3aadf47bd25b5edc41c135313835a8e79f0aa43c2a5202c727a672e0ec0769a",
-      "body_characters": 11164,
+      "read_at": "2026-12-08T03:47:42Z",
+      "body_sha256": "42793b608d712a039d3781a171e5ea24f14507258d5a29fa6066cd89ff2851f3",
+      "body_characters": 5907,
       "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
     },
     {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-      "title": "ECB publishes new digital euro progress report",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-02T09:00:00Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-07T21:16:30Z",
       "historical": null,
-      "read_at": "2026-12-06T12:28:49Z",
-      "body_sha256": "82ec14b1ca02752bb598d85fc1220ef2d7eef0700ca2c6e2f8043fa94975903a",
-      "body_characters": 2483,
-      "model_context_characters": 2483,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The ECB published the first progress report on the digital euro project, focusing on technical advancements and stakeholder engagement.",
-        "evidence_ids": [
-          "E2",
-          "E3"
-        ],
-        "chain": [
-          "reported_event: ECB publishes progress report",
-          "financial_channel: If the digital euro is launched, it could affect liquidity and risk appetite.",
-          "asset_hypothesis: If the digital euro is widely adopted, it could reduce demand for gold."
-        ],
-        "gold": {
-          "direction": "down",
-          "condition": "If the digital euro is launched and widely adopted, it could reduce demand for gold as a store of value."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If the digital euro is launched, it could shift some risk appetite away from Bitcoin but also increase overall liquidity."
-        },
-        "uncertainty": "If the digital euro project is delayed or fails, it could have no impact on gold or Bitcoin."
-      },
-      "evidence": {
-        "E2": "The European Central Bank (ECB) has published the first progress report on",
-        "E3": "During the reporting period from 1 November 2025 to 31 October 2026,"
-      },
-      "analyzed_at": "2026-12-03T05:31:05Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+      "read_at": "2026-12-08T03:47:43Z",
+      "body_sha256": "3884167418a170f21aade5a380dd367f85f84dca21c67327130986382004cd8b",
+      "body_characters": 3591,
+      "model_context_characters": 3591,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
+      "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-07T11:00:23Z",
+      "historical": null,
+      "read_at": "2026-12-08T03:47:43Z",
+      "body_sha256": "14899e8a49758148e7ebc73a08f52881781aee5fdb946afd0271a77e076b3313",
+      "body_characters": 3154,
+      "model_context_characters": 3154,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-04T13:00:00Z",
+      "historical": null,
+      "status": "Unavailable: No readable article container"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "title": "UK business secretary rejects calls for new law to regulate AI",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-06T10:28:41Z",
+      "historical": null,
+      "read_at": "2026-12-08T03:47:45Z",
+      "body_sha256": "c571d810f03e0ef73d0dfbdab1b2a1a72a1a188cf62378fc25198fa1ae9d62ad",
+      "body_characters": 3762,
+      "model_context_characters": 3762,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "title": "Business secretary warns against laws to slow AI development",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-06T14:43:37Z",
+      "historical": null,
+      "read_at": "2026-12-08T03:47:45Z",
+      "body_sha256": "0aeff07374bdfe8971a4c497359ed6fc7af9ee076e8ed0b36ec7557dbc48d78f",
+      "body_characters": 6035,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
     }
   ]
 }

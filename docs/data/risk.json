@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-12-08T08:39:19Z",
-    "source_checked_at": "2026-12-08T08:39:13Z",
+    "built_at": "2026-12-08T20:56:43Z",
+    "source_checked_at": "2026-12-08T20:56:38Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -10,13 +10,118 @@
     "disclosure": "Risk chains are transparent scenarios, not verified causal effects, probability forecasts or AI price targets. No warnings are backdated.",
     "feeds_fetched": 8,
     "feeds_total": 9,
-    "ledger_records": 160
+    "ledger_records": 165
   },
   "events": [
     {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-08T17:47:05Z",
+      "categories": [
+        "ai_regulation"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "SPY"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "f6fa7445171955332e3cf54c",
+      "first_observed_at": "2026-12-08T20:56:43Z",
+      "digest": "ff7325dcbf48fb5ba9e94b4af91f71428b64384cd98506d2b01d23cab928cb37"
+    },
+    {
+      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-08T14:22:39Z",
+      "categories": [
+        "ai_regulation"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "SPY"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Proposal or possibility reported; not enacted law",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "e4d7671061b0ea005ae9add6",
+      "first_observed_at": "2026-12-08T20:56:43Z",
+      "digest": "95d5fd9db8603f55712466f45366ab40589c27a270f4b921693aaefc409d0c38"
+    },
+    {
+      "title": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-08T14:00:41Z",
+      "categories": [
+        "ai_regulation"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "SPY"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Proposal or possibility reported; not enacted law",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "a9bc6af8170188d353458231",
+      "first_observed_at": "2026-12-08T20:56:43Z",
+      "digest": "0e054544af683f4570b19261c039c0bccbe6edf8efef16d4e71a25d8088d538a"
+    },
+    {
+      "title": "India to release bulk whisky held in trade tariff row",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-08T11:13:22Z",
+      "categories": [
+        "trade"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "3dd28088d5cd9fa6c2ddfd743c9cf5ec4b68eb099ba50df689f0464ff2d9c3bc",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "81f47a623dcbe44d6a81ca01",
+      "first_observed_at": "2026-12-08T20:56:43Z",
+      "digest": "6eef9ae9178fce4fe90fe74e45272321ac1accbeb5d7e70ec8bb27c9ee1466a7"
+    },
+    {
       "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
       "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
-      "publisher": "The Guardian US Politics",
+      "publisher": "The Guardian Technology",
       "published_at": "2026-12-07T23:36:26Z",
       "categories": [
         "elections"
@@ -36,9 +141,9 @@
       "framework_version": "event-risk-v1",
       "framework_digest": "d79379ec91755314977a0d11f665340ed09d3587c8c18078753684e5006357d4",
       "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "4680f1d4826f180702b69d6e",
-      "first_observed_at": "2026-12-08T08:39:19Z",
-      "digest": "2088da60f3129b2dd0519e2a55492cc5619cfa6ac7aee4a802fd4248322ab98e"
+      "id": "47e7c4b724f5ddf310f3ed05",
+      "first_observed_at": "2026-12-08T20:56:43Z",
+      "digest": "b762441e0922341f3bbf6ce24a381d359c64658b37f1cc83994b5fea26ad1a82"
     },
     {
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
@@ -93,32 +198,6 @@
       "digest": "c57ff780a4e9265765e18016c159d8fec17e12deead3a546f9cc543b9b95dfc1"
     },
     {
-      "title": "UK business secretary rejects calls for new law to regulate AI",
-      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-06T10:28:41Z",
-      "categories": [
-        "ai_regulation"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "SPY"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Proposal or possibility reported; not enacted law",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "a515c450822c5857fa87f597",
-      "first_observed_at": "2026-12-06T10:57:43Z",
-      "digest": "e5116ac8e320345e16c7bf7ec778e4443773592dc9798db8cf4f186abf1d0341"
-    },
-    {
       "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
       "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
       "publisher": "The Guardian Technology",
@@ -171,32 +250,6 @@
       "id": "1f842ac0882beb2550391fcd",
       "first_observed_at": "2026-12-06T19:11:41Z",
       "digest": "f0b8b0a274f4cdf73ae1ca1038fd0d9a3694edef5cfa1c49658403ccc881e0fb"
-    },
-    {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-04T21:14:42Z",
-      "categories": [
-        "ai_economics"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "SPY"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "99fa17b2b75c805dc4040c307183a9b484aae37a8f93aa087665508cab945de7",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "562415391f95f3be2643da3e",
-      "first_observed_at": "2026-12-04T23:29:10Z",
-      "digest": "e24000ff4d2bb711cb2700000d98172981605f77606b3c6e588d391105dbda07"
     },
     {
       "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
@@ -334,62 +387,6 @@
       "id": "195aceb1742ace876d35fa55",
       "first_observed_at": "2026-12-07T23:45:53Z",
       "digest": "9d5f7cfdb8aea2eb4cbe2066f83cdc29a7adc0aa53792284bdf52118358b1650"
-    },
-    {
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-04T14:59:42Z",
-      "categories": [
-        "rates"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "cda1577ad46923ef02cb0e8d",
-      "first_observed_at": "2026-12-04T16:27:02Z",
-      "digest": "f54b0d1081d9ebdbed96d1820e9b789b42716701312a8b2d06509db37830b5e8"
-    },
-    {
-      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-04T12:17:21Z",
-      "categories": [
-        "rates"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "042f67989bcd17f0f865e0f0",
-      "first_observed_at": "2026-12-04T16:27:02Z",
-      "digest": "4ec062791f4c117b5edb7cc130439610be0044b497221d35a9781c0ebe7c3022"
     },
     {
       "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
@@ -577,7 +574,7 @@
         "Check whether it concerns model use, chip exports, electricity costs or construction.",
         "Verify effective dates and company guidance; do not infer a global ban."
       ],
-      "event_count": 3,
+      "event_count": 5,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -600,7 +597,7 @@
         "Check utilization, order cancellations, financing and customer concentration.",
         "Distinguish a lower share valuation from cash automatically moving to another country."
       ],
-      "event_count": 4,
+      "event_count": 3,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -624,7 +621,7 @@
         "Map supplier revenue by customer and destination.",
         "Review retaliation, substitution and currency exposure."
       ],
-      "event_count": 1,
+      "event_count": 2,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -649,7 +646,7 @@
         "Check real yields, dollar funding and the policy response.",
         "Separate a growth shock from an inflation shock."
       ],
-      "event_count": 8,
+      "event_count": 6,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -976,8 +973,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-12-08T08:39:19Z",
-      "attempted_at": "2026-12-08T08:39:19Z",
+      "last_success": "2026-12-08T20:56:43Z",
+      "attempted_at": "2026-12-08T20:56:43Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1267,7 +1264,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-12-08T08:39:19Z",
+      "attempted_at": "2026-12-08T20:56:43Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1279,47 +1276,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-08T08:39:13Z",
+      "checked_at": "2026-12-08T20:56:38Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-08T08:39:13Z",
+      "last_success": "2026-12-08T20:56:38Z",
       "matched": 0
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-08T08:39:13Z",
+      "checked_at": "2026-12-08T20:56:38Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-08T08:39:13Z",
+      "last_success": "2026-12-08T20:56:38Z",
       "matched": 8
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-08T08:39:13Z",
+      "checked_at": "2026-12-08T20:56:38Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-08T08:39:13Z",
-      "matched": 6
+      "last_success": "2026-12-08T20:56:38Z",
+      "matched": 5
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-08T08:39:13Z",
+      "checked_at": "2026-12-08T20:56:38Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-08T08:39:13Z",
-      "matched": 5
+      "last_success": "2026-12-08T20:56:38Z",
+      "matched": 4
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-08T08:39:13Z",
+      "checked_at": "2026-12-08T20:56:38Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1329,41 +1326,41 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-08T08:39:13Z",
+      "checked_at": "2026-12-08T20:56:38Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-08T08:39:13Z",
+      "last_success": "2026-12-08T20:56:38Z",
       "matched": 1
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-08T08:39:13Z",
+      "checked_at": "2026-12-08T20:56:38Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-08T08:39:13Z",
-      "matched": 3
+      "last_success": "2026-12-08T20:56:38Z",
+      "matched": 5
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-08T08:39:13Z",
+      "checked_at": "2026-12-08T20:56:38Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-08T08:39:13Z",
-      "matched": 1
+      "last_success": "2026-12-08T20:56:38Z",
+      "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-08T08:39:13Z",
+      "checked_at": "2026-12-08T20:56:38Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-08T08:39:13Z",
-      "matched": 1
+      "last_success": "2026-12-08T20:56:38Z",
+      "matched": 2
     }
   ],
   "gaps": [

@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-07T23:45:53Z",
-    "record_count": 159,
+    "updated_at": "2026-12-08T08:39:19Z",
+    "record_count": 160,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -4627,6 +4627,35 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "9d5f7cfdb8aea2eb4cbe2066f83cdc29a7adc0aa53792284bdf52118358b1650"
+    },
+    {
+      "id": "4680f1d4826f180702b69d6e",
+      "first_observed_at": "2026-12-08T08:39:19Z",
+      "snapshot": {
+        "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+        "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+        "publisher": "The Guardian US Politics",
+        "published_at": "2026-12-07T23:36:26Z",
+        "categories": [
+          "elections"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "d79379ec91755314977a0d11f665340ed09d3587c8c18078753684e5006357d4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "2088da60f3129b2dd0519e2a55492cc5619cfa6ac7aee4a802fd4248322ab98e"
     }
   ]
 }

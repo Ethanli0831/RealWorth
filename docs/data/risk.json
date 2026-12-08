@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-12-07T23:45:53Z",
-    "source_checked_at": "2026-12-07T23:45:47Z",
+    "built_at": "2026-12-08T08:39:19Z",
+    "source_checked_at": "2026-12-08T08:39:13Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -10,13 +10,13 @@
     "disclosure": "Risk chains are transparent scenarios, not verified causal effects, probability forecasts or AI price targets. No warnings are backdated.",
     "feeds_fetched": 8,
     "feeds_total": 9,
-    "ledger_records": 159
+    "ledger_records": 160
   },
   "events": [
     {
-      "title": "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
       "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
-      "publisher": "The Guardian Technology",
+      "publisher": "The Guardian US Politics",
       "published_at": "2026-12-07T23:36:26Z",
       "categories": [
         "elections"
@@ -36,9 +36,9 @@
       "framework_version": "event-risk-v1",
       "framework_digest": "d79379ec91755314977a0d11f665340ed09d3587c8c18078753684e5006357d4",
       "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "765a6a27d149e9277f50a456",
-      "first_observed_at": "2026-12-07T23:45:53Z",
-      "digest": "fe7972134ac7a28e0746b932c082f9a45f96ea8d4899916db72e7ea76b173441"
+      "id": "4680f1d4826f180702b69d6e",
+      "first_observed_at": "2026-12-08T08:39:19Z",
+      "digest": "2088da60f3129b2dd0519e2a55492cc5619cfa6ac7aee4a802fd4248322ab98e"
     },
     {
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
@@ -530,34 +530,6 @@
       "id": "6d6accbf6d7234c62e3112b9",
       "first_observed_at": "2026-11-27T13:46:31Z",
       "digest": "d551ce5a8562257538060b4ab81fd4effe27c22cd2fffd96fc1831b858bdf4c4"
-    },
-    {
-      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-      "publisher": "European Central Bank",
-      "published_at": "2026-11-25T17:30:00Z",
-      "categories": [
-        "rates"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "1a489d2b9891596528ae4aac",
-      "first_observed_at": "2026-11-25T20:41:50Z",
-      "digest": "49fe003ccd6169f9c9df9f3dcc84c87318fc061d7a9d75e0436e2edca385cd7b"
     }
   ],
   "categories": [
@@ -677,7 +649,7 @@
         "Check real yields, dollar funding and the policy response.",
         "Separate a growth shock from an inflation shock."
       ],
-      "event_count": 9,
+      "event_count": 8,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -1004,8 +976,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-12-07T23:45:53Z",
-      "attempted_at": "2026-12-07T23:45:53Z",
+      "last_success": "2026-12-08T08:39:19Z",
+      "attempted_at": "2026-12-08T08:39:19Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1295,7 +1267,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-12-07T23:45:53Z",
+      "attempted_at": "2026-12-08T08:39:19Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1307,47 +1279,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-07T23:45:47Z",
+      "checked_at": "2026-12-08T08:39:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-07T23:45:47Z",
+      "last_success": "2026-12-08T08:39:13Z",
       "matched": 0
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-07T23:45:47Z",
+      "checked_at": "2026-12-08T08:39:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-07T23:45:47Z",
-      "matched": 9
+      "last_success": "2026-12-08T08:39:13Z",
+      "matched": 8
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-07T23:45:47Z",
+      "checked_at": "2026-12-08T08:39:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-07T23:45:47Z",
+      "last_success": "2026-12-08T08:39:13Z",
       "matched": 6
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-07T23:45:47Z",
+      "checked_at": "2026-12-08T08:39:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-07T23:45:47Z",
+      "last_success": "2026-12-08T08:39:13Z",
       "matched": 5
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-07T23:45:47Z",
+      "checked_at": "2026-12-08T08:39:13Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1357,41 +1329,41 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-07T23:45:47Z",
+      "checked_at": "2026-12-08T08:39:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-07T23:45:47Z",
+      "last_success": "2026-12-08T08:39:13Z",
       "matched": 1
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-07T23:45:47Z",
+      "checked_at": "2026-12-08T08:39:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-07T23:45:47Z",
-      "matched": 4
+      "last_success": "2026-12-08T08:39:13Z",
+      "matched": 3
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-07T23:45:47Z",
+      "checked_at": "2026-12-08T08:39:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-07T23:45:47Z",
-      "matched": 0
+      "last_success": "2026-12-08T08:39:13Z",
+      "matched": 1
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-07T23:45:47Z",
+      "checked_at": "2026-12-08T08:39:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-07T23:45:47Z",
-      "matched": 2
+      "last_success": "2026-12-08T08:39:13Z",
+      "matched": 1
     }
   ],
   "gaps": [

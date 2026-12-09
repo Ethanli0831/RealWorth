@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checked_at": "2026-12-09T02:09:20Z",
-    "scan_started_at": "2026-12-09T02:02:58Z",
+    "checked_at": "2026-12-09T15:26:25Z",
+    "scan_started_at": "2026-12-09T15:19:57Z",
     "provider_requested": "local",
     "article_reads": 9,
     "ai_interpretations": 5,
@@ -19,6 +19,112 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+      "title": "India to release bulk whisky held in trade tariff row",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-08T11:13:22Z",
+      "historical": null,
+      "read_at": "2026-12-09T15:19:59Z",
+      "body_sha256": "e23d5e804ddef57c552e18767a04aa8e9a1a7fc89e32180cb97ec89d65f1c8d7",
+      "body_characters": 2340,
+      "model_context_characters": 2340,
+      "status": "Unavailable: AI numerical statements require exact cited source support"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-07T21:16:30Z",
+      "historical": null,
+      "read_at": "2026-12-09T15:18:40Z",
+      "body_sha256": "085e0983ccfbb849e8ec1ee7786a7d8da91afc57846b22a317cbe3f880366cac",
+      "body_characters": 3597,
+      "model_context_characters": 3597,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Nvidia shares fell after the chipmaker delayed its quarterly financial filing due to internal control weaknesses related to Jensen Huang's affair.",
+        "evidence_ids": [
+          "E1",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Nvidia delayed its financial filing",
+          "financial_channel: If risk appetite decreases, investors sell",
+          "asset_hypothesis: If liquidity tightens, investors seek safe-havens"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If geopolitical tensions rise, investors seek gold as a safe-haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, investors may shift to gold; if liquidity tightens, they may seek alternative-hedges."
+        },
+        "uncertainty": "If Huang's affair is resolved quickly, investor confidence may recover, stabilizing Nvidia's share price."
+      },
+      "evidence": {
+        "E1": "The chipmaker said those weaknesses related to Huang's affair and other policy",
+        "E4": "Nvidia shares plunged after the chipmaker delayed its quarterly financial filing following"
+      },
+      "analyzed_at": "2026-12-08T15:52:51Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-09T01:52:49Z",
+      "historical": null,
+      "read_at": "2026-12-09T15:24:01Z",
+      "body_sha256": "c37bb6eb9bfc729492c306cf05e2b019317e6ce63275a4afe4ac0fa174b1c7cf",
+      "body_characters": 4653,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Anthropic has announced safety measures for its AI models to prevent misuse in cyber-attacks, following NSA warnings about AI threats to digital security systems.",
+        "evidence_ids": [
+          "E1",
+          "E3"
+        ],
+        "chain": [
+          "reported_event: Anthropic announces safety measures for AI models",
+          "financial_channel: If risk appetite decreases, demand for safer assets increases",
+          "asset_hypothesis: If risk appetite decreases, gold and Bitcoin may see increased demand"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If risk appetite decreases, investors may seek gold as a safe-haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, Bitcoin may see mixed reactions as it is not a traditional safe-haven."
+        },
+        "uncertainty": "If risk appetite remains high, investors may not seek safer assets like gold or Bitcoin."
+      },
+      "evidence": {
+        "E1": "Writing on social media platform X, McCandlish said Anthropic had expanded its",
+        "E3": "Artificial intelligence (AI) giant Anthropic has announced safety measures to try to"
+      },
+      "analyzed_at": "2026-12-09T15:26:22Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-08T14:22:39Z",
+      "historical": null,
+      "read_at": "2026-12-09T15:26:22Z",
+      "body_sha256": "a92f1cdb01378b9c5a901129f97aea4a57040b0d432e0d0dc6e68cc49362916e",
+      "body_characters": 4116,
+      "model_context_characters": 4116,
+      "status": "Public body read; queued for AI"
+    },
+    {
       "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
       "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
       "publisher": "The Guardian Business",
@@ -28,7 +134,7 @@
       "body_sha256": "14899e8a49758148e7ebc73a08f52881781aee5fdb946afd0271a77e076b3313",
       "body_characters": 3154,
       "model_context_characters": 3154,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "Gen Z and millennials are opting for low-cost dates due to high inflation, affecting over 84% of their dating lives.",
         "evidence_ids": [
@@ -68,27 +174,27 @@
       "status": "Unavailable: No readable article container"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-      "title": "India to release bulk whisky held in trade tariff row",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
       "publisher": "BBC Business",
-      "published_at": "2026-12-08T11:13:22Z",
+      "published_at": "2026-12-08T17:47:05Z",
       "historical": null,
-      "read_at": "2026-12-09T02:05:36Z",
-      "body_sha256": "e23d5e804ddef57c552e18767a04aa8e9a1a7fc89e32180cb97ec89d65f1c8d7",
-      "body_characters": 2340,
-      "model_context_characters": 2340,
-      "status": "Unavailable: AI numerical statements require exact cited source support"
+      "read_at": "2026-12-09T15:26:25Z",
+      "body_sha256": "1b67818cbf8970728fe46f550578a3a50292abae3a495317ca03ff6b4aac8d02",
+      "body_characters": 3613,
+      "model_context_characters": 3613,
+      "status": "Public body read; queued for AI"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
-      "title": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
       "publisher": "The Guardian Technology",
-      "published_at": "2026-12-08T14:00:41Z",
+      "published_at": "2026-12-05T15:20:27Z",
       "historical": null,
-      "read_at": "2026-12-09T02:09:20Z",
-      "body_sha256": "7e1f744f23260e13d47b01475803d9fef092fae62de4724eb10154e202a0b552",
-      "body_characters": 3767,
-      "model_context_characters": 3767,
+      "read_at": "2026-12-09T15:26:25Z",
+      "body_sha256": "914c4bcf87409f251c0b90afa56de771ab2b823d77d33e41a41665bb7a2f83bd",
+      "body_characters": 5408,
+      "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
     },
     {
@@ -172,112 +278,6 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-07T21:16:30Z",
-      "historical": null,
-      "read_at": "2026-12-08T15:50:56Z",
-      "body_sha256": "085e0983ccfbb849e8ec1ee7786a7d8da91afc57846b22a317cbe3f880366cac",
-      "body_characters": 3597,
-      "model_context_characters": 3597,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Nvidia shares fell after the chipmaker delayed its quarterly financial filing due to internal control weaknesses related to Jensen Huang's affair.",
-        "evidence_ids": [
-          "E1",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: Nvidia delayed its financial filing",
-          "financial_channel: If risk appetite decreases, investors sell",
-          "asset_hypothesis: If liquidity tightens, investors seek safe-havens"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If geopolitical tensions rise, investors seek gold as a safe-haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, investors may shift to gold; if liquidity tightens, they may seek alternative-hedges."
-        },
-        "uncertainty": "If Huang's affair is resolved quickly, investor confidence may recover, stabilizing Nvidia's share price."
-      },
-      "evidence": {
-        "E1": "The chipmaker said those weaknesses related to Huang's affair and other policy",
-        "E4": "Nvidia shares plunged after the chipmaker delayed its quarterly financial filing following"
-      },
-      "analyzed_at": "2026-12-08T15:52:51Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
-      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
-      "publisher": "The Guardian US Politics",
-      "published_at": "2026-12-07T23:36:26Z",
-      "historical": null,
-      "read_at": "2026-12-08T15:48:27Z",
-      "body_sha256": "034a5c1ee970ba53879abb2513a46a625025029b203100613b5e100d12fbe45e",
-      "body_characters": 5911,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Chuck Schumer outlined Democrats' legislative priorities for the new Congress, including healthcare and tax code changes.",
-        "evidence_ids": [
-          "E2",
-          "E7"
-        ],
-        "chain": [
-          "reported_event: Schumer outlined legislative priorities",
-          "financial_channel: If healthcare and tax changes are enacted, it could affect inflation and fiscal policy",
-          "asset_hypothesis: If fiscal policy changes, it could impact asset valuations"
-        ],
-        "gold": {
-          "direction": "mixed",
-          "condition": "If healthcare and tax changes reduce inflation, gold may see less demand as a hedge; if not, gold may remain stable or increase as a store of value"
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If fiscal policy changes, it could affect risk appetite, but Bitcoin is not a clear substitute for gold"
-        },
-        "uncertainty": "If Democrats fail to pass their legislative agenda, gold and Bitcoin may not be impacted."
-      },
-      "evidence": {
-        "E2": "The incoming Senate majority leader, Chuck Schumer , on Monday announced a",
-        "E7": "Senate Democrats will also prioritize restoring premium tax credits for Affordable Care"
-      },
-      "analyzed_at": "2026-12-08T15:50:56Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-08T17:47:05Z",
-      "historical": null,
-      "read_at": "2026-12-09T02:09:20Z",
-      "body_sha256": "1b67818cbf8970728fe46f550578a3a50292abae3a495317ca03ff6b4aac8d02",
-      "body_characters": 3613,
-      "model_context_characters": 3613,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-08T14:22:39Z",
-      "historical": null,
-      "read_at": "2026-12-09T02:09:20Z",
-      "body_sha256": "a92f1cdb01378b9c5a901129f97aea4a57040b0d432e0d0dc6e68cc49362916e",
-      "body_characters": 4116,
-      "model_context_characters": 4116,
-      "status": "Public body read; queued for AI"
     }
   ]
 }

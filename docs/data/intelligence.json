@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-08T15:52:53Z",
-    "scan_started_at": "2026-12-08T15:48:26Z",
+    "checked_at": "2026-12-09T02:09:20Z",
+    "scan_started_at": "2026-12-09T02:02:58Z",
     "provider_requested": "local",
     "article_reads": 9,
     "ai_interpretations": 5,
-    "new_interpretations": 2,
+    "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,110 +19,45 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
-      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
-      "publisher": "The Guardian US Politics",
-      "published_at": "2026-12-07T23:36:26Z",
-      "historical": null,
-      "read_at": "2026-12-08T15:48:27Z",
-      "body_sha256": "034a5c1ee970ba53879abb2513a46a625025029b203100613b5e100d12fbe45e",
-      "body_characters": 5911,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "Chuck Schumer outlined Democrats' legislative priorities for the new Congress, including healthcare and tax code changes.",
-        "evidence_ids": [
-          "E2",
-          "E7"
-        ],
-        "chain": [
-          "reported_event: Schumer outlined legislative priorities",
-          "financial_channel: If healthcare and tax changes are enacted, it could affect inflation and fiscal policy",
-          "asset_hypothesis: If fiscal policy changes, it could impact asset valuations"
-        ],
-        "gold": {
-          "direction": "mixed",
-          "condition": "If healthcare and tax changes reduce inflation, gold may see less demand as a hedge; if not, gold may remain stable or increase as a store of value"
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If fiscal policy changes, it could affect risk appetite, but Bitcoin is not a clear substitute for gold"
-        },
-        "uncertainty": "If Democrats fail to pass their legislative agenda, gold and Bitcoin may not be impacted."
-      },
-      "evidence": {
-        "E2": "The incoming Senate majority leader, Chuck Schumer , on Monday announced a",
-        "E7": "Senate Democrats will also prioritize restoring premium tax credits for Affordable Care"
-      },
-      "analyzed_at": "2026-12-08T15:50:56Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-07T21:16:30Z",
-      "historical": null,
-      "read_at": "2026-12-08T15:50:56Z",
-      "body_sha256": "085e0983ccfbb849e8ec1ee7786a7d8da91afc57846b22a317cbe3f880366cac",
-      "body_characters": 3597,
-      "model_context_characters": 3597,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "Nvidia shares fell after the chipmaker delayed its quarterly financial filing due to internal control weaknesses related to Jensen Huang's affair.",
-        "evidence_ids": [
-          "E1",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: Nvidia delayed its financial filing",
-          "financial_channel: If risk appetite decreases, investors sell",
-          "asset_hypothesis: If liquidity tightens, investors seek safe-havens"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If geopolitical tensions rise, investors seek gold as a safe-haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, investors may shift to gold; if liquidity tightens, they may seek alternative-hedges."
-        },
-        "uncertainty": "If Huang's affair is resolved quickly, investor confidence may recover, stabilizing Nvidia's share price."
-      },
-      "evidence": {
-        "E1": "The chipmaker said those weaknesses related to Huang's affair and other policy",
-        "E4": "Nvidia shares plunged after the chipmaker delayed its quarterly financial filing following"
-      },
-      "analyzed_at": "2026-12-08T15:52:51Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
       "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
       "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
       "publisher": "The Guardian Business",
       "published_at": "2026-12-07T11:00:23Z",
       "historical": null,
-      "read_at": "2026-12-08T15:52:51Z",
+      "read_at": "2026-12-09T02:02:59Z",
       "body_sha256": "14899e8a49758148e7ebc73a08f52881781aee5fdb946afd0271a77e076b3313",
       "body_characters": 3154,
       "model_context_characters": 3154,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-      "title": "UK business secretary rejects calls for new law to regulate AI",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-06T10:28:41Z",
-      "historical": null,
-      "read_at": "2026-12-08T15:52:52Z",
-      "body_sha256": "c571d810f03e0ef73d0dfbdab1b2a1a72a1a188cf62378fc25198fa1ae9d62ad",
-      "body_characters": 3762,
-      "model_context_characters": 3762,
-      "status": "Public body read; queued for AI"
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Gen Z and millennials are opting for low-cost dates due to high inflation, affecting over 84% of their dating lives.",
+        "evidence_ids": [
+          "E1",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Gen Z and millennials choosing low-cost dates",
+          "financial_channel: If real wages decline, risk appetite decreases",
+          "asset_hypothesis: If risk appetite decreases, gold demand increases"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If real wages decline due to high inflation, risk appetite will decrease, leading to increased gold demand as a safe-haven asset"
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, some may seek alternative-hedge channels, but Bitcoin is not a clear safe-haven in this context"
+        },
+        "uncertainty": "If inflation eases, risk appetite may not decrease, reducing the impact on gold and alternative-hedge assets like Bitcoin."
+      },
+      "evidence": {
+        "E1": "Rising costs have affected the dating lives of over 84% of gen",
+        "E4": "With high inflation eroding young people’s wages, financial anxieties have reshaped dating"
+      },
+      "analyzed_at": "2026-12-09T02:05:33Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
@@ -133,15 +68,27 @@
       "status": "Unavailable: No readable article container"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "title": "Business secretary warns against laws to slow AI development",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+      "title": "India to release bulk whisky held in trade tariff row",
       "publisher": "BBC Business",
-      "published_at": "2026-12-06T14:43:37Z",
+      "published_at": "2026-12-08T11:13:22Z",
       "historical": null,
-      "read_at": "2026-12-08T15:52:53Z",
-      "body_sha256": "0aeff07374bdfe8971a4c497359ed6fc7af9ee076e8ed0b36ec7557dbc48d78f",
-      "body_characters": 6035,
-      "model_context_characters": 4500,
+      "read_at": "2026-12-09T02:05:36Z",
+      "body_sha256": "e23d5e804ddef57c552e18767a04aa8e9a1a7fc89e32180cb97ec89d65f1c8d7",
+      "body_characters": 2340,
+      "model_context_characters": 2340,
+      "status": "Unavailable: AI numerical statements require exact cited source support"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
+      "title": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-08T14:00:41Z",
+      "historical": null,
+      "read_at": "2026-12-09T02:09:20Z",
+      "body_sha256": "7e1f744f23260e13d47b01475803d9fef092fae62de4724eb10154e202a0b552",
+      "body_characters": 3767,
+      "model_context_characters": 3767,
       "status": "Public body read; queued for AI"
     },
     {
@@ -181,47 +128,6 @@
         "E4": "“There’s no way to produce our goods in the USA, so a"
       },
       "analyzed_at": "2026-12-08T03:45:52Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-05T15:20:27Z",
-      "historical": null,
-      "read_at": "2026-12-06T20:52:40Z",
-      "body_sha256": "f22cd1e2325f0725d823ec4f7d9773e02c7f63424fe1d72bca4b42242c32650b",
-      "body_characters": 5407,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Protesters in London and Manchester demand AI regulation, with groups from diverse backgrounds joining forces.",
-        "evidence_ids": [
-          "E1",
-          "E6"
-        ],
-        "chain": [
-          "reported_event: Protesters gather",
-          "financial_channel: If risk appetite decreases,",
-          "asset_hypothesis: If public sentiment shifts"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If public sentiment against AI increases, demand for gold as a safe-haven may rise."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If risk appetite decreases, Bitcoin may face mixed reactions as a speculative asset."
-        },
-        "uncertainty": "If the government implements strict AI regulations, the protest movement may lose momentum."
-      },
-      "evidence": {
-        "E1": "A rave in London or a packed-out working men’s club in Manchester",
-        "E6": "These rag-tag meetings culminated on Saturday as protesters gathered in central London,"
-      },
-      "analyzed_at": "2026-12-05T22:29:56Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
@@ -268,15 +174,109 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
       "publisher": "BBC Business",
-      "published_at": "2026-12-04T21:14:42Z",
+      "published_at": "2026-12-07T21:16:30Z",
       "historical": null,
-      "read_at": "2026-12-08T15:52:53Z",
-      "body_sha256": "99501df28786e42b2c9097c5386b86f419cc8147c5923ba4e0eff835319a6515",
-      "body_characters": 4921,
+      "read_at": "2026-12-08T15:50:56Z",
+      "body_sha256": "085e0983ccfbb849e8ec1ee7786a7d8da91afc57846b22a317cbe3f880366cac",
+      "body_characters": 3597,
+      "model_context_characters": 3597,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Nvidia shares fell after the chipmaker delayed its quarterly financial filing due to internal control weaknesses related to Jensen Huang's affair.",
+        "evidence_ids": [
+          "E1",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Nvidia delayed its financial filing",
+          "financial_channel: If risk appetite decreases, investors sell",
+          "asset_hypothesis: If liquidity tightens, investors seek safe-havens"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If geopolitical tensions rise, investors seek gold as a safe-haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, investors may shift to gold; if liquidity tightens, they may seek alternative-hedges."
+        },
+        "uncertainty": "If Huang's affair is resolved quickly, investor confidence may recover, stabilizing Nvidia's share price."
+      },
+      "evidence": {
+        "E1": "The chipmaker said those weaknesses related to Huang's affair and other policy",
+        "E4": "Nvidia shares plunged after the chipmaker delayed its quarterly financial filing following"
+      },
+      "analyzed_at": "2026-12-08T15:52:51Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "publisher": "The Guardian US Politics",
+      "published_at": "2026-12-07T23:36:26Z",
+      "historical": null,
+      "read_at": "2026-12-08T15:48:27Z",
+      "body_sha256": "034a5c1ee970ba53879abb2513a46a625025029b203100613b5e100d12fbe45e",
+      "body_characters": 5911,
       "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Chuck Schumer outlined Democrats' legislative priorities for the new Congress, including healthcare and tax code changes.",
+        "evidence_ids": [
+          "E2",
+          "E7"
+        ],
+        "chain": [
+          "reported_event: Schumer outlined legislative priorities",
+          "financial_channel: If healthcare and tax changes are enacted, it could affect inflation and fiscal policy",
+          "asset_hypothesis: If fiscal policy changes, it could impact asset valuations"
+        ],
+        "gold": {
+          "direction": "mixed",
+          "condition": "If healthcare and tax changes reduce inflation, gold may see less demand as a hedge; if not, gold may remain stable or increase as a store of value"
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If fiscal policy changes, it could affect risk appetite, but Bitcoin is not a clear substitute for gold"
+        },
+        "uncertainty": "If Democrats fail to pass their legislative agenda, gold and Bitcoin may not be impacted."
+      },
+      "evidence": {
+        "E2": "The incoming Senate majority leader, Chuck Schumer , on Monday announced a",
+        "E7": "Senate Democrats will also prioritize restoring premium tax credits for Affordable Care"
+      },
+      "analyzed_at": "2026-12-08T15:50:56Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-08T17:47:05Z",
+      "historical": null,
+      "read_at": "2026-12-09T02:09:20Z",
+      "body_sha256": "1b67818cbf8970728fe46f550578a3a50292abae3a495317ca03ff6b4aac8d02",
+      "body_characters": 3613,
+      "model_context_characters": 3613,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-08T14:22:39Z",
+      "historical": null,
+      "read_at": "2026-12-09T02:09:20Z",
+      "body_sha256": "a92f1cdb01378b9c5a901129f97aea4a57040b0d432e0d0dc6e68cc49362916e",
+      "body_characters": 4116,
+      "model_context_characters": 4116,
       "status": "Public body read; queued for AI"
     }
   ]

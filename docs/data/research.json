@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-09T05:33:03Z",
+    "checked_at": "2026-12-09T19:21:02Z",
     "region": "United States",
     "refresh": "15-minute scheduled scan; GitHub queue and publisher delays apply.",
     "model": "Transparent heuristic signals inspired by Dalio; not a Bridgewater model or official cycle call.",
@@ -8,7 +8,7 @@
     "analysis": "Headline-matched mechanism templates, not full-article reading, AI reporting or verified causal effects."
   },
   "macro": {
-    "checked_at": "2026-12-09T05:33:03Z",
+    "checked_at": "2026-12-09T19:21:02Z",
     "stale": false,
     "failures": [],
     "indicators": [
@@ -85,11 +85,11 @@
       {
         "id": "BAMLH0A0HYM2",
         "name": "US high-yield credit spread",
-        "value": 3.63,
+        "value": 3.6,
         "unit": "percentage points",
-        "period": "2026-12-07",
+        "period": "2026-12-08",
         "stale": false,
-        "change": 0.87,
+        "change": 0.85,
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
       },
       {
@@ -123,11 +123,111 @@
   },
   "news": [
     {
-      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09T01:52:49Z",
+      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+      "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T19:12:42Z",
       "source_id": "bbc",
       "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "policy"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+          "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-09T19:12:42Z"
+        }
+      ]
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_at": "2026-12-09T19:00:00Z",
+      "source_id": "fed",
+      "publisher": "Federal Reserve",
+      "source_kind": "Primary institutional release",
+      "topics": [
+        "policy"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Federal Reserve issues FOMC statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "publisher": "Federal Reserve",
+          "published_at": "2026-12-09T19:00:00Z"
+        }
+      ]
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "published_at": "2026-12-09T19:00:00Z",
+      "source_id": "fed",
+      "publisher": "Federal Reserve",
+      "source_kind": "Primary institutional release",
+      "topics": [
+        "policy"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+          "publisher": "Federal Reserve",
+          "published_at": "2026-12-09T19:00:00Z"
+        }
+      ]
+    },
+    {
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "published_at": "2026-12-09T17:30:00Z",
+      "source_id": "ecb",
+      "publisher": "European Central Bank",
+      "source_kind": "Primary institutional release",
+      "topics": [
+        "ai_regulation"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+          "publisher": "European Central Bank",
+          "published_at": "2026-12-09T17:30:00Z"
+        }
+      ]
+    },
+    {
+      "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+      "published_at": "2026-12-09T17:11:36Z",
+      "source_id": "guardian_technology",
+      "publisher": "The Guardian Technology",
       "source_kind": "Publisher headline",
       "topics": [
         "ai_regulation"
@@ -140,10 +240,204 @@
       },
       "related_reports": [
         {
-          "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+          "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+          "publisher": "The Guardian Technology",
+          "published_at": "2026-12-09T17:11:36Z"
+        }
+      ]
+    },
+    {
+      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T16:08:33Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "policy"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC Business",
-          "published_at": "2026-12-09T01:52:49Z"
+          "published_at": "2026-12-09T16:08:33Z"
+        }
+      ]
+    },
+    {
+      "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
+      "published_at": "2026-12-09T14:32:40Z",
+      "source_id": "guardian_technology",
+      "publisher": "The Guardian Technology",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "crypto"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
+          "publisher": "The Guardian Technology",
+          "published_at": "2026-12-09T14:32:40Z"
+        }
+      ]
+    },
+    {
+      "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
+      "published_at": "2026-12-09T14:30:17Z",
+      "source_id": "guardian_technology",
+      "publisher": "The Guardian Technology",
+      "source_kind": "Publisher headline",
+      "topics": [],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "No clear macro impact",
+        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
+      },
+      "related_reports": [
+        {
+          "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
+          "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
+          "publisher": "The Guardian Technology",
+          "published_at": "2026-12-09T14:30:17Z"
+        }
+      ]
+    },
+    {
+      "title": "‘I can’t believe you fell for that’: how to protect a vulnerable loved one from scams",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams",
+      "published_at": "2026-12-09T14:00:40Z",
+      "source_id": "guardian_technology",
+      "publisher": "The Guardian Technology",
+      "source_kind": "Publisher headline",
+      "topics": [],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "No clear macro impact",
+        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
+      },
+      "related_reports": [
+        {
+          "title": "‘I can’t believe you fell for that’: how to protect a vulnerable loved one from scams",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams",
+          "publisher": "The Guardian Technology",
+          "published_at": "2026-12-09T14:00:40Z"
+        }
+      ]
+    },
+    {
+      "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+      "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+      "published_at": "2026-12-09T11:06:49Z",
+      "source_id": "guardian",
+      "publisher": "The Guardian Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "policy"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+          "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+          "publisher": "The Guardian Business",
+          "published_at": "2026-12-09T11:06:49Z"
+        }
+      ]
+    },
+    {
+      "title": "'Oil costs are so high I boil a kettle to wash up'",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T06:38:04Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "energy"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "'Oil costs are so high I boil a kettle to wash up'",
+          "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-09T06:38:04Z"
+        }
+      ]
+    },
+    {
+      "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+      "published_at": "2026-12-09T06:00:05Z",
+      "source_id": "guardian_technology",
+      "publisher": "The Guardian Technology",
+      "source_kind": "Publisher headline",
+      "topics": [],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "No clear macro impact",
+        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
+      },
+      "related_reports": [
+        {
+          "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+          "publisher": "The Guardian Technology",
+          "published_at": "2026-12-09T06:00:05Z"
+        }
+      ]
+    },
+    {
+      "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
+      "published_at": "2026-12-09T05:00:04Z",
+      "source_id": "guardian_technology",
+      "publisher": "The Guardian Technology",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "ai_regulation"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
+          "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
+          "publisher": "The Guardian Technology",
+          "published_at": "2026-12-09T05:00:04Z"
         }
       ]
     },
@@ -169,31 +463,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC Business",
           "published_at": "2026-12-08T17:47:05Z"
-        }
-      ]
-    },
-    {
-      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-      "published_at": "2026-12-08T14:22:39Z",
-      "source_id": "guardian_technology",
-      "publisher": "The Guardian Technology",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "ai_regulation"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
-          "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-          "publisher": "The Guardian Technology",
-          "published_at": "2026-12-08T14:22:39Z"
         }
       ]
     },
@@ -273,80 +542,6 @@
       ]
     },
     {
-      "title": "Business secretary warns against laws to slow AI development",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-06T14:43:37Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "ai_regulation"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Business secretary warns against laws to slow AI development",
-          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-12-06T14:43:37Z"
-        }
-      ]
-    },
-    {
-      "title": "Do you need a back-up bank account? Why millions of people already have one",
-      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-06T00:57:49Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
-      "topics": [],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "No clear macro impact",
-        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
-      },
-      "related_reports": [
-        {
-          "title": "Do you need a back-up bank account? Why millions of people already have one",
-          "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-12-06T00:57:49Z"
-        }
-      ]
-    },
-    {
-      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-      "published_at": "2026-12-05T15:20:27Z",
-      "source_id": "guardian_technology",
-      "publisher": "The Guardian Technology",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "ai_regulation",
-        "ai_economics"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-          "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-          "publisher": "The Guardian Technology",
-          "published_at": "2026-12-05T15:20:27Z"
-        }
-      ]
-    },
-    {
       "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
       "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
       "published_at": "2026-12-05T12:00:26Z",
@@ -372,11 +567,11 @@
       ]
     },
     {
-      "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
-      "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
-      "published_at": "2026-12-04T13:41:07Z",
-      "source_id": "guardian",
-      "publisher": "The Guardian Business",
+      "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+      "published_at": "2026-12-04T14:00:56Z",
+      "source_id": "guardian_technology",
+      "publisher": "The Guardian Technology",
       "source_kind": "Publisher headline",
       "topics": [],
       "cached": false,
@@ -387,10 +582,10 @@
       },
       "related_reports": [
         {
-          "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
-          "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
-          "publisher": "The Guardian Business",
-          "published_at": "2026-12-04T13:41:07Z"
+          "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+          "publisher": "The Guardian Technology",
+          "published_at": "2026-12-04T14:00:56Z"
         }
       ]
     },
@@ -652,47 +847,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-09T05:33:03Z",
+      "checked_at": "2026-12-09T19:21:02Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T05:33:03Z",
-      "matched": 0
+      "last_success": "2026-12-09T19:21:02Z",
+      "matched": 2
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-09T05:33:03Z",
+      "checked_at": "2026-12-09T19:21:02Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T05:33:03Z",
-      "matched": 8
+      "last_success": "2026-12-09T19:21:02Z",
+      "matched": 9
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-09T05:33:03Z",
+      "checked_at": "2026-12-09T19:21:02Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T05:33:03Z",
+      "last_success": "2026-12-09T19:21:02Z",
       "matched": 6
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-09T05:33:03Z",
+      "checked_at": "2026-12-09T19:21:02Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T05:33:03Z",
+      "last_success": "2026-12-09T19:21:02Z",
       "matched": 4
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-09T05:33:03Z",
+      "checked_at": "2026-12-09T19:21:02Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -702,41 +897,41 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-09T05:33:03Z",
+      "checked_at": "2026-12-09T19:21:02Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T05:33:03Z",
+      "last_success": "2026-12-09T19:21:02Z",
       "matched": 1
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-09T05:33:03Z",
+      "checked_at": "2026-12-09T19:21:02Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T05:33:03Z",
-      "matched": 3
+      "last_success": "2026-12-09T19:21:02Z",
+      "matched": 8
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-09T05:33:03Z",
+      "checked_at": "2026-12-09T19:21:02Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T05:33:03Z",
+      "last_success": "2026-12-09T19:21:02Z",
       "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-09T05:33:03Z",
+      "checked_at": "2026-12-09T19:21:02Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T05:33:03Z",
-      "matched": 3
+      "last_success": "2026-12-09T19:21:02Z",
+      "matched": 1
     }
   ],
   "sources": [

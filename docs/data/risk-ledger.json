@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-08T20:56:43Z",
-    "record_count": 165,
+    "updated_at": "2026-12-09T05:33:08Z",
+    "record_count": 166,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -4798,6 +4798,34 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "b762441e0922341f3bbf6ce24a381d359c64658b37f1cc83994b5fea26ad1a82"
+    },
+    {
+      "id": "ef090f7135095962c991b8f1",
+      "first_observed_at": "2026-12-09T05:33:08Z",
+      "snapshot": {
+        "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+        "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-09T01:52:49Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "39b9c0e9b51a5cc1448de6d2767eea13a0107aa7f58f42a129d43c5b1324f1ea"
     }
   ]
 }

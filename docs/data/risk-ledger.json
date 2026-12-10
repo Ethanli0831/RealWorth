@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-09T19:21:08Z",
-    "record_count": 175,
+    "updated_at": "2026-12-10T08:23:51Z",
+    "record_count": 178,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -5090,6 +5090,96 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "2c93ee9659ebf3e925e70b20963afe0abb8ef1f6d9bcb54e69885c683ab6dbcf"
+    },
+    {
+      "id": "81e0b01280802f3db1cd57cc",
+      "first_observed_at": "2026-12-10T08:23:51Z",
+      "snapshot": {
+        "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+        "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-10T02:11:31Z",
+        "categories": [
+          "growth"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "15fceee2932d3982f99570c393cee785424b5f365cd0711d789d44177099c20a",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "5f9464d6fa3f253fead2a022872292fabfb70b00d4d4f9c0de80633b9b9f9088"
+    },
+    {
+      "id": "7b1a4ed419558b3d61e6f3c3",
+      "first_observed_at": "2026-12-10T08:23:51Z",
+      "snapshot": {
+        "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+        "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-09T21:05:59Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "a8d5a126c2ac9c6eca62bbc85823f21856e7701de4de824413de1c4cba2229fe"
+    },
+    {
+      "id": "81ea0d445f7942a52ea4bac6",
+      "first_observed_at": "2026-12-10T08:23:51Z",
+      "snapshot": {
+        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-09T21:02:37Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "1996d42a4d6c0133640ac47b347c2706cbe07512c7c142af011d22973ab32b77"
     }
   ]
 }

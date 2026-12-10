@@ -1,10 +1,160 @@
 {
   "meta": {
-    "updated_at": "2026-12-09T19:21:08Z",
+    "updated_at": "2026-12-10T08:23:50Z",
     "retention_days": 120,
     "verification": "Bitcoin: first completed 5-minute bar at/after target, at most 5 minutes late. ETFs: scheduled session close. Missing target data never becomes a fabricated outcome."
   },
   "records": [
+    {
+      "id": "GLD|2026-12-11T21:00:00Z|2026-12-09T21:00:00Z",
+      "ticker": "GLD",
+      "issued_at": "2026-12-10T08:23:50Z",
+      "target_at": "2026-12-11T21:00:00Z",
+      "anchor_at": "2026-12-09T21:00:00Z",
+      "anchor_price": 352.70999146,
+      "levels": {
+        "q10": 342.2446,
+        "q30": 348.881,
+        "q40": 350.2546,
+        "q50": 352.1204,
+        "q60": 354.8339,
+        "q70": 356.4966,
+        "q90": 363.9536
+      },
+      "model": "empirical-log-return-quantiles-v2",
+      "training_observations": 252,
+      "horizon_sessions": 2,
+      "status": "Pending future observation",
+      "backtest": {
+        "observations": 90,
+        "coverage_percent": 78.89,
+        "mean_abs_price_error_percent": 1.768,
+        "random_walk_error_percent": 1.758,
+        "horizon_sessions": 2,
+        "method": "Walk-forward: each 2-session prediction uses 252 prior completed matching-horizon log returns. Overlapping training outcomes are not independent. Daily-close proxy for Bitcoin intraday 24h forecasts, not prospective accuracy."
+      },
+      "issued_digest": "3cf3b19ec12b61e036355e06add4d3e51acae97c3bbbbb2d39f530157581fc5f"
+    },
+    {
+      "id": "SPY|2026-12-11T21:00:00Z|2026-12-09T21:00:00Z",
+      "ticker": "SPY",
+      "issued_at": "2026-12-10T08:23:50Z",
+      "target_at": "2026-12-11T21:00:00Z",
+      "anchor_at": "2026-12-09T21:00:00Z",
+      "anchor_price": 724.75,
+      "levels": {
+        "q10": 713.7093,
+        "q30": 721.1247,
+        "q40": 722.7337,
+        "q50": 726.0483,
+        "q60": 728.0029,
+        "q70": 729.5577,
+        "q90": 735.2913
+      },
+      "model": "empirical-log-return-quantiles-v2",
+      "training_observations": 252,
+      "horizon_sessions": 2,
+      "status": "Pending future observation",
+      "backtest": {
+        "observations": 90,
+        "coverage_percent": 77.78,
+        "mean_abs_price_error_percent": 1.108,
+        "random_walk_error_percent": 1.087,
+        "horizon_sessions": 2,
+        "method": "Walk-forward: each 2-session prediction uses 252 prior completed matching-horizon log returns. Overlapping training outcomes are not independent. Daily-close proxy for Bitcoin intraday 24h forecasts, not prospective accuracy."
+      },
+      "issued_digest": "1ccfa41e07821d4f969917256ae0949fc71e8c338f9f5e516d4c3e7268e08978"
+    },
+    {
+      "id": "BIL|2026-12-11T21:00:00Z|2026-12-09T21:00:00Z",
+      "ticker": "BIL",
+      "issued_at": "2026-12-10T08:23:50Z",
+      "target_at": "2026-12-11T21:00:00Z",
+      "anchor_at": "2026-12-09T21:00:00Z",
+      "anchor_price": 91.47000122,
+      "levels": {
+        "q10": 91.47,
+        "q30": 91.49,
+        "q40": 91.49,
+        "q50": 91.49,
+        "q60": 91.5,
+        "q70": 91.5,
+        "q90": 91.51
+      },
+      "model": "empirical-log-return-quantiles-v2",
+      "training_observations": 252,
+      "horizon_sessions": 2,
+      "status": "Pending future observation",
+      "backtest": {
+        "observations": 90,
+        "coverage_percent": 75.56,
+        "mean_abs_price_error_percent": 0.041,
+        "random_walk_error_percent": 0.055,
+        "horizon_sessions": 2,
+        "method": "Walk-forward: each 2-session prediction uses 252 prior completed matching-horizon log returns. Overlapping training outcomes are not independent. Daily-close proxy for Bitcoin intraday 24h forecasts, not prospective accuracy."
+      },
+      "issued_digest": "3d5585cc62ca0e23c9099b8ab61ee30ec374ef670cd15e96a3a85e2c9e6cf4b1"
+    },
+    {
+      "id": "TLT|2026-12-11T21:00:00Z|2026-12-09T21:00:00Z",
+      "ticker": "TLT",
+      "issued_at": "2026-12-10T08:23:50Z",
+      "target_at": "2026-12-11T21:00:00Z",
+      "anchor_at": "2026-12-09T21:00:00Z",
+      "anchor_price": 81.06999969,
+      "levels": {
+        "q10": 80.0802,
+        "q30": 80.6561,
+        "q40": 80.891,
+        "q50": 81.0514,
+        "q60": 81.1896,
+        "q70": 81.3646,
+        "q90": 81.9144
+      },
+      "model": "empirical-log-return-quantiles-v2",
+      "training_observations": 252,
+      "horizon_sessions": 2,
+      "status": "Pending future observation",
+      "backtest": {
+        "observations": 90,
+        "coverage_percent": 65.56,
+        "mean_abs_price_error_percent": 0.813,
+        "random_walk_error_percent": 0.805,
+        "horizon_sessions": 2,
+        "method": "Walk-forward: each 2-session prediction uses 252 prior completed matching-horizon log returns. Overlapping training outcomes are not independent. Daily-close proxy for Bitcoin intraday 24h forecasts, not prospective accuracy."
+      },
+      "issued_digest": "07cee4c32bfe985b1fda86b52709724754db8a7d358ed7ae3f6f1b6c79148dd5"
+    },
+    {
+      "id": "BTC-USD|2026-12-10",
+      "ticker": "BTC-USD",
+      "issued_at": "2026-12-10T08:23:49Z",
+      "target_at": "2026-12-11T08:25:00Z",
+      "anchor_at": "2026-12-10T08:23:46Z",
+      "anchor_price": 48245.22,
+      "levels": {
+        "q10": 47066.1835,
+        "q30": 47872.9065,
+        "q40": 48109.0754,
+        "q50": 48238.8615,
+        "q60": 48402.0024,
+        "q70": 48614.3518,
+        "q90": 49221.1632
+      },
+      "model": "empirical-log-return-quantiles-v2",
+      "training_observations": 252,
+      "horizon_sessions": 1,
+      "status": "Pending future observation",
+      "backtest": {
+        "observations": 90,
+        "coverage_percent": 77.78,
+        "mean_abs_price_error_percent": 1.874,
+        "random_walk_error_percent": 1.87,
+        "horizon_sessions": 1,
+        "method": "Walk-forward: each 1-session prediction uses 252 prior completed matching-horizon log returns. Overlapping training outcomes are not independent. Daily-close proxy for Bitcoin intraday 24h forecasts, not prospective accuracy."
+      },
+      "issued_digest": "2772897d024914620738e2e480d7b485d5cdf030cc9f30d601fa1f6f7bb91b74"
+    },
     {
       "id": "GLD|2026-12-10T21:00:00Z|2026-12-08T21:00:00Z",
       "ticker": "GLD",
@@ -131,7 +281,6 @@
       "issued_at": "2026-12-09T05:33:06Z",
       "target_at": "2026-12-10T05:35:00Z",
       "anchor_at": "2026-12-09T05:33:02Z",
-      "anchor_price": 47578.45,
       "levels": {
         "q10": 46415.7083,
         "q30": 47211.282,
@@ -144,7 +293,7 @@
       "model": "empirical-log-return-quantiles-v2",
       "training_observations": 252,
       "horizon_sessions": 1,
-      "status": "Pending future observation",
+      "status": "Verified against later observation",
       "backtest": {
         "observations": 90,
         "coverage_percent": 78.89,
@@ -153,7 +302,13 @@
         "horizon_sessions": 1,
         "method": "Walk-forward: each 1-session prediction uses 252 prior completed matching-horizon log returns. Overlapping training outcomes are not independent. Daily-close proxy for Bitcoin intraday 24h forecasts, not prospective accuracy."
       },
-      "issued_digest": "a201187bc2d4af99d799fa594e4f5279dc659e57ef5b3ce2bad63ccc0a5a5bdc"
+      "issued_digest": "a201187bc2d4af99d799fa594e4f5279dc659e57ef5b3ce2bad63ccc0a5a5bdc",
+      "verified_at": "2026-12-10T08:23:49Z",
+      "realized_at": "2026-12-10T05:35:00Z",
+      "actual_return_percent": 2.2307,
+      "median_error_percent": -2.1949,
+      "inside_outer_band": false,
+      "observation_lag_seconds": 0
     },
     {
       "id": "TLT|2026-12-09T21:00:00Z|2026-12-07T21:00:00Z",
@@ -161,7 +316,6 @@
       "issued_at": "2026-12-08T08:39:19Z",
       "target_at": "2026-12-09T21:00:00Z",
       "anchor_at": "2026-12-07T21:00:00Z",
-      "anchor_price": 80.62999725,
       "levels": {
         "q10": 79.6456,
         "q30": 80.1974,
@@ -174,7 +328,7 @@
       "model": "empirical-log-return-quantiles-v2",
       "training_observations": 252,
       "horizon_sessions": 2,
-      "status": "Pending future observation",
+      "status": "Verified against later observation",
       "backtest": {
         "observations": 90,
         "coverage_percent": 65.56,
@@ -183,7 +337,13 @@
         "horizon_sessions": 2,
         "method": "Walk-forward: each 2-session prediction uses 252 prior completed matching-horizon log returns. Overlapping training outcomes are not independent. Daily-close proxy for Bitcoin intraday 24h forecasts, not prospective accuracy."
       },
-      "issued_digest": "9816317a7f80f4549cfd31ae0684a429f976c710f45b1d9c9a63f91434e3a07d"
+      "issued_digest": "9816317a7f80f4549cfd31ae0684a429f976c710f45b1d9c9a63f91434e3a07d",
+      "verified_at": "2026-12-10T08:23:49Z",
+      "realized_at": "2026-12-09T21:00:00Z",
+      "actual_return_percent": 0.5457,
+      "median_error_percent": -0.5715,
+      "inside_outer_band": true,
+      "observation_lag_seconds": 0
     },
     {
       "id": "SPY|2026-12-09T21:00:00Z|2026-12-07T21:00:00Z",
@@ -191,7 +351,6 @@
       "issued_at": "2026-12-08T08:39:18Z",
       "target_at": "2026-12-09T21:00:00Z",
       "anchor_at": "2026-12-07T21:00:00Z",
-      "anchor_price": 721.14001465,
       "levels": {
         "q10": 710.1543,
         "q30": 717.6006,
@@ -204,7 +363,7 @@
       "model": "empirical-log-return-quantiles-v2",
       "training_observations": 252,
       "horizon_sessions": 2,
-      "status": "Pending future observation",
+      "status": "Verified against later observation",
       "backtest": {
         "observations": 90,
         "coverage_percent": 75.56,
@@ -213,7 +372,13 @@
         "horizon_sessions": 2,
         "method": "Walk-forward: each 2-session prediction uses 252 prior completed matching-horizon log returns. Overlapping training outcomes are not independent. Daily-close proxy for Bitcoin intraday 24h forecasts, not prospective accuracy."
       },
-      "issued_digest": "05d62906667c5268deb345dd8a07a4f481e2ab8060876e980a82931dac08ec57"
+      "issued_digest": "05d62906667c5268deb345dd8a07a4f481e2ab8060876e980a82931dac08ec57",
+      "verified_at": "2026-12-10T08:23:49Z",
+      "realized_at": "2026-12-09T21:00:00Z",
+      "actual_return_percent": 0.5006,
+      "median_error_percent": -0.3199,
+      "inside_outer_band": true,
+      "observation_lag_seconds": 0
     },
     {
       "id": "BIL|2026-12-09T21:00:00Z|2026-12-07T21:00:00Z",
@@ -221,7 +386,6 @@
       "issued_at": "2026-12-08T08:39:18Z",
       "target_at": "2026-12-09T21:00:00Z",
       "anchor_at": "2026-12-07T21:00:00Z",
-      "anchor_price": 91.44999695,
       "levels": {
         "q10": 91.45,
         "q30": 91.47,
@@ -234,7 +398,7 @@
       "model": "empirical-log-return-quantiles-v2",
       "training_observations": 252,
       "horizon_sessions": 2,
-      "status": "Pending future observation",
+      "status": "Verified against later observation",
       "backtest": {
         "observations": 90,
         "coverage_percent": 74.44,
@@ -243,7 +407,13 @@
         "horizon_sessions": 2,
         "method": "Walk-forward: each 2-session prediction uses 252 prior completed matching-horizon log returns. Overlapping training outcomes are not independent. Daily-close proxy for Bitcoin intraday 24h forecasts, not prospective accuracy."
       },
-      "issued_digest": "e9096f91d52d27917e1c4556f698c79654cbe2b294d650a262d3fff09e974099"
+      "issued_digest": "e9096f91d52d27917e1c4556f698c79654cbe2b294d650a262d3fff09e974099",
+      "verified_at": "2026-12-10T08:23:49Z",
+      "realized_at": "2026-12-09T21:00:00Z",
+      "actual_return_percent": 0.0219,
+      "median_error_percent": -0.0,
+      "inside_outer_band": true,
+      "observation_lag_seconds": 0
     },
     {
       "id": "BTC-USD|2026-12-08",
@@ -286,7 +456,6 @@
       "issued_at": "2026-12-08T08:39:17Z",
       "target_at": "2026-12-09T21:00:00Z",
       "anchor_at": "2026-12-07T21:00:00Z",
-      "anchor_price": 346.38000488,
       "levels": {
         "q10": 336.1024,
         "q30": 342.6197,
@@ -299,7 +468,7 @@
       "model": "empirical-log-return-quantiles-v2",
       "training_observations": 252,
       "horizon_sessions": 2,
-      "status": "Pending future observation",
+      "status": "Verified against later observation",
       "backtest": {
         "observations": 90,
         "coverage_percent": 78.89,
@@ -308,7 +477,13 @@
         "horizon_sessions": 2,
         "method": "Walk-forward: each 2-session prediction uses 252 prior completed matching-horizon log returns. Overlapping training outcomes are not independent. Daily-close proxy for Bitcoin intraday 24h forecasts, not prospective accuracy."
       },
-      "issued_digest": "bc9bfa5d96d8aaf88074d205db983ccfbcf9de5dcc6b1d5d92f3fc83f8136063"
+      "issued_digest": "bc9bfa5d96d8aaf88074d205db983ccfbcf9de5dcc6b1d5d92f3fc83f8136063",
+      "verified_at": "2026-12-10T08:23:49Z",
+      "realized_at": "2026-12-09T21:00:00Z",
+      "actual_return_percent": 1.8275,
+      "median_error_percent": -1.9588,
+      "inside_outer_band": true,
+      "observation_lag_seconds": 0
     },
     {
       "id": "TLT|2026-12-08T21:00:00Z|2026-12-07T21:00:00Z",

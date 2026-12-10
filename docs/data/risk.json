@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-12-09T19:21:08Z",
-    "source_checked_at": "2026-12-09T19:21:02Z",
+    "built_at": "2026-12-10T08:23:51Z",
+    "source_checked_at": "2026-12-10T08:23:46Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -10,7 +10,7 @@
     "disclosure": "Risk chains are transparent scenarios, not verified causal effects, probability forecasts or AI price targets. No warnings are backdated.",
     "feeds_fetched": 8,
     "feeds_total": 9,
-    "ledger_records": 175
+    "ledger_records": 178
   },
   "events": [
     {
@@ -66,32 +66,6 @@
       "digest": "26d5253d32faa2bd132068f0d47473c0f2b6f6aa905d0a6f189acef1c4290bdf"
     },
     {
-      "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-09T05:00:04Z",
-      "categories": [
-        "ai_regulation"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "SPY"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "418abe1cda5c41afd7033b96",
-      "first_observed_at": "2026-12-09T19:21:08Z",
-      "digest": "2c93ee9659ebf3e925e70b20963afe0abb8ef1f6d9bcb54e69885c683ab6dbcf"
-    },
-    {
       "title": "World on borrowed time with AI safety, Microsoft warns",
       "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC Business",
@@ -143,32 +117,6 @@
       "id": "81f47a623dcbe44d6a81ca01",
       "first_observed_at": "2026-12-08T20:56:43Z",
       "digest": "6eef9ae9178fce4fe90fe74e45272321ac1accbeb5d7e70ec8bb27c9ee1466a7"
-    },
-    {
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-07T21:16:30Z",
-      "categories": [
-        "ai_economics"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "SPY"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "99fa17b2b75c805dc4040c307183a9b484aae37a8f93aa087665508cab945de7",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "c1d72d7c4233672b7e68d708",
-      "first_observed_at": "2026-12-07T23:45:53Z",
-      "digest": "92ff26270e0004bc98bc9158f701854cc6ed92223cc4b13b6ab7acc30e8f0f24"
     },
     {
       "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
@@ -279,6 +227,90 @@
       "digest": "7c1905c3830165fb97e09797be7f85ed2a7e66500de85b12c894400124b846c0"
     },
     {
+      "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-10T02:11:31Z",
+      "categories": [
+        "growth"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY",
+        "TLT"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "15fceee2932d3982f99570c393cee785424b5f365cd0711d789d44177099c20a",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "81e0b01280802f3db1cd57cc",
+      "first_observed_at": "2026-12-10T08:23:51Z",
+      "digest": "5f9464d6fa3f253fead2a022872292fabfb70b00d4d4f9c0de80633b9b9f9088"
+    },
+    {
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-09T21:05:59Z",
+      "categories": [
+        "rates"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY",
+        "TLT"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "7b1a4ed419558b3d61e6f3c3",
+      "first_observed_at": "2026-12-10T08:23:51Z",
+      "digest": "a8d5a126c2ac9c6eca62bbc85823f21856e7701de4de824413de1c4cba2229fe"
+    },
+    {
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-09T21:02:37Z",
+      "categories": [
+        "rates"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY",
+        "TLT"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "81ea0d445f7942a52ea4bac6",
+      "first_observed_at": "2026-12-10T08:23:51Z",
+      "digest": "1996d42a4d6c0133640ac47b347c2706cbe07512c7c142af011d22973ab32b77"
+    },
+    {
       "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
       "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC Business",
@@ -363,34 +395,6 @@
       "digest": "297bf07b5df244ba497770bf0b83d245e45dbc56730168d09df90f9d9e712e53"
     },
     {
-      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-09T16:08:33Z",
-      "categories": [
-        "rates"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "d17627e7d8680e926cafe7a4",
-      "first_observed_at": "2026-12-09T19:21:08Z",
-      "digest": "9d8d280bbb1dcd78cf134883602c681369f58a869ca112fa8f5ea797ed67d91b"
-    },
-    {
       "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
       "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
       "publisher": "The Guardian Business",
@@ -445,34 +449,6 @@
       "id": "9846355138a65bfdd073cffa",
       "first_observed_at": "2026-12-09T19:21:08Z",
       "digest": "28a8f50cc9cddc0c87261e655fb0fd5379e143bfcd164ebdffedd650f3df0d68"
-    },
-    {
-      "title": "Scheduled FOMC meeting final day",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "publisher": "Federal Reserve",
-      "published_at": null,
-      "categories": [
-        "rates"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Official scheduled release",
-      "stage": "Schedule retrieved from issuer; timing may change",
-      "legal_effective_at": null,
-      "scheduled_at": "2026-12-09T05:00:00Z",
-      "date_precision": "Date only; decision time not inferred",
-      "framework_version": "event-risk-v1",
-      "evidence": "Official schedule, not a prediction of the outcome or market direction.",
-      "id": "2100a0292cd9b883191420e5",
-      "first_observed_at": "2026-11-07T18:08:17Z",
-      "digest": "479566df9a598e96ffb6d33a3fbe0615df7107cfdb112f53aa6a8b7530b121f0"
     },
     {
       "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
@@ -613,34 +589,6 @@
       "id": "fdce009f5ea343d1a451e8bc",
       "first_observed_at": "2026-11-27T13:46:31Z",
       "digest": "741b8369ae86cf3e6d15cc14671286c179de16430aa2f7b2cc212210de7e86da"
-    },
-    {
-      "title": "ECB Consumer Expectations Survey results – October 2026",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-      "publisher": "European Central Bank",
-      "published_at": "2026-11-27T09:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "6d6accbf6d7234c62e3112b9",
-      "first_observed_at": "2026-11-27T13:46:31Z",
-      "digest": "d551ce5a8562257538060b4ab81fd4effe27c22cd2fffd96fc1831b858bdf4c4"
     }
   ],
   "categories": [
@@ -688,7 +636,7 @@
         "Check whether it concerns model use, chip exports, electricity costs or construction.",
         "Verify effective dates and company guidance; do not infer a global ban."
       ],
-      "event_count": 4,
+      "event_count": 3,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -711,7 +659,7 @@
         "Check utilization, order cancellations, financing and customer concentration.",
         "Distinguish a lower share valuation from cash automatically moving to another country."
       ],
-      "event_count": 2,
+      "event_count": 1,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -760,7 +708,7 @@
         "Check real yields, dollar funding and the policy response.",
         "Separate a growth shock from an inflation shock."
       ],
-      "event_count": 11,
+      "event_count": 10,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -956,8 +904,8 @@
         "Compare employment, spending and credit rather than relying on a single release.",
         "Review export/customer exposure and the scope of local policy support."
       ],
-      "event_count": 0,
-      "coverage": "No matching evidence in selected feeds; risk not ruled out"
+      "event_count": 1,
+      "coverage": "Limited selected-headline coverage"
     },
     {
       "id": "crypto_access",
@@ -1087,8 +1035,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-12-09T19:21:08Z",
-      "attempted_at": "2026-12-09T19:21:08Z",
+      "last_success": "2026-12-10T08:23:51Z",
+      "attempted_at": "2026-12-10T08:23:51Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1378,7 +1326,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-12-09T19:21:08Z",
+      "attempted_at": "2026-12-10T08:23:51Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1390,47 +1338,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
+      "last_success": "2026-12-10T08:23:46Z",
       "matched": 2
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
-      "matched": 9
+      "last_success": "2026-12-10T08:23:46Z",
+      "matched": 8
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
-      "matched": 6
+      "last_success": "2026-12-10T08:23:46Z",
+      "matched": 7
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
+      "last_success": "2026-12-10T08:23:46Z",
       "matched": 4
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1440,40 +1388,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
+      "last_success": "2026-12-10T08:23:46Z",
       "matched": 1
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
-      "matched": 8
+      "last_success": "2026-12-10T08:23:46Z",
+      "matched": 6
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
+      "last_success": "2026-12-10T08:23:46Z",
       "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
+      "last_success": "2026-12-10T08:23:46Z",
       "matched": 1
     }
   ],

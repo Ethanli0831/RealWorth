@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-09T19:21:02Z",
+    "checked_at": "2026-12-10T08:23:46Z",
     "region": "United States",
     "refresh": "15-minute scheduled scan; GitHub queue and publisher delays apply.",
     "model": "Transparent heuristic signals inspired by Dalio; not a Bridgewater model or official cycle call.",
@@ -8,7 +8,7 @@
     "analysis": "Headline-matched mechanism templates, not full-article reading, AI reporting or verified causal effects."
   },
   "macro": {
-    "checked_at": "2026-12-09T19:21:02Z",
+    "checked_at": "2026-12-10T08:23:46Z",
     "stale": false,
     "failures": [],
     "indicators": [
@@ -95,21 +95,21 @@
       {
         "id": "DFII10",
         "name": "10-year Treasury real yield",
-        "value": 2.89,
+        "value": 2.88,
         "unit": "%",
-        "period": "2026-12-07",
+        "period": "2026-12-08",
         "stale": false,
-        "change": 0.7,
+        "change": 0.67,
         "source": "https://fred.stlouisfed.org/series/DFII10"
       },
       {
         "id": "T10Y3M",
         "name": "10-year minus 3-month Treasury yield",
-        "value": 0.64,
+        "value": 0.54,
         "unit": "percentage points",
-        "period": "2026-12-08",
+        "period": "2026-12-09",
         "stale": false,
-        "change": -0.12,
+        "change": -0.2,
         "source": "https://fred.stlouisfed.org/series/T10Y3M"
       }
     ],
@@ -122,6 +122,104 @@
     "outlook": "If growth keeps slowing while inflation rises, watch for a policy trade-off. If inflation eases without worsening credit or employment, a softer adjustment is more plausible. These are conditional scenarios, not probability forecasts."
   },
   "news": [
+    {
+      "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+      "published_at": "2026-12-10T02:11:31Z",
+      "source_id": "guardian_technology",
+      "publisher": "The Guardian Technology",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "growth"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+          "publisher": "The Guardian Technology",
+          "published_at": "2026-12-10T02:11:31Z"
+        }
+      ]
+    },
+    {
+      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T23:05:22Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "No clear macro impact",
+        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
+      },
+      "related_reports": [
+        {
+          "title": "Can $34,000 buy you a decent job in China? This family thought so",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-09T23:05:22Z"
+        }
+      ]
+    },
+    {
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T21:05:59Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "policy"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-09T21:05:59Z"
+        }
+      ]
+    },
+    {
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T21:02:37Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "policy"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-09T21:02:37Z"
+        }
+      ]
+    },
     {
       "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
       "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
@@ -248,31 +346,6 @@
       ]
     },
     {
-      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09T16:08:33Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "policy"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-12-09T16:08:33Z"
-        }
-      ]
-    },
-    {
       "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
       "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
       "published_at": "2026-12-09T14:32:40Z",
@@ -298,30 +371,7 @@
       ]
     },
     {
-      "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
-      "published_at": "2026-12-09T14:30:17Z",
-      "source_id": "guardian_technology",
-      "publisher": "The Guardian Technology",
-      "source_kind": "Publisher headline",
-      "topics": [],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "No clear macro impact",
-        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
-      },
-      "related_reports": [
-        {
-          "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
-          "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
-          "publisher": "The Guardian Technology",
-          "published_at": "2026-12-09T14:30:17Z"
-        }
-      ]
-    },
-    {
-      "title": "‘I can’t believe you fell for that’: how to protect a vulnerable loved one from scams",
+      "title": "‘Human emotions get exploited’: how to protect a vulnerable loved one from scams",
       "url": "https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams",
       "published_at": "2026-12-09T14:00:40Z",
       "source_id": "guardian_technology",
@@ -336,7 +386,7 @@
       },
       "related_reports": [
         {
-          "title": "‘I can’t believe you fell for that’: how to protect a vulnerable loved one from scams",
+          "title": "‘Human emotions get exploited’: how to protect a vulnerable loved one from scams",
           "url": "https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams",
           "publisher": "The Guardian Technology",
           "published_at": "2026-12-09T14:00:40Z"
@@ -394,54 +444,6 @@
       ]
     },
     {
-      "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
-      "published_at": "2026-12-09T06:00:05Z",
-      "source_id": "guardian_technology",
-      "publisher": "The Guardian Technology",
-      "source_kind": "Publisher headline",
-      "topics": [],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "No clear macro impact",
-        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
-      },
-      "related_reports": [
-        {
-          "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
-          "publisher": "The Guardian Technology",
-          "published_at": "2026-12-09T06:00:05Z"
-        }
-      ]
-    },
-    {
-      "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
-      "published_at": "2026-12-09T05:00:04Z",
-      "source_id": "guardian_technology",
-      "publisher": "The Guardian Technology",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "ai_regulation"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
-          "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
-          "publisher": "The Guardian Technology",
-          "published_at": "2026-12-09T05:00:04Z"
-        }
-      ]
-    },
-    {
       "title": "World on borrowed time with AI safety, Microsoft warns",
       "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-08T17:47:05Z",
@@ -488,31 +490,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC Business",
           "published_at": "2026-12-08T11:13:22Z"
-        }
-      ]
-    },
-    {
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-07T21:16:30Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "ai_economics"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-12-07T21:16:30Z"
         }
       ]
     },
@@ -792,31 +769,6 @@
       ]
     },
     {
-      "title": "ECB Consumer Expectations Survey results – October 2026",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-      "published_at": "2026-11-27T09:00:00Z",
-      "source_id": "ecb",
-      "publisher": "European Central Bank",
-      "source_kind": "Primary institutional release",
-      "topics": [
-        "policy"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "ECB Consumer Expectations Survey results – October 2026",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-          "publisher": "European Central Bank",
-          "published_at": "2026-11-27T09:00:00Z"
-        }
-      ]
-    },
-    {
       "title": "A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
       "url": "https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech",
       "published_at": "2026-11-26T10:00:52Z",
@@ -847,47 +799,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
+      "last_success": "2026-12-10T08:23:46Z",
       "matched": 2
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
-      "matched": 9
+      "last_success": "2026-12-10T08:23:46Z",
+      "matched": 8
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
-      "matched": 6
+      "last_success": "2026-12-10T08:23:46Z",
+      "matched": 7
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
+      "last_success": "2026-12-10T08:23:46Z",
       "matched": 4
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -897,40 +849,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
+      "last_success": "2026-12-10T08:23:46Z",
       "matched": 1
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
-      "matched": 8
+      "last_success": "2026-12-10T08:23:46Z",
+      "matched": 6
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
+      "last_success": "2026-12-10T08:23:46Z",
       "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-09T19:21:02Z",
+      "checked_at": "2026-12-10T08:23:46Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-09T19:21:02Z",
+      "last_success": "2026-12-10T08:23:46Z",
       "matched": 1
     }
   ],

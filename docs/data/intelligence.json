@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-09T15:26:25Z",
-    "scan_started_at": "2026-12-09T15:19:57Z",
+    "checked_at": "2026-12-10T05:59:19Z",
+    "scan_started_at": "2026-12-10T05:54:00Z",
     "provider_requested": "local",
-    "article_reads": 9,
-    "ai_interpretations": 5,
-    "new_interpretations": 1,
+    "article_reads": 6,
+    "ai_interpretations": 3,
+    "new_interpretations": 2,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,110 +19,61 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-      "title": "India to release bulk whisky held in trade tariff row",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-08T11:13:22Z",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "publisher": "Federal Reserve",
+      "published_at": "2026-12-09T19:00:00Z",
       "historical": null,
-      "read_at": "2026-12-09T15:19:59Z",
-      "body_sha256": "e23d5e804ddef57c552e18767a04aa8e9a1a7fc89e32180cb97ec89d65f1c8d7",
-      "body_characters": 2340,
-      "model_context_characters": 2340,
-      "status": "Unavailable: AI numerical statements require exact cited source support"
+      "status": "Unavailable: Insufficient public article text"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-07T21:16:30Z",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-04T13:00:00Z",
       "historical": null,
-      "read_at": "2026-12-09T15:18:40Z",
-      "body_sha256": "085e0983ccfbb849e8ec1ee7786a7d8da91afc57846b22a317cbe3f880366cac",
-      "body_characters": 3597,
-      "model_context_characters": 3597,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Nvidia shares fell after the chipmaker delayed its quarterly financial filing due to internal control weaknesses related to Jensen Huang's affair.",
-        "evidence_ids": [
-          "E1",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: Nvidia delayed its financial filing",
-          "financial_channel: If risk appetite decreases, investors sell",
-          "asset_hypothesis: If liquidity tightens, investors seek safe-havens"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If geopolitical tensions rise, investors seek gold as a safe-haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, investors may shift to gold; if liquidity tightens, they may seek alternative-hedges."
-        },
-        "uncertainty": "If Huang's affair is resolved quickly, investor confidence may recover, stabilizing Nvidia's share price."
-      },
-      "evidence": {
-        "E1": "The chipmaker said those weaknesses related to Huang's affair and other policy",
-        "E4": "Nvidia shares plunged after the chipmaker delayed its quarterly financial filing following"
-      },
-      "analyzed_at": "2026-12-08T15:52:51Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+      "status": "Unavailable: No readable article container"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-09T01:52:49Z",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
+      "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-09T14:32:40Z",
       "historical": null,
-      "read_at": "2026-12-09T15:24:01Z",
-      "body_sha256": "c37bb6eb9bfc729492c306cf05e2b019317e6ce63275a4afe4ac0fa174b1c7cf",
-      "body_characters": 4653,
+      "read_at": "2026-12-10T05:54:03Z",
+      "body_sha256": "90770a0794f720b739386b118d09b048024da8d6f74ce9975942b69973f385b1",
+      "body_characters": 5194,
       "model_context_characters": 4500,
       "status": "AI interpretation generated · not independently verified",
       "analysis": {
-        "summary": "Anthropic has announced safety measures for its AI models to prevent misuse in cyber-attacks, following NSA warnings about AI threats to digital security systems.",
+        "summary": "An east London datacentre will be financed using a cryptocurrency firm linked to Donald Trump.",
         "evidence_ids": [
-          "E1",
-          "E3"
+          "E6",
+          "E7"
         ],
         "chain": [
-          "reported_event: Anthropic announces safety measures for AI models",
-          "financial_channel: If risk appetite decreases, demand for safer assets increases",
-          "asset_hypothesis: If risk appetite decreases, gold and Bitcoin may see increased demand"
+          "reported_event: Datacentre financed with crypto firm",
+          "financial_channel: If funding costs decrease, capital intensity may be reduced",
+          "asset_hypothesis: If alternative finance channels open, traditional banks may be bypassed"
         ],
         "gold": {
           "direction": "up",
-          "condition": "If risk appetite decreases, investors may seek gold as a safe-haven."
+          "condition": "If inflationary pressures persist, gold may be seen as a hedge"
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If risk appetite decreases, Bitcoin may see mixed reactions as it is not a traditional safe-haven."
+          "condition": "If risk appetite remains high, Bitcoin may be unaffected; if liquidity concerns arise, Bitcoin may face selling pressure"
         },
-        "uncertainty": "If risk appetite remains high, investors may not seek safer assets like gold or Bitcoin."
+        "uncertainty": "If the cryptocurrency firm fails, the project may face funding issues."
       },
       "evidence": {
-        "E1": "Writing on social media platform X, McCandlish said Anthropic had expanded its",
-        "E3": "Artificial intelligence (AI) giant Anthropic has announced safety measures to try to"
+        "E6": "An east London datacentre set to be one of the biggest developments",
+        "E7": "Digital Reef, a UK developer, plans to build a datacentre the size"
       },
-      "analyzed_at": "2026-12-09T15:26:22Z",
+      "analyzed_at": "2026-12-10T05:56:59Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-08T14:22:39Z",
-      "historical": null,
-      "read_at": "2026-12-09T15:26:22Z",
-      "body_sha256": "a92f1cdb01378b9c5a901129f97aea4a57040b0d432e0d0dc6e68cc49362916e",
-      "body_characters": 4116,
-      "model_context_characters": 4116,
-      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
@@ -130,7 +81,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-07T11:00:23Z",
       "historical": null,
-      "read_at": "2026-12-09T02:02:59Z",
+      "read_at": "2026-12-10T05:53:12Z",
       "body_sha256": "14899e8a49758148e7ebc73a08f52881781aee5fdb946afd0271a77e076b3313",
       "body_characters": 3154,
       "model_context_characters": 3154,
@@ -166,118 +117,97 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-04T13:00:00Z",
-      "historical": null,
-      "status": "Unavailable: No readable article container"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
       "publisher": "BBC Business",
-      "published_at": "2026-12-08T17:47:05Z",
+      "published_at": "2026-12-09T19:12:42Z",
       "historical": null,
-      "read_at": "2026-12-09T15:26:25Z",
-      "body_sha256": "1b67818cbf8970728fe46f550578a3a50292abae3a495317ca03ff6b4aac8d02",
-      "body_characters": 3613,
-      "model_context_characters": 3613,
-      "status": "Public body read; queued for AI"
+      "status": "Unavailable: Insufficient public article text"
     },
     {
-      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-05T15:20:27Z",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "title": "Federal Reserve issues FOMC statement",
+      "publisher": "Federal Reserve",
+      "published_at": "2026-12-09T19:00:00Z",
       "historical": null,
-      "read_at": "2026-12-09T15:26:25Z",
-      "body_sha256": "914c4bcf87409f251c0b90afa56de771ab2b823d77d33e41a41665bb7a2f83bd",
-      "body_characters": 5408,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
+      "status": "Unavailable: Insufficient public article text"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
-      "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-05T12:00:26Z",
-      "historical": null,
-      "read_at": "2026-12-08T03:43:51Z",
-      "body_sha256": "1988321a5a1a5a323ada56a1e5ace9a60d196b6627c16f990efb0c0c71b7df7b",
-      "body_characters": 6630,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "US small retailers are struggling with Trump tariffs on imports, particularly affecting holiday goods and increasing costs.",
-        "evidence_ids": [
-          "E3",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: Trump tariffs on imports",
-          "financial_channel: If supply chain disruptions continue, prices will rise",
-          "asset_hypothesis: If retailers cannot pass costs to consumers, profits will decline"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global supply chain disruptions persist, gold may be seen as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite remains low but supply chain issues affect liquidity, Bitcoin may be seen as a hedge."
-        },
-        "uncertainty": "If the US economy strengthens, small retailers may benefit from increased consumer spending, reducing the impact of tariffs."
-      },
-      "evidence": {
-        "E3": "Store owners reliant on imported goods say slew of levies means they",
-        "E4": "“There’s no way to produce our goods in the USA, so a"
-      },
-      "analyzed_at": "2026-12-08T03:45:52Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
       "publisher": "European Central Bank",
-      "published_at": "2026-12-04T08:15:00Z",
+      "published_at": "2026-12-09T17:30:00Z",
       "historical": null,
-      "read_at": "2026-12-08T03:45:53Z",
-      "body_sha256": "6ed8e122321809d1bec0c0fca7cbf3b574662c72078c0c1a457b62094432a146",
-      "body_characters": 12523,
+      "read_at": "2026-12-10T05:57:00Z",
+      "body_sha256": "c2c68ce79aa2aa67fe8a528bf58518a565f37d34cd0b5236fe48096dbe861b54",
+      "body_characters": 18000,
       "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
+      "status": "AI interpretation generated · not independently verified",
       "analysis": {
-        "summary": "Boris Vujčić discusses the AI opportunity for the euro area and the ECB, emphasizing the need for Europe to develop its own AI infrastructure to avoid dependency on external providers.",
+        "summary": "Frank Elderson discusses AI's impact on banking and emerging risks to cryptography, emphasizing the need for investment in European capital markets.",
         "evidence_ids": [
-          "E2",
-          "E4"
+          "E5",
+          "E6"
         ],
         "chain": [
-          "reported_event: AI adoption reshapes policy environment",
-          "financial_channel: If AI adoption accelerates, central banks' policy decisions may change",
-          "asset_hypothesis: If Europe develops its own AI, it could reduce dependency on external providers"
+          "reported_event: AI's impact on banking",
+          "financial_channel: If AI adoption increases, funding costs may rise",
+          "asset_hypothesis: If banks shift to risk-bearing equity, asset values may fluctuate"
         ],
         "gold": {
           "direction": "up",
-          "condition": "If AI adoption leads to economic growth, central banks may tighten monetary policy, increasing gold demand as a hedge."
+          "condition": "If geopolitical risks increase, gold may be seen as a safer haven."
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If AI adoption increases risk appetite, Bitcoin may face competition from other assets; if it slows risk appetite, Bitcoin could benefit as a safe-haven."
+          "condition": "If risk appetite shifts, Bitcoin may be seen as a riskier alternative to gold."
         },
-        "uncertainty": "If AI development in Europe is delayed, the ECB may not achieve its goal of reducing dependency on external providers, potentially leaving the euro area vulnerable."
+        "uncertainty": "If AI adoption is too slow, it may not significantly impact banking operations."
       },
       "evidence": {
-        "E2": "They also matter for central banks because these developments will ultimately reshape",
-        "E4": "The AI build-out is therefore shaping the policy environment in which central"
+        "E5": "AI has enormous potential to transform how businesses operate, compete and create",
+        "E6": "Cutting-edge innovation involving high uncertainty requires risk-bearing equity rather than traditional bank"
       },
-      "analyzed_at": "2026-12-08T03:47:42Z",
+      "analyzed_at": "2026-12-10T05:59:18Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+      "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-09T17:11:36Z",
+      "historical": null,
+      "read_at": "2026-12-10T05:59:19Z",
+      "body_sha256": "e0d8c9c86c282923fe60ef4f293e11dfb5321a3de38d0e6c39e9206e6bce5b57",
+      "body_characters": 3234,
+      "model_context_characters": 3234,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+      "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-09T11:06:49Z",
+      "historical": null,
+      "read_at": "2026-12-10T05:59:19Z",
+      "body_sha256": "48a446d4a8c29c25f45439e5015e7a007e2814b2928fcd4a7c806fac6f864751",
+      "body_characters": 2887,
+      "model_context_characters": 2887,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-09T16:08:33Z",
+      "historical": null,
+      "read_at": "2026-12-10T05:59:19Z",
+      "body_sha256": "ec6b5be9b1f4bffbcf1b52934d145f56a96d583cd9d3da219e188a7c2fd073a1",
+      "body_characters": 6039,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
     }
   ]
 }

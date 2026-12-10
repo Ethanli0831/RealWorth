@@ -1,10 +1,10 @@
 {
   "meta": {
-    "checked_at": "2026-12-10T05:59:19Z",
-    "scan_started_at": "2026-12-10T05:54:00Z",
+    "checked_at": "2026-12-10T23:26:05Z",
+    "scan_started_at": "2026-12-10T23:21:18Z",
     "provider_requested": "local",
-    "article_reads": 6,
-    "ai_interpretations": 3,
+    "article_reads": 7,
+    "ai_interpretations": 4,
     "new_interpretations": 2,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
@@ -17,6 +17,149 @@
       "published_at": null,
       "historical": true,
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "title": "Federal Reserve issues FOMC statement",
+      "publisher": "Federal Reserve",
+      "published_at": "2026-12-09T19:00:00Z",
+      "historical": null,
+      "status": "Unavailable: Insufficient public article text"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-09T17:30:00Z",
+      "historical": null,
+      "read_at": "2026-12-10T23:20:36Z",
+      "body_sha256": "c2c68ce79aa2aa67fe8a528bf58518a565f37d34cd0b5236fe48096dbe861b54",
+      "body_characters": 18000,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Frank Elderson discusses AI's impact on banking and emerging risks to cryptography, emphasizing the need for investment in European capital markets.",
+        "evidence_ids": [
+          "E5",
+          "E6"
+        ],
+        "chain": [
+          "reported_event: AI's impact on banking",
+          "financial_channel: If AI adoption increases, funding costs may rise",
+          "asset_hypothesis: If banks shift to risk-bearing equity, asset values may fluctuate"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If geopolitical risks increase, gold may be seen as a safer haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite shifts, Bitcoin may be seen as a riskier alternative to gold."
+        },
+        "uncertainty": "If AI adoption is too slow, it may not significantly impact banking operations."
+      },
+      "evidence": {
+        "E5": "AI has enormous potential to transform how businesses operate, compete and create",
+        "E6": "Cutting-edge innovation involving high uncertainty requires risk-bearing equity rather than traditional bank"
+      },
+      "analyzed_at": "2026-12-10T05:59:18Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+      "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-09T11:06:49Z",
+      "historical": null,
+      "read_at": "2026-12-10T23:21:19Z",
+      "body_sha256": "48a446d4a8c29c25f45439e5015e7a007e2814b2928fcd4a7c806fac6f864751",
+      "body_characters": 2887,
+      "model_context_characters": 2887,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Trump’s aide Natalie Harp emailed Fed officials urging rate cuts before the expected rate hike.",
+        "evidence_ids": [
+          "E3",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Trump’s aide urged Fed rate cuts",
+          "financial_channel: If Fed rate hikes, borrowing costs increase",
+          "asset_hypothesis: If borrowing costs increase, risk appetite decreases"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If risk appetite decreases, gold is seen as a safe-haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, Bitcoin may lose some appeal as a safe-haven, but if liquidity tightens, it could gain traction."
+        },
+        "uncertainty": "If the Fed decides to keep rates unchanged, the pressure on borrowing costs would be alleviated, reducing the urgency for rate cuts."
+      },
+      "evidence": {
+        "E3": "An aide to Donald Trump wrote to Federal Reserve officials urging them",
+        "E4": "The Fed is widely expected to increase key interest rates in the"
+      },
+      "analyzed_at": "2026-12-10T23:23:48Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+      "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-09T17:11:36Z",
+      "historical": null,
+      "read_at": "2026-12-10T23:23:48Z",
+      "body_sha256": "e0d8c9c86c282923fe60ef4f293e11dfb5321a3de38d0e6c39e9206e6bce5b57",
+      "body_characters": 3234,
+      "model_context_characters": 3234,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "A Chinese AI model, Kimi K3.1 Pro, is as effective as a US model in cyber-attacks, raising concerns about AI proliferation and hacking risks.",
+        "evidence_ids": [
+          "E5",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: A Chinese AI model is as effective as a US model in cyber-attacks.",
+          "financial_channel: If risk appetite increases, investors may seek alternative hedging channels.",
+          "asset_hypothesis: If liquidity tightens, gold may see increased demand as a safe-haven."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If liquidity tightens, investors may seek gold as a safe-haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite increases, Bitcoin may face competition from alternative assets; if liquidity tightens, it may benefit as a store of value."
+        },
+        "uncertainty": "If the AI model's capabilities are not widely adopted, the risk to cyber-defenses may be mitigated."
+      },
+      "evidence": {
+        "E5": "An openly available Chinese AI model is now just as good at",
+        "E4": "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business"
+      },
+      "analyzed_at": "2026-12-10T23:26:03Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-09T21:02:37Z",
+      "historical": null,
+      "read_at": "2026-12-10T23:26:03Z",
+      "body_sha256": "a52f230999f2113023e10e3ebf557d0698baacc178bf202096d31c78079bf170",
+      "body_characters": 3715,
+      "model_context_characters": 3715,
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
@@ -33,47 +176,6 @@
       "published_at": "2026-12-04T13:00:00Z",
       "historical": null,
       "status": "Unavailable: No readable article container"
-    },
-    {
-      "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
-      "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-09T14:32:40Z",
-      "historical": null,
-      "read_at": "2026-12-10T05:54:03Z",
-      "body_sha256": "90770a0794f720b739386b118d09b048024da8d6f74ce9975942b69973f385b1",
-      "body_characters": 5194,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "An east London datacentre will be financed using a cryptocurrency firm linked to Donald Trump.",
-        "evidence_ids": [
-          "E6",
-          "E7"
-        ],
-        "chain": [
-          "reported_event: Datacentre financed with crypto firm",
-          "financial_channel: If funding costs decrease, capital intensity may be reduced",
-          "asset_hypothesis: If alternative finance channels open, traditional banks may be bypassed"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If inflationary pressures persist, gold may be seen as a hedge"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite remains high, Bitcoin may be unaffected; if liquidity concerns arise, Bitcoin may face selling pressure"
-        },
-        "uncertainty": "If the cryptocurrency firm fails, the project may face funding issues."
-      },
-      "evidence": {
-        "E6": "An east London datacentre set to be one of the biggest developments",
-        "E7": "Digital Reef, a UK developer, plans to build a datacentre the size"
-      },
-      "analyzed_at": "2026-12-10T05:56:59Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
@@ -117,93 +219,24 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-09T19:12:42Z",
-      "historical": null,
-      "status": "Unavailable: Insufficient public article text"
-    },
-    {
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "title": "Federal Reserve issues FOMC statement",
-      "publisher": "Federal Reserve",
-      "published_at": "2026-12-09T19:00:00Z",
-      "historical": null,
-      "status": "Unavailable: Insufficient public article text"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-09T17:30:00Z",
-      "historical": null,
-      "read_at": "2026-12-10T05:57:00Z",
-      "body_sha256": "c2c68ce79aa2aa67fe8a528bf58518a565f37d34cd0b5236fe48096dbe861b54",
-      "body_characters": 18000,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "Frank Elderson discusses AI's impact on banking and emerging risks to cryptography, emphasizing the need for investment in European capital markets.",
-        "evidence_ids": [
-          "E5",
-          "E6"
-        ],
-        "chain": [
-          "reported_event: AI's impact on banking",
-          "financial_channel: If AI adoption increases, funding costs may rise",
-          "asset_hypothesis: If banks shift to risk-bearing equity, asset values may fluctuate"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If geopolitical risks increase, gold may be seen as a safer haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite shifts, Bitcoin may be seen as a riskier alternative to gold."
-        },
-        "uncertainty": "If AI adoption is too slow, it may not significantly impact banking operations."
-      },
-      "evidence": {
-        "E5": "AI has enormous potential to transform how businesses operate, compete and create",
-        "E6": "Cutting-edge innovation involving high uncertainty requires risk-bearing equity rather than traditional bank"
-      },
-      "analyzed_at": "2026-12-10T05:59:18Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-      "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+      "title": "AI attacks targeted at least 17 US states’ unemployment systems",
       "publisher": "The Guardian Technology",
-      "published_at": "2026-12-09T17:11:36Z",
+      "published_at": "2026-12-10T02:11:31Z",
       "historical": null,
-      "read_at": "2026-12-10T05:59:19Z",
-      "body_sha256": "e0d8c9c86c282923fe60ef4f293e11dfb5321a3de38d0e6c39e9206e6bce5b57",
-      "body_characters": 3234,
-      "model_context_characters": 3234,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-      "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-09T11:06:49Z",
-      "historical": null,
-      "read_at": "2026-12-10T05:59:19Z",
-      "body_sha256": "48a446d4a8c29c25f45439e5015e7a007e2814b2928fcd4a7c806fac6f864751",
-      "body_characters": 2887,
-      "model_context_characters": 2887,
+      "read_at": "2026-12-10T23:26:04Z",
+      "body_sha256": "d401886aecdf9d09b62095496878002f514352440040513cc33268cfe94641f0",
+      "body_characters": 2373,
+      "model_context_characters": 2373,
       "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
       "publisher": "BBC Business",
-      "published_at": "2026-12-09T16:08:33Z",
+      "published_at": "2026-12-09T21:05:59Z",
       "historical": null,
-      "read_at": "2026-12-10T05:59:19Z",
+      "read_at": "2026-12-10T23:26:05Z",
       "body_sha256": "ec6b5be9b1f4bffbcf1b52934d145f56a96d583cd9d3da219e188a7c2fd073a1",
       "body_characters": 6039,
       "model_context_characters": 4500,

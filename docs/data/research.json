@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-10T08:23:46Z",
+    "checked_at": "2026-12-11T01:56:17Z",
     "region": "United States",
     "refresh": "15-minute scheduled scan; GitHub queue and publisher delays apply.",
     "model": "Transparent heuristic signals inspired by Dalio; not a Bridgewater model or official cycle call.",
@@ -8,7 +8,7 @@
     "analysis": "Headline-matched mechanism templates, not full-article reading, AI reporting or verified causal effects."
   },
   "macro": {
-    "checked_at": "2026-12-10T08:23:46Z",
+    "checked_at": "2026-12-11T01:56:17Z",
     "stale": false,
     "failures": [],
     "indicators": [
@@ -25,11 +25,11 @@
       {
         "id": "CPIAUCSL",
         "name": "CPI inflation, year over year",
-        "value": null,
+        "value": 3.733,
         "unit": "%",
-        "period": "2026-10",
+        "period": "2026-11",
         "stale": false,
-        "change": null,
+        "change": -0.434,
         "source": "https://fred.stlouisfed.org/series/CPIAUCSL"
       },
       {
@@ -85,43 +85,118 @@
       {
         "id": "BAMLH0A0HYM2",
         "name": "US high-yield credit spread",
-        "value": 3.6,
+        "value": 3.65,
         "unit": "percentage points",
-        "period": "2026-12-08",
+        "period": "2026-12-09",
         "stale": false,
-        "change": 0.85,
+        "change": 0.87,
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
       },
       {
         "id": "DFII10",
         "name": "10-year Treasury real yield",
-        "value": 2.88,
+        "value": 2.81,
         "unit": "%",
-        "period": "2026-12-08",
+        "period": "2026-12-09",
         "stale": false,
-        "change": 0.67,
+        "change": 0.61,
         "source": "https://fred.stlouisfed.org/series/DFII10"
       },
       {
         "id": "T10Y3M",
         "name": "10-year minus 3-month Treasury yield",
-        "value": 0.54,
+        "value": 0.57,
         "unit": "percentage points",
-        "period": "2026-12-09",
+        "period": "2026-12-10",
         "stale": false,
-        "change": -0.2,
+        "change": -0.19,
         "source": "https://fred.stlouisfed.org/series/T10Y3M"
       }
     ],
     "weather": "Mixed or incomplete readings",
     "growth_direction": "Broadly flat",
-    "inflation_direction": "Unknown",
-    "short_cycle": "Incomplete short-cycle evidence",
+    "inflation_direction": "Falling",
+    "short_cycle": "Partial short-cycle signals · labour baseline unavailable",
     "pressure_flags": [],
     "long_cycle": "Not identified: these US indicators do not establish a complete long-term debt-cycle phase.",
     "outlook": "If growth keeps slowing while inflation rises, watch for a policy trade-off. If inflation eases without worsening credit or employment, a softer adjustment is more plausible. These are conditional scenarios, not probability forecasts."
   },
   "news": [
+    {
+      "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+      "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+      "published_at": "2026-12-10T22:02:47Z",
+      "source_id": "guardian",
+      "publisher": "The Guardian Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "ai_economics"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+          "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+          "publisher": "The Guardian Business",
+          "published_at": "2026-12-10T22:02:47Z"
+        }
+      ]
+    },
+    {
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T19:28:58Z",
+      "source_id": "bbc_technology",
+      "publisher": "BBC Technology",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "ai_regulation"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Technology",
+          "published_at": "2026-12-10T19:28:58Z"
+        }
+      ]
+    },
+    {
+      "title": "US inflation steady at 3.7% - here's what is happening with prices",
+      "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T14:37:50Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "inflation"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "US inflation steady at 3.7% - here's what is happening with prices",
+          "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-10T14:37:50Z"
+        }
+      ]
+    },
     {
       "title": "AI attacks targeted at least 17 US states’ unemployment systems",
       "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
@@ -148,7 +223,7 @@
       ]
     },
     {
-      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
       "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-09T23:05:22Z",
       "source_id": "bbc",
@@ -163,10 +238,36 @@
       },
       "related_reports": [
         {
-          "title": "Can $34,000 buy you a decent job in China? This family thought so",
+          "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
           "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC Business",
           "published_at": "2026-12-09T23:05:22Z"
+        }
+      ]
+    },
+    {
+      "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+      "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+      "published_at": "2026-12-09T22:49:18Z",
+      "source_id": "guardian",
+      "publisher": "The Guardian Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "policy",
+        "inflation"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+          "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+          "publisher": "The Guardian Business",
+          "published_at": "2026-12-09T22:49:18Z"
         }
       ]
     },
@@ -321,31 +422,6 @@
       ]
     },
     {
-      "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-      "published_at": "2026-12-09T17:11:36Z",
-      "source_id": "guardian_technology",
-      "publisher": "The Guardian Technology",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "ai_regulation"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
-          "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-          "publisher": "The Guardian Technology",
-          "published_at": "2026-12-09T17:11:36Z"
-        }
-      ]
-    },
-    {
       "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
       "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
       "published_at": "2026-12-09T14:32:40Z",
@@ -367,29 +443,6 @@
           "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
           "publisher": "The Guardian Technology",
           "published_at": "2026-12-09T14:32:40Z"
-        }
-      ]
-    },
-    {
-      "title": "‘Human emotions get exploited’: how to protect a vulnerable loved one from scams",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams",
-      "published_at": "2026-12-09T14:00:40Z",
-      "source_id": "guardian_technology",
-      "publisher": "The Guardian Technology",
-      "source_kind": "Publisher headline",
-      "topics": [],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "No clear macro impact",
-        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
-      },
-      "related_reports": [
-        {
-          "title": "‘Human emotions get exploited’: how to protect a vulnerable loved one from scams",
-          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams",
-          "publisher": "The Guardian Technology",
-          "published_at": "2026-12-09T14:00:40Z"
         }
       ]
     },
@@ -419,14 +472,15 @@
       ]
     },
     {
-      "title": "'Oil costs are so high I boil a kettle to wash up'",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09T06:38:04Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
+      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "published_at": "2026-12-05T15:20:27Z",
+      "source_id": "guardian_technology",
+      "publisher": "The Guardian Technology",
       "source_kind": "Publisher headline",
       "topics": [
-        "energy"
+        "ai_regulation",
+        "ai_economics"
       ],
       "cached": false,
       "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
@@ -436,85 +490,10 @@
       },
       "related_reports": [
         {
-          "title": "'Oil costs are so high I boil a kettle to wash up'",
-          "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-12-09T06:38:04Z"
-        }
-      ]
-    },
-    {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-08T17:47:05Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "ai_regulation"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "World on borrowed time with AI safety, Microsoft warns",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-12-08T17:47:05Z"
-        }
-      ]
-    },
-    {
-      "title": "India to release bulk whisky held in trade tariff row",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-08T11:13:22Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "trade"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "India to release bulk whisky held in trade tariff row",
-          "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-12-08T11:13:22Z"
-        }
-      ]
-    },
-    {
-      "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
-      "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
-      "published_at": "2026-12-07T11:00:23Z",
-      "source_id": "guardian",
-      "publisher": "The Guardian Business",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "inflation"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
-          "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
-          "publisher": "The Guardian Business",
-          "published_at": "2026-12-07T11:00:23Z"
+          "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+          "publisher": "The Guardian Technology",
+          "published_at": "2026-12-05T15:20:27Z"
         }
       ]
     },
@@ -767,31 +746,6 @@
           "published_at": "2026-11-27T09:52:24Z"
         }
       ]
-    },
-    {
-      "title": "A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
-      "url": "https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech",
-      "published_at": "2026-11-26T10:00:52Z",
-      "source_id": "guardian_technology",
-      "publisher": "The Guardian Technology",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "ai_economics"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
-          "url": "https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech",
-          "publisher": "The Guardian Technology",
-          "published_at": "2026-11-26T10:00:52Z"
-        }
-      ]
     }
   ],
   "feed_health": [
@@ -799,47 +753,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-10T08:23:46Z",
+      "checked_at": "2026-12-11T01:56:17Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-10T08:23:46Z",
+      "last_success": "2026-12-11T01:56:17Z",
       "matched": 2
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-10T08:23:46Z",
+      "checked_at": "2026-12-11T01:56:17Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-10T08:23:46Z",
+      "last_success": "2026-12-11T01:56:17Z",
       "matched": 8
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-10T08:23:46Z",
+      "checked_at": "2026-12-11T01:56:17Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-10T08:23:46Z",
-      "matched": 7
+      "last_success": "2026-12-11T01:56:17Z",
+      "matched": 6
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-10T08:23:46Z",
+      "checked_at": "2026-12-11T01:56:17Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-10T08:23:46Z",
-      "matched": 4
+      "last_success": "2026-12-11T01:56:17Z",
+      "matched": 5
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-10T08:23:46Z",
+      "checked_at": "2026-12-11T01:56:17Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -849,40 +803,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-10T08:23:46Z",
+      "checked_at": "2026-12-11T01:56:17Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-10T08:23:46Z",
+      "last_success": "2026-12-11T01:56:17Z",
       "matched": 1
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-10T08:23:46Z",
+      "checked_at": "2026-12-11T01:56:17Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-10T08:23:46Z",
-      "matched": 6
+      "last_success": "2026-12-11T01:56:17Z",
+      "matched": 4
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-10T08:23:46Z",
+      "checked_at": "2026-12-11T01:56:17Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-10T08:23:46Z",
-      "matched": 0
+      "last_success": "2026-12-11T01:56:17Z",
+      "matched": 1
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-10T08:23:46Z",
+      "checked_at": "2026-12-11T01:56:17Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-10T08:23:46Z",
+      "last_success": "2026-12-11T01:56:17Z",
       "matched": 1
     }
   ],

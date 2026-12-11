@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-10T08:23:51Z",
-    "record_count": 178,
+    "updated_at": "2026-12-11T01:56:54Z",
+    "record_count": 182,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -5180,6 +5180,125 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "1996d42a4d6c0133640ac47b347c2706cbe07512c7c142af011d22973ab32b77"
+    },
+    {
+      "id": "77ec1d795660b8b619c6a43f",
+      "first_observed_at": "2026-12-11T01:56:54Z",
+      "snapshot": {
+        "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+        "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+        "publisher": "The Guardian Business",
+        "published_at": "2026-12-10T22:02:47Z",
+        "categories": [
+          "ai_economics",
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "5fee3fe9d46796a58c47825ce767e0ee0f5f351057c2046194672c86140a1ad2",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "25e2807e13c0fad49584e3df3cf9385588cda265489e4cf107102f0ee281ad08"
+    },
+    {
+      "id": "6bc7ef768054e446b86e2f50",
+      "first_observed_at": "2026-12-11T01:56:54Z",
+      "snapshot": {
+        "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+        "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Technology",
+        "published_at": "2026-12-10T19:28:58Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "25d6abf96b59ca4e15f4c9e87b5142bb871f9ecab72a45d4a97dff6227bc7ae3"
+    },
+    {
+      "id": "b59e7a70dec832b6ccd6164d",
+      "first_observed_at": "2026-12-11T01:56:54Z",
+      "snapshot": {
+        "title": "US inflation steady at 3.7% - here's what is happening with prices",
+        "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-10T14:37:50Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "fb0a2fb03e03410b18fd8649bbabc7084347d941d995146f8bbb1576bf7a3f77"
+    },
+    {
+      "id": "825d821e599081a2347bf1ca",
+      "first_observed_at": "2026-12-11T01:56:54Z",
+      "snapshot": {
+        "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+        "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+        "publisher": "The Guardian Business",
+        "published_at": "2026-12-09T22:49:18Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "c0e6288c25dacef70e01a350f4bcc033495d9a8f77d31f4dd3bd4cae4a19c5ed"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-11T01:56:54Z",
-    "record_count": 182,
+    "updated_at": "2026-12-11T17:59:17Z",
+    "record_count": 184,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -5299,6 +5299,66 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "c0e6288c25dacef70e01a350f4bcc033495d9a8f77d31f4dd3bd4cae4a19c5ed"
+    },
+    {
+      "id": "265d1d23729a7f06a867a44f",
+      "first_observed_at": "2026-12-11T17:59:17Z",
+      "snapshot": {
+        "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+        "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-11T13:53:36Z",
+        "categories": [
+          "energy"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "5db450b8212195b9f0b0bb0d4620538ae9f33e2f863cf131c8553c7efa4846a4"
+    },
+    {
+      "id": "c7996456a47403d05da03202",
+      "first_observed_at": "2026-12-11T17:59:17Z",
+      "snapshot": {
+        "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+        "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+        "publisher": "The Guardian Business",
+        "published_at": "2026-12-11T10:10:35Z",
+        "categories": [
+          "energy"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "f6ff70fe3183237324f0e85f7be18d8d8149206c9cde27dadbb0b0d60fc4cf1b"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-12-11T01:56:54Z",
-    "source_checked_at": "2026-12-11T01:56:17Z",
+    "built_at": "2026-12-11T17:59:17Z",
+    "source_checked_at": "2026-12-11T17:58:40Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -10,7 +10,7 @@
     "disclosure": "Risk chains are transparent scenarios, not verified causal effects, probability forecasts or AI price targets. No warnings are backdated.",
     "feeds_fetched": 8,
     "feeds_total": 9,
-    "ledger_records": 182
+    "ledger_records": 184
   },
   "events": [
     {
@@ -202,6 +202,62 @@
       "id": "d3e584000166d77587ab69c9",
       "first_observed_at": "2026-11-30T22:56:46Z",
       "digest": "8b4cc9d8fff9e1d3eb2f456409e3d0c67fdf465e993a027ccf164fe1183e6250"
+    },
+    {
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-11T13:53:36Z",
+      "categories": [
+        "energy"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY",
+        "TLT"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "265d1d23729a7f06a867a44f",
+      "first_observed_at": "2026-12-11T17:59:17Z",
+      "digest": "5db450b8212195b9f0b0bb0d4620538ae9f33e2f863cf131c8553c7efa4846a4"
+    },
+    {
+      "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+      "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-11T10:10:35Z",
+      "categories": [
+        "energy"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY",
+        "TLT"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "c7996456a47403d05da03202",
+      "first_observed_at": "2026-12-11T17:59:17Z",
+      "digest": "f6ff70fe3183237324f0e85f7be18d8d8149206c9cde27dadbb0b0d60fc4cf1b"
     },
     {
       "title": "US inflation steady at 3.7% - here's what is happening with prices",
@@ -510,62 +566,6 @@
       "id": "9f9ac67b8c5fcfe6cb2ebbf7",
       "first_observed_at": "2026-12-02T09:30:55Z",
       "digest": "fe299fbfa17dda57de80aeca9a752004754310d312cf55f2629785712e465f3c"
-    },
-    {
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "publisher": "European Central Bank",
-      "published_at": "2026-11-27T14:00:00Z",
-      "categories": [
-        "rates"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "47b714888fd98ebd2eabc188",
-      "first_observed_at": "2026-11-27T22:22:51Z",
-      "digest": "f9461e2e8f189aad0d920a05ddee7e1ee1c5348fb342fa9c03c76e548c898884"
-    },
-    {
-      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-      "publisher": "ScienceDaily Physics",
-      "published_at": "2026-11-27T09:52:24Z",
-      "categories": [
-        "energy"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "fdce009f5ea343d1a451e8bc",
-      "first_observed_at": "2026-11-27T13:46:31Z",
-      "digest": "741b8369ae86cf3e6d15cc14671286c179de16430aa2f7b2cc212210de7e86da"
     }
   ],
   "categories": [
@@ -685,7 +685,7 @@
         "Check real yields, dollar funding and the policy response.",
         "Separate a growth shock from an inflation shock."
       ],
-      "event_count": 12,
+      "event_count": 11,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -735,7 +735,7 @@
         "Distinguish announcements from operating supply.",
         "Review power prices, water, transmission and customer location."
       ],
-      "event_count": 1,
+      "event_count": 2,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -1012,8 +1012,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-12-11T01:56:54Z",
-      "attempted_at": "2026-12-11T01:56:54Z",
+      "last_success": "2026-12-11T17:59:17Z",
+      "attempted_at": "2026-12-11T17:59:17Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1303,7 +1303,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-12-11T01:56:54Z",
+      "attempted_at": "2026-12-11T17:59:17Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1315,47 +1315,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-11T01:56:17Z",
+      "checked_at": "2026-12-11T17:58:40Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-11T01:56:17Z",
+      "last_success": "2026-12-11T17:58:40Z",
       "matched": 2
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-11T01:56:17Z",
+      "checked_at": "2026-12-11T17:58:40Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-11T01:56:17Z",
-      "matched": 8
+      "last_success": "2026-12-11T17:58:40Z",
+      "matched": 7
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-11T01:56:17Z",
+      "checked_at": "2026-12-11T17:58:40Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-11T01:56:17Z",
-      "matched": 6
+      "last_success": "2026-12-11T17:58:40Z",
+      "matched": 10
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-11T01:56:17Z",
+      "checked_at": "2026-12-11T17:58:40Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-11T01:56:17Z",
-      "matched": 5
+      "last_success": "2026-12-11T17:58:40Z",
+      "matched": 6
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-11T01:56:17Z",
+      "checked_at": "2026-12-11T17:58:40Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1365,41 +1365,41 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-11T01:56:17Z",
+      "checked_at": "2026-12-11T17:58:40Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-11T01:56:17Z",
-      "matched": 1
+      "last_success": "2026-12-11T17:58:40Z",
+      "matched": 0
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-11T01:56:17Z",
+      "checked_at": "2026-12-11T17:58:40Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-11T01:56:17Z",
+      "last_success": "2026-12-11T17:58:40Z",
       "matched": 4
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-11T01:56:17Z",
+      "checked_at": "2026-12-11T17:58:40Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-11T01:56:17Z",
-      "matched": 1
+      "last_success": "2026-12-11T17:58:40Z",
+      "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-11T01:56:17Z",
+      "checked_at": "2026-12-11T17:58:40Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-11T01:56:17Z",
-      "matched": 1
+      "last_success": "2026-12-11T17:58:40Z",
+      "matched": 2
     }
   ],
   "gaps": [

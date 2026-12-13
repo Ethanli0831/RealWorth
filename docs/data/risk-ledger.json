@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-11T17:59:17Z",
-    "record_count": 184,
+    "updated_at": "2026-12-13T14:58:33Z",
+    "record_count": 185,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -5359,6 +5359,36 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "f6ff70fe3183237324f0e85f7be18d8d8149206c9cde27dadbb0b0d60fc4cf1b"
+    },
+    {
+      "id": "1e7208f38c57b139ad5a3453",
+      "first_observed_at": "2026-12-13T14:58:33Z",
+      "snapshot": {
+        "title": "Scheduled FOMC meeting final day",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "publisher": "Federal Reserve",
+        "published_at": null,
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Official scheduled release",
+        "stage": "Schedule retrieved from issuer; timing may change",
+        "legal_effective_at": null,
+        "scheduled_at": "2027-01-27T05:00:00Z",
+        "date_precision": "Date only; decision time not inferred",
+        "framework_version": "event-risk-v1",
+        "evidence": "Official schedule, not a prediction of the outcome or market direction."
+      },
+      "digest": "8898a1b69ebc10c8903e81c0c8606b96a16feb0d7f34e3e6799e43772fa06630"
     }
   ]
 }

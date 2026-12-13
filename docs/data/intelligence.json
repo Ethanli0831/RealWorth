@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-12T22:44:59Z",
-    "scan_started_at": "2026-12-12T22:37:51Z",
+    "checked_at": "2026-12-13T10:19:02Z",
+    "scan_started_at": "2026-12-13T10:12:05Z",
     "provider_requested": "local",
     "article_reads": 8,
-    "ai_interpretations": 3,
-    "new_interpretations": 0,
+    "ai_interpretations": 4,
+    "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,114 +19,12 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-      "title": "US inflation steady at 3.7% - here's what is happening with prices",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-10T14:37:50Z",
-      "historical": null,
-      "read_at": "2026-12-12T22:37:05Z",
-      "body_sha256": "ee77fd65c51cc0b38e3d58f452f096a2919240595df21ac662119dece8ee37db",
-      "body_characters": 5712,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "US inflation remained steady at 3.7% in November, with petrol prices significantly lower.",
-        "evidence_ids": [
-          "E1",
-          "E7"
-        ],
-        "chain": [
-          "reported_event: inflation steady",
-          "financial_channel: If supply of petrol increases, inflation could decrease further.",
-          "asset_hypothesis: If consumer spending remains strong, inflation may continue to rise."
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If the US economy continues to grow, gold may be seen as a hedge against inflation."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite remains high, Bitcoin may be seen as a store of value; otherwise, it may be seen as a speculative asset."
-        },
-        "uncertainty": "If the Federal Reserve does not raise interest rates further, inflation may not decrease as expected."
-      },
-      "evidence": {
-        "E1": "The inflation rate through the year to November was 3.7%, the same",
-        "E7": "However, on a monthly basis, the rate of inflation has been slowing."
-      },
-      "analyzed_at": "2026-12-12T06:07:49Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-      "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-10T22:02:47Z",
-      "historical": null,
-      "read_at": "2026-12-12T22:37:05Z",
-      "body_sha256": "e03deff193ff42ae5d715426b0e8307c37ed73179aaa55e43fb188d3ef22003e",
-      "body_characters": 4782,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "US stocks fell sharply amid fears of AI overspending and higher interest rates, as inflation remained high in November.",
-        "evidence_ids": [
-          "E2",
-          "E3"
-        ],
-        "chain": [
-          "reported_event: US stocks fell sharply",
-          "financial_channel: If higher interest rates increase borrowing costs, it discourages investment.",
-          "asset_hypothesis: If inflation remains high, it erodes purchasing power."
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If inflation expectations rise, gold may be seen as a hedge against currency depreciation."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite declines, Bitcoin may underperform traditional assets; if liquidity tightens, it could see increased volatility."
-        },
-        "uncertainty": "If the economy shows signs of resilience, higher interest rates might not significantly impact stock markets."
-      },
-      "evidence": {
-        "E2": "New data shows inflation remained stubbornly high in November as prices increased",
-        "E3": "US stocks took a tumble on Thursday amid renewed fears of AI"
-      },
-      "analyzed_at": "2026-12-11T12:20:02Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "publisher": "Federal Reserve",
-      "published_at": "2026-12-09T19:00:00Z",
-      "historical": null,
-      "status": "Unavailable: Insufficient public article text"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-09T21:05:59Z",
-      "historical": null,
-      "read_at": "2026-12-12T22:37:52Z",
-      "body_sha256": "ec6b5be9b1f4bffbcf1b52934d145f56a96d583cd9d3da219e188a7c2fd073a1",
-      "body_characters": 6039,
-      "model_context_characters": 4500,
-      "status": "Unavailable: AI chain contains no financial transmission mechanism"
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
       "publisher": "BBC Business",
       "published_at": "2026-12-11T13:53:36Z",
       "historical": null,
-      "read_at": "2026-12-12T22:41:47Z",
+      "read_at": "2026-12-13T10:12:06Z",
       "body_sha256": "32a955612517a915a381a14f36b09c97ab1c657f6835e9af10a56efdd7ce16cd",
       "body_characters": 3558,
       "model_context_characters": 3558,
@@ -138,11 +36,40 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-11T10:10:35Z",
       "historical": null,
-      "read_at": "2026-12-12T22:44:58Z",
+      "read_at": "2026-12-13T10:16:36Z",
       "body_sha256": "b88b187f5f92ea2935b0f0a91721586042e74f98927b2f5ad7472be38a1f000f",
       "body_characters": 4084,
       "model_context_characters": 4084,
-      "status": "Public body read; queued for AI"
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Oil prices fell to their lowest level since August amid hopes of de-escalation in the Iran conflict, while global stock markets fell over fears of continued US interest rate hikes.",
+        "evidence_ids": [
+          "E7",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: Oil prices fell to their lowest level since August",
+          "financial_channel: If oil prices fall, it reduces demand for alternative energy sources",
+          "asset_hypothesis: If oil prices fall, it may reduce gold's appeal as a hedge"
+        ],
+        "gold": {
+          "direction": "down",
+          "condition": "If oil prices fall, it reduces demand for gold as a hedge against inflation."
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If oil prices fall, Bitcoin may see mixed reactions as investors shift between risk assets."
+        },
+        "uncertainty": "If the Iran conflict escalates, oil prices could rise, reducing the downward pressure on gold and Bitcoin."
+      },
+      "evidence": {
+        "E7": "Oil prices fell to their lowest level since August on hopes of",
+        "E2": "Global stock markets fall over fears US will continue to raise interest"
+      },
+      "analyzed_at": "2026-12-13T10:19:01Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
@@ -150,22 +77,10 @@
       "publisher": "BBC Technology",
       "published_at": "2026-12-10T19:28:58Z",
       "historical": null,
-      "read_at": "2026-12-12T22:44:58Z",
+      "read_at": "2026-12-13T10:19:01Z",
       "body_sha256": "deb989a9b8dae194f17a7b3166058e51dbdb163ff80ef4651ac2a7cb8ae1443d",
       "body_characters": 10855,
       "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
-      "title": "AI attacks targeted at least 17 US states’ unemployment systems",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-10T02:11:31Z",
-      "historical": null,
-      "read_at": "2026-12-12T22:44:58Z",
-      "body_sha256": "d401886aecdf9d09b62095496878002f514352440040513cc33268cfe94641f0",
-      "body_characters": 2373,
-      "model_context_characters": 2373,
       "status": "Public body read; queued for AI"
     },
     {
@@ -216,6 +131,120 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+      "title": "US inflation steady at 3.7% - here's what is happening with prices",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-10T14:37:50Z",
+      "historical": null,
+      "read_at": "2026-12-12T22:37:05Z",
+      "body_sha256": "ee77fd65c51cc0b38e3d58f452f096a2919240595df21ac662119dece8ee37db",
+      "body_characters": 5712,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "US inflation remained steady at 3.7% in November, with petrol prices significantly lower.",
+        "evidence_ids": [
+          "E1",
+          "E7"
+        ],
+        "chain": [
+          "reported_event: inflation steady",
+          "financial_channel: If supply of petrol increases, inflation could decrease further.",
+          "asset_hypothesis: If consumer spending remains strong, inflation may continue to rise."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If the US economy continues to grow, gold may be seen as a hedge against inflation."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite remains high, Bitcoin may be seen as a store of value; otherwise, it may be seen as a speculative asset."
+        },
+        "uncertainty": "If the Federal Reserve does not raise interest rates further, inflation may not decrease as expected."
+      },
+      "evidence": {
+        "E1": "The inflation rate through the year to November was 3.7%, the same",
+        "E7": "However, on a monthly basis, the rate of inflation has been slowing."
+      },
+      "analyzed_at": "2026-12-12T06:07:49Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+      "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-10T22:02:47Z",
+      "historical": null,
+      "read_at": "2026-12-12T22:37:05Z",
+      "body_sha256": "e03deff193ff42ae5d715426b0e8307c37ed73179aaa55e43fb188d3ef22003e",
+      "body_characters": 4782,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "US stocks fell sharply amid fears of AI overspending and higher interest rates, as inflation remained high in November.",
+        "evidence_ids": [
+          "E2",
+          "E3"
+        ],
+        "chain": [
+          "reported_event: US stocks fell sharply",
+          "financial_channel: If higher interest rates increase borrowing costs, it discourages investment.",
+          "asset_hypothesis: If inflation remains high, it erodes purchasing power."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If inflation expectations rise, gold may be seen as a hedge against currency depreciation."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite declines, Bitcoin may underperform traditional assets; if liquidity tightens, it could see increased volatility."
+        },
+        "uncertainty": "If the economy shows signs of resilience, higher interest rates might not significantly impact stock markets."
+      },
+      "evidence": {
+        "E2": "New data shows inflation remained stubbornly high in November as prices increased",
+        "E3": "US stocks took a tumble on Thursday amid renewed fears of AI"
+      },
+      "analyzed_at": "2026-12-11T12:20:02Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "publisher": "Federal Reserve",
+      "published_at": "2026-12-09T19:00:00Z",
+      "historical": null,
+      "status": "Unavailable: Insufficient public article text"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-09T21:05:59Z",
+      "historical": null,
+      "read_at": "2026-12-13T10:19:02Z",
+      "body_sha256": "ec6b5be9b1f4bffbcf1b52934d145f56a96d583cd9d3da219e188a7c2fd073a1",
+      "body_characters": 6039,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+      "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-09T22:49:18Z",
+      "historical": null,
+      "read_at": "2026-12-13T10:19:02Z",
+      "body_sha256": "02a472176d0ddb4a464eacf0e3e1eac5760c68aafaaa4ab4922175ed1735f370",
+      "body_characters": 6196,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
     }
   ]
 }

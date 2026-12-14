@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-14T05:34:48Z",
+    "checked_at": "2026-12-14T23:18:42Z",
     "region": "United States",
     "refresh": "15-minute scheduled scan; GitHub queue and publisher delays apply.",
     "model": "Transparent heuristic signals inspired by Dalio; not a Bridgewater model or official cycle call.",
@@ -8,7 +8,7 @@
     "analysis": "Headline-matched mechanism templates, not full-article reading, AI reporting or verified causal effects."
   },
   "macro": {
-    "checked_at": "2026-12-14T05:34:48Z",
+    "checked_at": "2026-12-14T23:18:42Z",
     "stale": false,
     "failures": [],
     "indicators": [
@@ -85,31 +85,31 @@
       {
         "id": "BAMLH0A0HYM2",
         "name": "US high-yield credit spread",
-        "value": 3.76,
+        "value": 3.8,
         "unit": "percentage points",
-        "period": "2026-12-10",
+        "period": "2026-12-11",
         "stale": false,
-        "change": 0.96,
+        "change": 1.02,
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
       },
       {
         "id": "DFII10",
         "name": "10-year Treasury real yield",
-        "value": 2.8,
+        "value": 2.79,
         "unit": "%",
-        "period": "2026-12-10",
+        "period": "2026-12-11",
         "stale": false,
-        "change": 0.59,
+        "change": 0.63,
         "source": "https://fred.stlouisfed.org/series/DFII10"
       },
       {
         "id": "T10Y3M",
         "name": "10-year minus 3-month Treasury yield",
-        "value": 0.51,
+        "value": 0.47,
         "unit": "percentage points",
-        "period": "2026-12-11",
+        "period": "2026-12-14",
         "stale": false,
-        "change": -0.16,
+        "change": -0.23,
         "source": "https://fred.stlouisfed.org/series/T10Y3M"
       }
     ],
@@ -122,6 +122,104 @@
     "outlook": "If growth keeps slowing while inflation rises, watch for a policy trade-off. If inflation eases without worsening credit or employment, a softer adjustment is more plausible. These are conditional scenarios, not probability forecasts."
   },
   "news": [
+    {
+      "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+      "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+      "published_at": "2026-12-14T17:21:14Z",
+      "source_id": "guardian",
+      "publisher": "The Guardian Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "policy"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+          "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+          "publisher": "The Guardian Business",
+          "published_at": "2026-12-14T17:21:14Z"
+        }
+      ]
+    },
+    {
+      "title": "ECB selects design for new euro banknotes",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "published_at": "2026-12-14T16:40:00Z",
+      "source_id": "ecb",
+      "publisher": "European Central Bank",
+      "source_kind": "Primary institutional release",
+      "topics": [
+        "policy"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "ECB selects design for new euro banknotes",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+          "publisher": "European Central Bank",
+          "published_at": "2026-12-14T16:40:00Z"
+        }
+      ]
+    },
+    {
+      "title": "Trade wars, real wars and the economics of the G20",
+      "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T15:44:55Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "No clear macro impact",
+        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
+      },
+      "related_reports": [
+        {
+          "title": "Trade wars, real wars and the economics of the G20",
+          "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-14T15:44:55Z"
+        }
+      ]
+    },
+    {
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "published_at": "2026-12-14T15:00:00Z",
+      "source_id": "ecb",
+      "publisher": "European Central Bank",
+      "source_kind": "Primary institutional release",
+      "topics": [
+        "policy"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+          "publisher": "European Central Bank",
+          "published_at": "2026-12-14T15:00:00Z"
+        }
+      ]
+    },
     {
       "title": "Should India's bank customers be worried about their money?",
       "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
@@ -336,56 +434,6 @@
       ]
     },
     {
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T19:28:58Z",
-      "source_id": "bbc_technology",
-      "publisher": "BBC Technology",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "ai_regulation"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Technology",
-          "published_at": "2026-12-10T19:28:58Z"
-        }
-      ]
-    },
-    {
-      "title": "US inflation steady at 3.7% - here's what is happening with prices",
-      "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T14:37:50Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "inflation"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "US inflation steady at 3.7% - here's what is happening with prices",
-          "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-12-10T14:37:50Z"
-        }
-      ]
-    },
-    {
       "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
       "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
       "published_at": "2026-12-09T22:49:18Z",
@@ -408,31 +456,6 @@
           "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
           "publisher": "The Guardian Business",
           "published_at": "2026-12-09T22:49:18Z"
-        }
-      ]
-    },
-    {
-      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
-      "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09T19:12:42Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "policy"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
-          "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-12-09T19:12:42Z"
         }
       ]
     },
@@ -613,29 +636,6 @@
       ]
     },
     {
-      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-      "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
-      "published_at": "2026-12-04T10:00:42Z",
-      "source_id": "guardian",
-      "publisher": "The Guardian Business",
-      "source_kind": "Publisher headline",
-      "topics": [],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "No clear macro impact",
-        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
-      },
-      "related_reports": [
-        {
-          "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-          "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
-          "publisher": "The Guardian Business",
-          "published_at": "2026-12-04T10:00:42Z"
-        }
-      ]
-    },
-    {
       "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
       "published_at": "2026-12-04T08:15:00Z",
@@ -705,37 +705,6 @@
           "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
           "publisher": "European Central Bank",
           "published_at": "2026-12-01T08:00:00Z"
-        },
-        {
-          "title": "Piero Cipollone: Interview with The Asian Banker",
-          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-          "publisher": "European Central Bank",
-          "published_at": "2026-11-30T10:00:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "published_at": "2026-11-30T14:30:00Z",
-      "source_id": "ecb",
-      "publisher": "European Central Bank",
-      "source_kind": "Primary institutional release",
-      "topics": [
-        "elections"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-          "publisher": "European Central Bank",
-          "published_at": "2026-11-30T14:30:00Z"
         }
       ]
     }
@@ -745,47 +714,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-14T05:34:48Z",
+      "checked_at": "2026-12-14T23:18:42Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T05:34:48Z",
+      "last_success": "2026-12-14T23:18:42Z",
       "matched": 2
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-14T05:34:48Z",
+      "checked_at": "2026-12-14T23:18:42Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T05:34:48Z",
+      "last_success": "2026-12-14T23:18:42Z",
       "matched": 7
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-14T05:34:48Z",
+      "checked_at": "2026-12-14T23:18:42Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T05:34:48Z",
+      "last_success": "2026-12-14T23:18:42Z",
       "matched": 8
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-14T05:34:48Z",
+      "checked_at": "2026-12-14T23:18:42Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T05:34:48Z",
+      "last_success": "2026-12-14T23:18:42Z",
       "matched": 7
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-14T05:34:48Z",
+      "checked_at": "2026-12-14T23:18:42Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -795,41 +764,41 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-14T05:34:48Z",
+      "checked_at": "2026-12-14T23:18:42Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T05:34:48Z",
+      "last_success": "2026-12-14T23:18:42Z",
       "matched": 0
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-14T05:34:48Z",
+      "checked_at": "2026-12-14T23:18:42Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T05:34:48Z",
+      "last_success": "2026-12-14T23:18:42Z",
       "matched": 1
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-14T05:34:48Z",
+      "checked_at": "2026-12-14T23:18:42Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T05:34:48Z",
-      "matched": 0
+      "last_success": "2026-12-14T23:18:42Z",
+      "matched": 1
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-14T05:34:48Z",
+      "checked_at": "2026-12-14T23:18:42Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T05:34:48Z",
-      "matched": 3
+      "last_success": "2026-12-14T23:18:42Z",
+      "matched": 2
     }
   ],
   "sources": [

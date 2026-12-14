@@ -1,10 +1,10 @@
 {
   "meta": {
-    "checked_at": "2026-12-13T10:19:02Z",
-    "scan_started_at": "2026-12-13T10:12:05Z",
+    "checked_at": "2026-12-14T02:19:29Z",
+    "scan_started_at": "2026-12-14T02:08:13Z",
     "provider_requested": "local",
     "article_reads": 8,
-    "ai_interpretations": 4,
+    "ai_interpretations": 5,
     "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
@@ -19,69 +19,16 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-11T13:53:36Z",
-      "historical": null,
-      "read_at": "2026-12-13T10:12:06Z",
-      "body_sha256": "32a955612517a915a381a14f36b09c97ab1c657f6835e9af10a56efdd7ce16cd",
-      "body_characters": 3558,
-      "model_context_characters": 3558,
-      "status": "Unavailable: AI numerical statements require exact cited source support"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
-      "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-11T10:10:35Z",
-      "historical": null,
-      "read_at": "2026-12-13T10:16:36Z",
-      "body_sha256": "b88b187f5f92ea2935b0f0a91721586042e74f98927b2f5ad7472be38a1f000f",
-      "body_characters": 4084,
-      "model_context_characters": 4084,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "Oil prices fell to their lowest level since August amid hopes of de-escalation in the Iran conflict, while global stock markets fell over fears of continued US interest rate hikes.",
-        "evidence_ids": [
-          "E7",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: Oil prices fell to their lowest level since August",
-          "financial_channel: If oil prices fall, it reduces demand for alternative energy sources",
-          "asset_hypothesis: If oil prices fall, it may reduce gold's appeal as a hedge"
-        ],
-        "gold": {
-          "direction": "down",
-          "condition": "If oil prices fall, it reduces demand for gold as a hedge against inflation."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If oil prices fall, Bitcoin may see mixed reactions as investors shift between risk assets."
-        },
-        "uncertainty": "If the Iran conflict escalates, oil prices could rise, reducing the downward pressure on gold and Bitcoin."
-      },
-      "evidence": {
-        "E7": "Oil prices fell to their lowest level since August on hopes of",
-        "E2": "Global stock markets fall over fears US will continue to raise interest"
-      },
-      "analyzed_at": "2026-12-13T10:19:01Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
       "title": "AI firms want Australia to change copyright laws - artists are crying foul",
       "publisher": "BBC Technology",
       "published_at": "2026-12-10T19:28:58Z",
       "historical": null,
-      "read_at": "2026-12-13T10:19:01Z",
+      "read_at": "2026-12-14T02:08:14Z",
       "body_sha256": "deb989a9b8dae194f17a7b3166058e51dbdb163ff80ef4651ac2a7cb8ae1443d",
       "body_characters": 10855,
       "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
+      "status": "Unavailable: AI chain contains no financial transmission mechanism"
     },
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -97,7 +44,7 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-09T17:30:00Z",
       "historical": null,
-      "read_at": "2026-12-12T06:02:02Z",
+      "read_at": "2026-12-14T02:06:56Z",
       "body_sha256": "c2c68ce79aa2aa67fe8a528bf58518a565f37d34cd0b5236fe48096dbe861b54",
       "body_characters": 18000,
       "model_context_characters": 4500,
@@ -138,7 +85,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-10T14:37:50Z",
       "historical": null,
-      "read_at": "2026-12-12T22:37:05Z",
+      "read_at": "2026-12-14T02:06:56Z",
       "body_sha256": "ee77fd65c51cc0b38e3d58f452f096a2919240595df21ac662119dece8ee37db",
       "body_characters": 5712,
       "model_context_characters": 4500,
@@ -179,7 +126,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-10T22:02:47Z",
       "historical": null,
-      "read_at": "2026-12-12T22:37:05Z",
+      "read_at": "2026-12-14T02:06:57Z",
       "body_sha256": "e03deff193ff42ae5d715426b0e8307c37ed73179aaa55e43fb188d3ef22003e",
       "body_characters": 4782,
       "model_context_characters": 4500,
@@ -223,16 +170,45 @@
       "status": "Unavailable: Insufficient public article text"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
       "publisher": "BBC Business",
-      "published_at": "2026-12-09T21:05:59Z",
+      "published_at": "2026-12-09T21:02:37Z",
       "historical": null,
-      "read_at": "2026-12-13T10:19:02Z",
-      "body_sha256": "ec6b5be9b1f4bffbcf1b52934d145f56a96d583cd9d3da219e188a7c2fd073a1",
-      "body_characters": 6039,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
+      "read_at": "2026-12-14T02:13:21Z",
+      "body_sha256": "a52f230999f2113023e10e3ebf557d0698baacc178bf202096d31c78079bf170",
+      "body_characters": 3715,
+      "model_context_characters": 3715,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "The US Federal Reserve raised interest rates to 4%-4.25% amid inflation concerns, despite President Trump's calls for cuts.",
+        "evidence_ids": [
+          "E1",
+          "E8"
+        ],
+        "chain": [
+          "reported_event: Federal Reserve hikes interest rates",
+          "financial_channel: If real yields increase, it attracts more savings.",
+          "asset_hypothesis: If risk appetite decreases, investors seek safer assets."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If inflation expectations rise, gold may be seen as a hedge against inflation."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, Bitcoin may lose some appeal as a speculative asset; if liquidity tightens, it could see increased trading activity."
+        },
+        "uncertainty": "If the US economy remains strong and consumer spending resilient, the Fed may not need to hike rates as much as projected."
+      },
+      "evidence": {
+        "E1": "It raised rates to between 4% and 4.25% as inflation remains above",
+        "E8": "Watch: Why the US central bank has raised interest rates despite Trump's"
+      },
+      "analyzed_at": "2026-12-14T02:19:29Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
@@ -240,11 +216,64 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-09T22:49:18Z",
       "historical": null,
-      "read_at": "2026-12-13T10:19:02Z",
+      "read_at": "2026-12-14T02:19:29Z",
       "body_sha256": "02a472176d0ddb4a464eacf0e3e1eac5760c68aafaaa4ab4922175ed1735f370",
       "body_characters": 6196,
       "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-11T13:53:36Z",
+      "historical": null,
+      "read_at": "2026-12-14T02:19:29Z",
+      "body_sha256": "32a955612517a915a381a14f36b09c97ab1c657f6835e9af10a56efdd7ce16cd",
+      "body_characters": 3558,
+      "model_context_characters": 3558,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+      "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-11T10:10:35Z",
+      "historical": null,
+      "read_at": "2026-12-13T10:16:36Z",
+      "body_sha256": "b88b187f5f92ea2935b0f0a91721586042e74f98927b2f5ad7472be38a1f000f",
+      "body_characters": 4084,
+      "model_context_characters": 4084,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Oil prices fell to their lowest level since August amid hopes of de-escalation in the Iran conflict, while global stock markets fell over fears of continued US interest rate hikes.",
+        "evidence_ids": [
+          "E7",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: Oil prices fell to their lowest level since August",
+          "financial_channel: If oil prices fall, it reduces demand for alternative energy sources",
+          "asset_hypothesis: If oil prices fall, it may reduce gold's appeal as a hedge"
+        ],
+        "gold": {
+          "direction": "down",
+          "condition": "If oil prices fall, it reduces demand for gold as a hedge against inflation."
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If oil prices fall, Bitcoin may see mixed reactions as investors shift between risk assets."
+        },
+        "uncertainty": "If the Iran conflict escalates, oil prices could rise, reducing the downward pressure on gold and Bitcoin."
+      },
+      "evidence": {
+        "E7": "Oil prices fell to their lowest level since August on hopes of",
+        "E2": "Global stock markets fall over fears US will continue to raise interest"
+      },
+      "analyzed_at": "2026-12-13T10:19:01Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     }
   ]
 }

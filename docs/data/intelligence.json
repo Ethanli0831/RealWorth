@@ -1,9 +1,9 @@
 {
   "meta": {
-    "checked_at": "2026-12-14T02:19:29Z",
-    "scan_started_at": "2026-12-14T02:08:13Z",
+    "checked_at": "2026-12-14T18:01:43Z",
+    "scan_started_at": "2026-12-14T17:53:45Z",
     "provider_requested": "local",
-    "article_reads": 8,
+    "article_reads": 7,
     "ai_interpretations": 5,
     "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
@@ -24,7 +24,7 @@
       "publisher": "BBC Technology",
       "published_at": "2026-12-10T19:28:58Z",
       "historical": null,
-      "read_at": "2026-12-14T02:08:14Z",
+      "read_at": "2026-12-14T17:53:46Z",
       "body_sha256": "deb989a9b8dae194f17a7b3166058e51dbdb163ff80ef4651ac2a7cb8ae1443d",
       "body_characters": 10855,
       "model_context_characters": 4500,
@@ -44,7 +44,7 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-09T17:30:00Z",
       "historical": null,
-      "read_at": "2026-12-14T02:06:56Z",
+      "read_at": "2026-12-14T17:52:46Z",
       "body_sha256": "c2c68ce79aa2aa67fe8a528bf58518a565f37d34cd0b5236fe48096dbe861b54",
       "body_characters": 18000,
       "model_context_characters": 4500,
@@ -85,7 +85,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-10T14:37:50Z",
       "historical": null,
-      "read_at": "2026-12-14T02:06:56Z",
+      "read_at": "2026-12-14T17:52:46Z",
       "body_sha256": "ee77fd65c51cc0b38e3d58f452f096a2919240595df21ac662119dece8ee37db",
       "body_characters": 5712,
       "model_context_characters": 4500,
@@ -126,7 +126,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-10T22:02:47Z",
       "historical": null,
-      "read_at": "2026-12-14T02:06:57Z",
+      "read_at": "2026-12-14T17:52:46Z",
       "body_sha256": "e03deff193ff42ae5d715426b0e8307c37ed73179aaa55e43fb188d3ef22003e",
       "body_characters": 4782,
       "model_context_characters": 4500,
@@ -170,45 +170,12 @@
       "status": "Unavailable: Insufficient public article text"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
       "publisher": "BBC Business",
-      "published_at": "2026-12-09T21:02:37Z",
+      "published_at": "2026-12-09T19:12:42Z",
       "historical": null,
-      "read_at": "2026-12-14T02:13:21Z",
-      "body_sha256": "a52f230999f2113023e10e3ebf557d0698baacc178bf202096d31c78079bf170",
-      "body_characters": 3715,
-      "model_context_characters": 3715,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "The US Federal Reserve raised interest rates to 4%-4.25% amid inflation concerns, despite President Trump's calls for cuts.",
-        "evidence_ids": [
-          "E1",
-          "E8"
-        ],
-        "chain": [
-          "reported_event: Federal Reserve hikes interest rates",
-          "financial_channel: If real yields increase, it attracts more savings.",
-          "asset_hypothesis: If risk appetite decreases, investors seek safer assets."
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If inflation expectations rise, gold may be seen as a hedge against inflation."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, Bitcoin may lose some appeal as a speculative asset; if liquidity tightens, it could see increased trading activity."
-        },
-        "uncertainty": "If the US economy remains strong and consumer spending resilient, the Fed may not need to hike rates as much as projected."
-      },
-      "evidence": {
-        "E1": "It raised rates to between 4% and 4.25% as inflation remains above",
-        "E8": "Watch: Why the US central bank has raised interest rates despite Trump's"
-      },
-      "analyzed_at": "2026-12-14T02:19:29Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+      "status": "Unavailable: Insufficient public article text"
     },
     {
       "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
@@ -216,11 +183,40 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-09T22:49:18Z",
       "historical": null,
-      "read_at": "2026-12-14T02:19:29Z",
+      "read_at": "2026-12-14T17:59:12Z",
       "body_sha256": "02a472176d0ddb4a464eacf0e3e1eac5760c68aafaaa4ab4922175ed1735f370",
       "body_characters": 6196,
       "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "The US Federal Reserve raised interest rates for the second time this year to curb inflation, signaling more hikes next year.",
+        "evidence_ids": [
+          "E1",
+          "E5"
+        ],
+        "chain": [
+          "reported_event: Fed raises interest rates",
+          "financial_channel: If higher interest rates reduce inflation, gold demand may decrease",
+          "asset_hypothesis: If inflation remains high, gold may still be seen as a hedge"
+        ],
+        "gold": {
+          "direction": "down",
+          "condition": "If higher interest rates successfully reduce inflation, gold demand may decrease."
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If higher interest rates reduce risk appetite, Bitcoin may face selling pressure, but if inflation persists, it could be seen as a hedge."
+        },
+        "uncertainty": "If the economy enters a recession, both gold and Bitcoin may face downward pressure due to reduced risk appetite."
+      },
+      "evidence": {
+        "E1": "The US Federal Reserve voted to raise interest rates for the second",
+        "E5": "In a unanimous decision, members of the central bank’s rate-setting board on"
+      },
+      "analyzed_at": "2026-12-14T18:01:42Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
@@ -228,7 +224,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-11T13:53:36Z",
       "historical": null,
-      "read_at": "2026-12-14T02:19:29Z",
+      "read_at": "2026-12-14T18:01:43Z",
       "body_sha256": "32a955612517a915a381a14f36b09c97ab1c657f6835e9af10a56efdd7ce16cd",
       "body_characters": 3558,
       "model_context_characters": 3558,

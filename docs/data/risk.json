@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-12-14T23:19:22Z",
-    "source_checked_at": "2026-12-14T23:18:42Z",
+    "built_at": "2026-12-15T16:53:28Z",
+    "source_checked_at": "2026-12-15T16:52:48Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -263,34 +263,6 @@
       "digest": "832230de426f3c34cfe585baf60ee27c94c4b75fc7f6f224ad2eb3c35338b803"
     },
     {
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-11T13:53:36Z",
-      "categories": [
-        "energy"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "265d1d23729a7f06a867a44f",
-      "first_observed_at": "2026-12-11T17:59:17Z",
-      "digest": "5db450b8212195b9f0b0bb0d4620538ae9f33e2f863cf131c8553c7efa4846a4"
-    },
-    {
       "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
       "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
       "publisher": "The Guardian Business",
@@ -401,34 +373,6 @@
       "id": "67e3d4742b942e64957438b8",
       "first_observed_at": "2026-12-09T19:21:08Z",
       "digest": "297bf07b5df244ba497770bf0b83d245e45dbc56730168d09df90f9d9e712e53"
-    },
-    {
-      "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-      "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-09T11:06:49Z",
-      "categories": [
-        "rates"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "fa20d5d13002db769ae0c02a",
-      "first_observed_at": "2026-12-09T19:21:08Z",
-      "digest": "a04675df40198f2b76c1e73be3d50d7abef23a05823db7389768b0f7cecf178b"
     },
     {
       "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
@@ -604,7 +548,7 @@
         "Check real yields, dollar funding and the policy response.",
         "Separate a growth shock from an inflation shock."
       ],
-      "event_count": 11,
+      "event_count": 10,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -654,7 +598,7 @@
         "Distinguish announcements from operating supply.",
         "Review power prices, water, transmission and customer location."
       ],
-      "event_count": 2,
+      "event_count": 1,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -931,8 +875,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-12-14T23:19:22Z",
-      "attempted_at": "2026-12-14T23:19:22Z",
+      "last_success": "2026-12-15T16:53:28Z",
+      "attempted_at": "2026-12-15T16:53:28Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1222,7 +1166,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-12-14T23:19:22Z",
+      "attempted_at": "2026-12-15T16:53:28Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1234,47 +1178,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-14T23:18:42Z",
+      "checked_at": "2026-12-15T16:52:48Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T23:18:42Z",
+      "last_success": "2026-12-15T16:52:48Z",
       "matched": 2
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-14T23:18:42Z",
+      "checked_at": "2026-12-15T16:52:48Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T23:18:42Z",
-      "matched": 7
+      "last_success": "2026-12-15T16:52:48Z",
+      "matched": 6
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-14T23:18:42Z",
+      "checked_at": "2026-12-15T16:52:48Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T23:18:42Z",
-      "matched": 8
+      "last_success": "2026-12-15T16:52:48Z",
+      "matched": 6
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-14T23:18:42Z",
+      "checked_at": "2026-12-15T16:52:48Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T23:18:42Z",
-      "matched": 7
+      "last_success": "2026-12-15T16:52:48Z",
+      "matched": 6
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-14T23:18:42Z",
+      "checked_at": "2026-12-15T16:52:48Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1284,41 +1228,41 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-14T23:18:42Z",
+      "checked_at": "2026-12-15T16:52:48Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T23:18:42Z",
+      "last_success": "2026-12-15T16:52:48Z",
       "matched": 0
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-14T23:18:42Z",
+      "checked_at": "2026-12-15T16:52:48Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T23:18:42Z",
-      "matched": 1
+      "last_success": "2026-12-15T16:52:48Z",
+      "matched": 2
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-14T23:18:42Z",
+      "checked_at": "2026-12-15T16:52:48Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T23:18:42Z",
-      "matched": 1
+      "last_success": "2026-12-15T16:52:48Z",
+      "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-14T23:18:42Z",
+      "checked_at": "2026-12-15T16:52:48Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-14T23:18:42Z",
-      "matched": 2
+      "last_success": "2026-12-15T16:52:48Z",
+      "matched": 1
     }
   ],
   "gaps": [

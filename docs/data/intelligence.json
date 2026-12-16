@@ -1,10 +1,10 @@
 {
   "meta": {
-    "checked_at": "2026-12-16T07:11:26Z",
-    "scan_started_at": "2026-12-16T07:07:49Z",
+    "checked_at": "2026-12-16T18:20:31Z",
+    "scan_started_at": "2026-12-16T18:15:23Z",
     "provider_requested": "local",
-    "article_reads": 7,
-    "ai_interpretations": 7,
+    "article_reads": 5,
+    "ai_interpretations": 5,
     "new_interpretations": 2,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
@@ -19,53 +19,12 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-      "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-09T22:49:18Z",
-      "historical": null,
-      "read_at": "2026-12-16T07:06:45Z",
-      "body_sha256": "02a472176d0ddb4a464eacf0e3e1eac5760c68aafaaa4ab4922175ed1735f370",
-      "body_characters": 6196,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "The US Federal Reserve raised interest rates for the second time this year to curb inflation, signaling more hikes next year.",
-        "evidence_ids": [
-          "E1",
-          "E5"
-        ],
-        "chain": [
-          "reported_event: Fed raises interest rates",
-          "financial_channel: If higher interest rates reduce inflation, gold demand may decrease",
-          "asset_hypothesis: If inflation remains high, gold may still be seen as a hedge"
-        ],
-        "gold": {
-          "direction": "down",
-          "condition": "If higher interest rates successfully reduce inflation, gold demand may decrease."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If higher interest rates reduce risk appetite, Bitcoin may face selling pressure, but if inflation persists, it could be seen as a hedge."
-        },
-        "uncertainty": "If the economy enters a recession, both gold and Bitcoin may face downward pressure due to reduced risk appetite."
-      },
-      "evidence": {
-        "E1": "The US Federal Reserve voted to raise interest rates for the second",
-        "E5": "In a unanimous decision, members of the central bank’s rate-setting board on"
-      },
-      "analyzed_at": "2026-12-14T18:01:42Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
       "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
       "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
       "publisher": "The Guardian Business",
       "published_at": "2026-12-14T17:21:14Z",
       "historical": null,
-      "read_at": "2026-12-16T07:06:46Z",
+      "read_at": "2026-12-16T18:14:04Z",
       "body_sha256": "192d77d6851f7cebeb6cd71bf4ce3a0e74af6a23c3f2827bc77b6de18f5d6e24",
       "body_characters": 4117,
       "model_context_characters": 4117,
@@ -106,7 +65,7 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-14T16:40:00Z",
       "historical": null,
-      "read_at": "2026-12-16T07:07:52Z",
+      "read_at": "2026-12-16T18:14:05Z",
       "body_sha256": "8a0804f61ee39fad1f209e25109daeff14f555dd409d3b67b769b5109d1cc154",
       "body_characters": 2406,
       "model_context_characters": 2406,
@@ -150,53 +109,12 @@
       "status": "Unavailable: Insufficient public article text"
     },
     {
-      "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
-      "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-11T10:10:35Z",
-      "historical": null,
-      "read_at": "2026-12-16T07:06:48Z",
-      "body_sha256": "b88b187f5f92ea2935b0f0a91721586042e74f98927b2f5ad7472be38a1f000f",
-      "body_characters": 4084,
-      "model_context_characters": 4084,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Oil prices fell to their lowest level since August amid hopes of de-escalation in the Iran conflict, while global stock markets fell over fears of continued US interest rate hikes.",
-        "evidence_ids": [
-          "E7",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: Oil prices fell to their lowest level since August",
-          "financial_channel: If oil prices fall, it reduces demand for alternative energy sources",
-          "asset_hypothesis: If oil prices fall, it may reduce gold's appeal as a hedge"
-        ],
-        "gold": {
-          "direction": "down",
-          "condition": "If oil prices fall, it reduces demand for gold as a hedge against inflation."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If oil prices fall, Bitcoin may see mixed reactions as investors shift between risk assets."
-        },
-        "uncertainty": "If the Iran conflict escalates, oil prices could rise, reducing the downward pressure on gold and Bitcoin."
-      },
-      "evidence": {
-        "E7": "Oil prices fell to their lowest level since August on hopes of",
-        "E2": "Global stock markets fall over fears US will continue to raise interest"
-      },
-      "analyzed_at": "2026-12-13T10:19:01Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
       "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
       "publisher": "European Central Bank",
       "published_at": "2026-12-14T15:00:00Z",
       "historical": null,
-      "read_at": "2026-12-16T07:10:00Z",
+      "read_at": "2026-12-16T18:14:06Z",
       "body_sha256": "846040515310d18365bf5bf0edc678a770b03bc4d2de0ca84ea0f1705599f757",
       "body_characters": 1637,
       "model_context_characters": 1637,
@@ -240,83 +158,83 @@
       "status": "Unavailable: Insufficient public article text"
     },
     {
-      "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-      "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-10T22:02:47Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "title": "UK inflation rate remains at 3.6%",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-16T07:11:53Z",
       "historical": null,
-      "read_at": "2026-12-15T14:18:47Z",
-      "body_sha256": "e03deff193ff42ae5d715426b0e8307c37ed73179aaa55e43fb188d3ef22003e",
-      "body_characters": 4782,
+      "read_at": "2026-12-16T18:15:25Z",
+      "body_sha256": "3d41b316766253fb19ca2242fc4b162cab0836797d43eeb31b1e9334b36e11ee",
+      "body_characters": 4521,
       "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
+      "status": "AI interpretation generated · not independently verified",
       "analysis": {
-        "summary": "US stocks fell sharply amid fears of AI overspending and higher interest rates, as inflation remained high in November.",
+        "summary": "UK inflation rate remains at 3.6% in November, with food prices rising and fuel prices falling.",
         "evidence_ids": [
-          "E2",
-          "E3"
+          "E1",
+          "E4"
         ],
         "chain": [
-          "reported_event: US stocks fell sharply",
-          "financial_channel: If higher interest rates increase borrowing costs, it discourages investment.",
-          "asset_hypothesis: If inflation remains high, it erodes purchasing power."
+          "reported_event: Inflation rate unchanged",
+          "financial_channel: If inflation expectations persist, it may influence interest rate decisions",
+          "asset_hypothesis: If inflation remains stable, it could keep gold prices mixed"
         ],
         "gold": {
-          "direction": "up",
-          "condition": "If inflation expectations rise, gold may be seen as a hedge against currency depreciation."
+          "direction": "mixed",
+          "condition": "If inflation expectations persist, it may influence interest rate decisions, keeping gold prices stable but with some uncertainty."
         },
         "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite declines, Bitcoin may underperform traditional assets; if liquidity tightens, it could see increased volatility."
+          "direction": "unclear",
+          "condition": "If inflation remains stable, it may not significantly impact Bitcoin's market reaction."
         },
-        "uncertainty": "If the economy shows signs of resilience, higher interest rates might not significantly impact stock markets."
+        "uncertainty": "If fuel prices continue to fall, it could offset the rise in food prices, leading to a lower inflation rate."
       },
       "evidence": {
-        "E2": "New data shows inflation remained stubbornly high in November as prices increased",
-        "E3": "US stocks took a tumble on Thursday amid renewed fears of AI"
+        "E1": "A steady inflation rate does not mean prices are no longer rising,",
+        "E4": "\"Inflation was unchanged in November with a fall in fuel prices at"
       },
-      "analyzed_at": "2026-12-11T12:20:02Z",
+      "analyzed_at": "2026-12-16T18:18:09Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-09T17:30:00Z",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-15T21:42:25Z",
       "historical": null,
-      "read_at": "2026-12-15T14:18:47Z",
-      "body_sha256": "c2c68ce79aa2aa67fe8a528bf58518a565f37d34cd0b5236fe48096dbe861b54",
-      "body_characters": 18000,
+      "read_at": "2026-12-16T18:18:09Z",
+      "body_sha256": "e909f918aa6eb8fc7486e31c0ae3993377fe0b5817121c581d4393e269e18fc8",
+      "body_characters": 5232,
       "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
+      "status": "AI interpretation generated · not independently verified",
       "analysis": {
-        "summary": "Frank Elderson discusses AI's impact on banking and emerging risks to cryptography, emphasizing the need for investment in European capital markets.",
+        "summary": "UK Prime Minister Andy Burnham seeks voluntary AI safety standards at G20 summit, facing US opposition.",
         "evidence_ids": [
-          "E5",
-          "E6"
+          "E3",
+          "E4"
         ],
         "chain": [
-          "reported_event: AI's impact on banking",
-          "financial_channel: If AI adoption increases, funding costs may rise",
-          "asset_hypothesis: If banks shift to risk-bearing equity, asset values may fluctuate"
+          "reported_event: UK seeks voluntary AI safety standards",
+          "financial_channel: If AI regulations are relaxed, risk appetite may increase",
+          "asset_hypothesis: If risk appetite increases, gold may be seen as a safe haven"
         ],
         "gold": {
           "direction": "up",
-          "condition": "If geopolitical risks increase, gold may be seen as a safer haven."
+          "condition": "If AI regulations are relaxed, risk appetite may increase, making gold a preferred safe haven"
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If risk appetite shifts, Bitcoin may be seen as a riskier alternative to gold."
+          "condition": "If risk appetite increases, Bitcoin may also see interest, but if AI regulations are strict, it may remain unclear"
         },
-        "uncertainty": "If AI adoption is too slow, it may not significantly impact banking operations."
+        "uncertainty": "If China agrees to AI guardrails, the US may follow, reducing the need for a global agreement."
       },
       "evidence": {
-        "E5": "AI has enormous potential to transform how businesses operate, compete and create",
-        "E6": "Cutting-edge innovation involving high uncertainty requires risk-bearing equity rather than traditional bank"
+        "E3": "Andy Burnham has promised agreement will be voluntary as the US expresses",
+        "E4": "Andy Burnham has promised the UK is seeking only voluntary agreement on"
       },
-      "analyzed_at": "2026-12-10T05:59:18Z",
+      "analyzed_at": "2026-12-16T18:20:31Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"

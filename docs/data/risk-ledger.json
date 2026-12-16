@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-16T07:59:23Z",
-    "record_count": 190,
+    "updated_at": "2026-12-16T18:52:04Z",
+    "record_count": 192,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -5537,6 +5537,65 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "6cb2abf741304788e130c18a5ea0bd20dced792d505792f2f0114030c38e1080"
+    },
+    {
+      "id": "fae089caffb6abadd7b5621a",
+      "first_observed_at": "2026-12-16T18:52:04Z",
+      "snapshot": {
+        "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-16T15:25:57Z",
+        "categories": [
+          "ai_regulation",
+          "ai_economics"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "51d59ffd772b52ddab2816d6f43d03a7dedf8d0cab66ef7af05ddb3468d7e896",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "b5dd3219e5bdc26a3bea03044c3985bad251292753c6c9e2910d118788ef1b56"
+    },
+    {
+      "id": "1b35a25629a00062056ca54a",
+      "first_observed_at": "2026-12-16T18:52:04Z",
+      "snapshot": {
+        "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+        "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-16T09:11:30Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "01e772dd0ffa2dfc1b601bc3d3756e92fd239a78a1bcb7890424275a1939143d"
     }
   ]
 }

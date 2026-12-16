@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-16T07:58:44Z",
+    "checked_at": "2026-12-16T18:51:28Z",
     "region": "United States",
     "refresh": "15-minute scheduled scan; GitHub queue and publisher delays apply.",
     "model": "Transparent heuristic signals inspired by Dalio; not a Bridgewater model or official cycle call.",
@@ -8,7 +8,7 @@
     "analysis": "Headline-matched mechanism templates, not full-article reading, AI reporting or verified causal effects."
   },
   "macro": {
-    "checked_at": "2026-12-16T07:58:44Z",
+    "checked_at": "2026-12-16T18:51:28Z",
     "stale": false,
     "failures": [],
     "indicators": [
@@ -85,11 +85,11 @@
       {
         "id": "BAMLH0A0HYM2",
         "name": "US high-yield credit spread",
-        "value": 3.85,
+        "value": 3.91,
         "unit": "percentage points",
-        "period": "2026-12-14",
+        "period": "2026-12-15",
         "stale": false,
-        "change": 1.14,
+        "change": 1.25,
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
       },
       {
@@ -123,9 +123,81 @@
   },
   "news": [
     {
-      "title": "UK inflation rate remains at 3.6%",
+      "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+      "published_at": "2026-12-16T18:45:20Z",
+      "source_id": "guardian_us_policy",
+      "publisher": "The Guardian US Politics",
+      "source_kind": "Publisher headline",
+      "topics": [],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "No clear macro impact",
+        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
+      },
+      "related_reports": [
+        {
+          "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+          "publisher": "The Guardian US Politics",
+          "published_at": "2026-12-16T18:45:20Z"
+        }
+      ]
+    },
+    {
+      "title": "Two arrested in fraud investigation at Evri",
+      "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T16:53:13Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "No clear macro impact",
+        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
+      },
+      "related_reports": [
+        {
+          "title": "Two arrested in fraud investigation at Evri",
+          "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-16T16:53:13Z"
+        }
+      ]
+    },
+    {
+      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+      "published_at": "2026-12-16T15:25:57Z",
+      "source_id": "guardian_technology",
+      "publisher": "The Guardian Technology",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "ai_regulation",
+        "ai_economics"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+          "publisher": "The Guardian Technology",
+          "published_at": "2026-12-16T15:25:57Z"
+        }
+      ]
+    },
+    {
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T07:11:53Z",
+      "published_at": "2026-12-16T09:11:30Z",
       "source_id": "bbc",
       "publisher": "BBC Business",
       "source_kind": "Publisher headline",
@@ -140,10 +212,33 @@
       },
       "related_reports": [
         {
-          "title": "UK inflation rate remains at 3.6%",
+          "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
           "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC Business",
-          "published_at": "2026-12-16T07:11:53Z"
+          "published_at": "2026-12-16T09:11:30Z"
+        }
+      ]
+    },
+    {
+      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+      "published_at": "2026-12-16T06:02:47Z",
+      "source_id": "guardian_technology",
+      "publisher": "The Guardian Technology",
+      "source_kind": "Publisher headline",
+      "topics": [],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "No clear macro impact",
+        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
+      },
+      "related_reports": [
+        {
+          "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+          "publisher": "The Guardian Technology",
+          "published_at": "2026-12-16T06:02:47Z"
         }
       ]
     },
@@ -294,29 +389,6 @@
       ]
     },
     {
-      "title": "Should India's bank customers be worried about their money?",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-13T23:34:11Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
-      "topics": [],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "No clear macro impact",
-        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
-      },
-      "related_reports": [
-        {
-          "title": "Should India's bank customers be worried about their money?",
-          "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-12-13T23:34:11Z"
-        }
-      ]
-    },
-    {
       "title": "Is the US economy struggling or booming? Depends on your subway stop",
       "url": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
       "published_at": "2026-12-13T12:00:05Z",
@@ -336,29 +408,6 @@
           "url": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
           "publisher": "The Guardian Business",
           "published_at": "2026-12-13T12:00:05Z"
-        }
-      ]
-    },
-    {
-      "title": "Palace warning over Andrew bankers' North Korea links",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-13T06:01:25Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
-      "topics": [],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "No clear macro impact",
-        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
-      },
-      "related_reports": [
-        {
-          "title": "Palace warning over Andrew bankers' North Korea links",
-          "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC Business",
-          "published_at": "2026-12-13T06:01:25Z"
         }
       ]
     },
@@ -509,31 +558,6 @@
           "published_at": "2026-12-04T08:15:00Z"
         }
       ]
-    },
-    {
-      "title": "ECB publishes new digital euro progress report",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-      "published_at": "2026-12-02T09:00:00Z",
-      "source_id": "ecb",
-      "publisher": "European Central Bank",
-      "source_kind": "Primary institutional release",
-      "topics": [
-        "policy"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "ECB publishes new digital euro progress report",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-          "publisher": "European Central Bank",
-          "published_at": "2026-12-02T09:00:00Z"
-        }
-      ]
     }
   ],
   "feed_health": [
@@ -541,47 +565,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-16T07:58:44Z",
+      "checked_at": "2026-12-16T18:51:28Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T07:58:44Z",
+      "last_success": "2026-12-16T18:51:28Z",
       "matched": 2
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-16T07:58:44Z",
+      "checked_at": "2026-12-16T18:51:28Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T07:58:44Z",
-      "matched": 6
+      "last_success": "2026-12-16T18:51:28Z",
+      "matched": 5
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-16T07:58:44Z",
+      "checked_at": "2026-12-16T18:51:28Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T07:58:44Z",
-      "matched": 6
+      "last_success": "2026-12-16T18:51:28Z",
+      "matched": 5
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-16T07:58:44Z",
+      "checked_at": "2026-12-16T18:51:28Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T07:58:44Z",
+      "last_success": "2026-12-16T18:51:28Z",
       "matched": 2
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-16T07:58:44Z",
+      "checked_at": "2026-12-16T18:51:28Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -591,41 +615,41 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-16T07:58:44Z",
+      "checked_at": "2026-12-16T18:51:28Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T07:58:44Z",
+      "last_success": "2026-12-16T18:51:28Z",
       "matched": 0
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-16T07:58:44Z",
+      "checked_at": "2026-12-16T18:51:28Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T07:58:44Z",
-      "matched": 2
+      "last_success": "2026-12-16T18:51:28Z",
+      "matched": 4
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-16T07:58:44Z",
+      "checked_at": "2026-12-16T18:51:28Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T07:58:44Z",
-      "matched": 0
+      "last_success": "2026-12-16T18:51:28Z",
+      "matched": 1
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-16T07:58:44Z",
+      "checked_at": "2026-12-16T18:51:28Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T07:58:44Z",
-      "matched": 1
+      "last_success": "2026-12-16T18:51:28Z",
+      "matched": 0
     }
   ],
   "sources": [

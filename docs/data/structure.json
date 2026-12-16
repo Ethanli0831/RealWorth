@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-16T09:21:09.797020+00:00",
+    "checked_at": "2026-12-16T21:25:00.012194+00:00",
     "refresh": "Every four hours requested; source publication and GitHub delays apply.",
     "scope": "Selected free public sources. Missing/paid sources are not substituted with estimates."
   },
@@ -12,12 +12,12 @@
       "source": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
       "note": "Fund bitcoins are not net flows. AUM changes include price effects.",
       "unit": "BTC",
-      "value": 706991.9805,
-      "period": "2026-12-14",
+      "value": 703891.758,
+      "period": "2026-12-15",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-16T09:21:09.797020+00:00",
+      "last_success": "2026-12-16T21:25:00.012194+00:00",
       "history": [
         {
           "date": "2026-10-22",
@@ -166,11 +166,15 @@
         {
           "date": "2026-12-14",
           "value": 706991.9805
+        },
+        {
+          "date": "2026-12-15",
+          "value": 703891.758
         }
       ],
       "percentile": null,
       "percentile_minimum": 250,
-      "observations": 37
+      "observations": 38
     },
     {
       "id": "gld",
@@ -197,12 +201,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "Deribit BTC-PERPETUAL only; 8-hour funding is not annualised. Positive funding is not a directional forecast.",
       "unit": "% / 8 hours",
-      "value": -0.017408,
+      "value": -0.006727,
       "period": "2026-12-16",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-16T09:21:09.797020+00:00",
+      "last_success": "2026-12-16T21:25:00.012194+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -410,7 +414,7 @@
         },
         {
           "date": "2026-12-16",
-          "value": -0.017408
+          "value": -0.006727
         }
       ],
       "percentile": null,
@@ -424,12 +428,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "USD notional can rise from price changes. One exchange does not measure all leverage.",
       "unit": "USD notional",
-      "value": 771479030.0,
+      "value": 791782710.0,
       "period": "2026-12-16",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-16T09:21:09.797020+00:00",
+      "last_success": "2026-12-16T21:25:00.012194+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -637,7 +641,7 @@
         },
         {
           "date": "2026-12-16",
-          "value": 771479030.0
+          "value": 791782710.0
         }
       ],
       "percentile": null,
@@ -656,7 +660,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-16T09:21:09.797020+00:00",
+      "last_success": "2026-12-16T21:25:00.012194+00:00",
       "history": [
         {
           "date": "2025-12-14",
@@ -2143,7 +2147,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-16T09:21:09.797020+00:00",
+      "last_success": "2026-12-16T21:25:00.012194+00:00",
       "history": [
         {
           "date": "2025-12-14",
@@ -3630,7 +3634,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-16T09:21:09.797020+00:00",
+      "last_success": "2026-12-16T21:25:00.012194+00:00",
       "history": [
         {
           "date": "2025-12-14",
@@ -5117,7 +5121,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-16T09:21:09.797020+00:00",
+      "last_success": "2026-12-16T21:25:00.012194+00:00",
       "history": [
         {
           "date": "2025-12-14",
@@ -6604,7 +6608,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-16T09:21:09.797020+00:00",
+      "last_success": "2026-12-16T21:25:00.012194+00:00",
       "history": [
         {
           "date": "2025-12-14",
@@ -8091,7 +8095,7 @@
       "status": "Fetched",
       "error": null,
       "stale": true,
-      "last_success": "2026-12-16T09:21:09.797020+00:00",
+      "last_success": "2026-12-16T21:25:00.012194+00:00",
       "history": [
         {
           "date": "2025-10-01",
@@ -8162,7 +8166,7 @@
       "status": "Fetched",
       "error": null,
       "stale": true,
-      "last_success": "2026-12-16T09:21:09.797020+00:00",
+      "last_success": "2026-12-16T21:25:00.012194+00:00",
       "history": [
         {
           "date": "2025-12-10",
@@ -9184,12 +9188,12 @@
       "source": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
       "note": "COMEX gold futures-only managed-money longs minus shorts. Weekly positions are released with a lag; categories are not one unified institution.",
       "unit": "contracts net long",
-      "value": 98851.0,
-      "period": "2026-12-08",
+      "value": 107629.0,
+      "period": "2026-12-14",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-16T09:21:09.797020+00:00",
+      "last_success": "2026-12-16T21:25:00.012194+00:00",
       "history": [
         {
           "date": "2026-10-20",
@@ -9222,11 +9226,15 @@
         {
           "date": "2026-12-08",
           "value": 98851.0
+        },
+        {
+          "date": "2026-12-14",
+          "value": 107629.0
         }
       ],
       "percentile": null,
       "percentile_minimum": 48,
-      "observations": 8
+      "observations": 9
     }
   ],
   "directory": [

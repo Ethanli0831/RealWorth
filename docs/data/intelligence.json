@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-15T14:26:16Z",
-    "scan_started_at": "2026-12-15T14:19:49Z",
+    "checked_at": "2026-12-16T07:11:26Z",
+    "scan_started_at": "2026-12-16T07:07:49Z",
     "provider_requested": "local",
-    "article_reads": 8,
-    "ai_interpretations": 5,
-    "new_interpretations": 1,
+    "article_reads": 7,
+    "ai_interpretations": 7,
+    "new_interpretations": 2,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,12 +19,143 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+      "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-09T22:49:18Z",
+      "historical": null,
+      "read_at": "2026-12-16T07:06:45Z",
+      "body_sha256": "02a472176d0ddb4a464eacf0e3e1eac5760c68aafaaa4ab4922175ed1735f370",
+      "body_characters": 6196,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "The US Federal Reserve raised interest rates for the second time this year to curb inflation, signaling more hikes next year.",
+        "evidence_ids": [
+          "E1",
+          "E5"
+        ],
+        "chain": [
+          "reported_event: Fed raises interest rates",
+          "financial_channel: If higher interest rates reduce inflation, gold demand may decrease",
+          "asset_hypothesis: If inflation remains high, gold may still be seen as a hedge"
+        ],
+        "gold": {
+          "direction": "down",
+          "condition": "If higher interest rates successfully reduce inflation, gold demand may decrease."
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If higher interest rates reduce risk appetite, Bitcoin may face selling pressure, but if inflation persists, it could be seen as a hedge."
+        },
+        "uncertainty": "If the economy enters a recession, both gold and Bitcoin may face downward pressure due to reduced risk appetite."
+      },
+      "evidence": {
+        "E1": "The US Federal Reserve voted to raise interest rates for the second",
+        "E5": "In a unanimous decision, members of the central bank’s rate-setting board on"
+      },
+      "analyzed_at": "2026-12-14T18:01:42Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+      "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-14T17:21:14Z",
+      "historical": null,
+      "read_at": "2026-12-16T07:06:46Z",
+      "body_sha256": "192d77d6851f7cebeb6cd71bf4ce3a0e74af6a23c3f2827bc77b6de18f5d6e24",
+      "body_characters": 4117,
+      "model_context_characters": 4117,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "The White House continues to investigate Fed governor Lisa Cook despite the Supreme Court ruling Trump’s firing was illegal.",
+        "evidence_ids": [
+          "E6",
+          "E7"
+        ],
+        "chain": [
+          "reported_event: White House investigation of Fed governor",
+          "financial_channel: If political pressure increases, funding costs may rise",
+          "asset_hypothesis: If political pressure intensifies, risk appetite may decrease"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If political uncertainty increases, gold may be seen as a safe haven"
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If political pressure shifts risk appetite, Bitcoin may fluctuate as an alternative hedge"
+        },
+        "uncertainty": "If the Supreme Court's ruling is fully enforced, the White House's investigation may be legally invalid."
+      },
+      "evidence": {
+        "E6": "White House continues investigation of Fed governor despite supreme court ruling Trump’s",
+        "E7": "Donald Trump’s battle to oust the US Federal Reserve governor Lisa Cook"
+      },
+      "analyzed_at": "2026-12-15T14:26:15Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "title": "ECB selects design for new euro banknotes",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-14T16:40:00Z",
+      "historical": null,
+      "read_at": "2026-12-16T07:07:52Z",
+      "body_sha256": "8a0804f61ee39fad1f209e25109daeff14f555dd409d3b67b769b5109d1cc154",
+      "body_characters": 2406,
+      "model_context_characters": 2406,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "The European Central Bank selected design H for the next series of euro banknotes featuring rivers, birds, and European institutions.",
+        "evidence_ids": [
+          "E3",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: ECB selects new euro banknote design",
+          "financial_channel: If the design increases trust in the euro, it could affect liquidity.",
+          "asset_hypothesis: If the design enhances the euro's appeal, it could impact gold and Bitcoin demand."
+        ],
+        "gold": {
+          "direction": "mixed",
+          "condition": "If the design increases trust in the euro, it could reduce gold demand as a safe-haven, but if it enhances the euro's appeal, it could increase gold as a store of value."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If the design enhances the euro's appeal, it could reduce Bitcoin's appeal as an alternative hedge, but if it increases trust in the euro, it could increase Bitcoin's liquidity."
+        },
+        "uncertainty": "If the design does not significantly impact public trust or the euro's appeal, it may have little effect on gold or Bitcoin."
+      },
+      "evidence": {
+        "E3": "The European Central Bank (ECB) today announced that design proposal H ,",
+        "E4": "“With this decision, we are shaping the future of euro banknotes, the"
+      },
+      "analyzed_at": "2026-12-16T07:09:59Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "title": "Federal Reserve issues FOMC statement",
+      "publisher": "Federal Reserve",
+      "published_at": "2026-12-09T19:00:00Z",
+      "historical": null,
+      "status": "Unavailable: Insufficient public article text"
+    },
+    {
       "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
       "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
       "publisher": "The Guardian Business",
       "published_at": "2026-12-11T10:10:35Z",
       "historical": null,
-      "read_at": "2026-12-15T14:18:45Z",
+      "read_at": "2026-12-16T07:06:48Z",
       "body_sha256": "b88b187f5f92ea2935b0f0a91721586042e74f98927b2f5ad7472be38a1f000f",
       "body_characters": 4084,
       "model_context_characters": 4084,
@@ -65,11 +196,40 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-14T15:00:00Z",
       "historical": null,
-      "read_at": "2026-12-15T14:19:51Z",
+      "read_at": "2026-12-16T07:10:00Z",
       "body_sha256": "846040515310d18365bf5bf0edc678a770b03bc4d2de0ca84ea0f1705599f757",
       "body_characters": 1637,
       "model_context_characters": 1637,
-      "status": "Unavailable: AI chain contains no financial transmission mechanism"
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "The ECB Governing Council approved the appointment of its new President and two Executive Board members.",
+        "evidence_ids": [
+          "E2",
+          "E3"
+        ],
+        "chain": [
+          "reported_event: ECB Governing Council approved appointments",
+          "financial_channel: If ECB policies change, it affects gold and Bitcoin demand",
+          "asset_hypothesis: If new members have different views, it impacts asset prices"
+        ],
+        "gold": {
+          "direction": "unclear",
+          "condition": "If new ECB members have different monetary policies, it could affect gold demand."
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If new ECB members have different views, it could impact Bitcoin's risk appetite."
+        },
+        "uncertainty": "If the new members maintain similar policies to the current ones, there will be no significant impact on gold or Bitcoin."
+      },
+      "evidence": {
+        "E2": "The Governing Council of the European Central Bank (ECB) today adopted opinions",
+        "E3": "The Governing Council had no objection to the proposed candidates."
+      },
+      "analyzed_at": "2026-12-16T07:11:26Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
@@ -160,120 +320,6 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-      "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-09T22:49:18Z",
-      "historical": null,
-      "read_at": "2026-12-15T14:18:48Z",
-      "body_sha256": "02a472176d0ddb4a464eacf0e3e1eac5760c68aafaaa4ab4922175ed1735f370",
-      "body_characters": 6196,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "The US Federal Reserve raised interest rates for the second time this year to curb inflation, signaling more hikes next year.",
-        "evidence_ids": [
-          "E1",
-          "E5"
-        ],
-        "chain": [
-          "reported_event: Fed raises interest rates",
-          "financial_channel: If higher interest rates reduce inflation, gold demand may decrease",
-          "asset_hypothesis: If inflation remains high, gold may still be seen as a hedge"
-        ],
-        "gold": {
-          "direction": "down",
-          "condition": "If higher interest rates successfully reduce inflation, gold demand may decrease."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If higher interest rates reduce risk appetite, Bitcoin may face selling pressure, but if inflation persists, it could be seen as a hedge."
-        },
-        "uncertainty": "If the economy enters a recession, both gold and Bitcoin may face downward pressure due to reduced risk appetite."
-      },
-      "evidence": {
-        "E1": "The US Federal Reserve voted to raise interest rates for the second",
-        "E5": "In a unanimous decision, members of the central bank’s rate-setting board on"
-      },
-      "analyzed_at": "2026-12-14T18:01:42Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-      "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-14T17:21:14Z",
-      "historical": null,
-      "read_at": "2026-12-15T14:23:53Z",
-      "body_sha256": "192d77d6851f7cebeb6cd71bf4ce3a0e74af6a23c3f2827bc77b6de18f5d6e24",
-      "body_characters": 4117,
-      "model_context_characters": 4117,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "The White House continues to investigate Fed governor Lisa Cook despite the Supreme Court ruling Trump’s firing was illegal.",
-        "evidence_ids": [
-          "E6",
-          "E7"
-        ],
-        "chain": [
-          "reported_event: White House investigation of Fed governor",
-          "financial_channel: If political pressure increases, funding costs may rise",
-          "asset_hypothesis: If political pressure intensifies, risk appetite may decrease"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If political uncertainty increases, gold may be seen as a safe haven"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If political pressure shifts risk appetite, Bitcoin may fluctuate as an alternative hedge"
-        },
-        "uncertainty": "If the Supreme Court's ruling is fully enforced, the White House's investigation may be legally invalid."
-      },
-      "evidence": {
-        "E6": "White House continues investigation of Fed governor despite supreme court ruling Trump’s",
-        "E7": "Donald Trump’s battle to oust the US Federal Reserve governor Lisa Cook"
-      },
-      "analyzed_at": "2026-12-15T14:26:15Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-      "title": "ECB selects design for new euro banknotes",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-14T16:40:00Z",
-      "historical": null,
-      "read_at": "2026-12-15T14:26:15Z",
-      "body_sha256": "8a0804f61ee39fad1f209e25109daeff14f555dd409d3b67b769b5109d1cc154",
-      "body_characters": 2406,
-      "model_context_characters": 2406,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-11T13:53:36Z",
-      "historical": null,
-      "read_at": "2026-12-15T14:26:16Z",
-      "body_sha256": "32a955612517a915a381a14f36b09c97ab1c657f6835e9af10a56efdd7ce16cd",
-      "body_characters": 3558,
-      "model_context_characters": 3558,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "title": "Federal Reserve issues FOMC statement",
-      "publisher": "Federal Reserve",
-      "published_at": "2026-12-09T19:00:00Z",
-      "historical": null,
-      "status": "Unavailable: Insufficient public article text"
     }
   ]
 }

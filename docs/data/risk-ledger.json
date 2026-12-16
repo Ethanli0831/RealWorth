@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-14T23:19:22Z",
-    "record_count": 188,
+    "updated_at": "2026-12-16T07:59:23Z",
+    "record_count": 190,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -5479,6 +5479,64 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "832230de426f3c34cfe585baf60ee27c94c4b75fc7f6f224ad2eb3c35338b803"
+    },
+    {
+      "id": "252ee8b221062a8987509b59",
+      "first_observed_at": "2026-12-16T07:59:23Z",
+      "snapshot": {
+        "title": "UK inflation rate remains at 3.6%",
+        "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-16T07:11:53Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "f8b3f9dd30fd56d93cc8d87848ab986c87b45d12920d7c0c822f080d63a7e15c"
+    },
+    {
+      "id": "3fa9d0a5a58e309fc47bcde8",
+      "first_observed_at": "2026-12-16T07:59:23Z",
+      "snapshot": {
+        "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+        "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-15T21:42:25Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Proposal or possibility reported; not enacted law",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "6cb2abf741304788e130c18a5ea0bd20dced792d505792f2f0114030c38e1080"
     }
   ]
 }

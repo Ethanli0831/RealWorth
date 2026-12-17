@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-17T06:40:22.950387+00:00",
+    "checked_at": "2026-12-17T15:24:17.678058+00:00",
     "refresh": "Every four hours requested; source publication and GitHub delays apply.",
     "scope": "Selected free public sources. Missing/paid sources are not substituted with estimates."
   },
@@ -12,12 +12,12 @@
       "source": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
       "note": "Fund bitcoins are not net flows. AUM changes include price effects.",
       "unit": "BTC",
-      "value": 703891.758,
-      "period": "2026-12-15",
+      "value": 701131.0076,
+      "period": "2026-12-16",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-17T06:40:22.950387+00:00",
+      "last_success": "2026-12-17T15:24:17.678058+00:00",
       "history": [
         {
           "date": "2026-10-22",
@@ -170,11 +170,15 @@
         {
           "date": "2026-12-15",
           "value": 703891.758
+        },
+        {
+          "date": "2026-12-16",
+          "value": 701131.0076
         }
       ],
       "percentile": null,
       "percentile_minimum": 250,
-      "observations": 38
+      "observations": 39
     },
     {
       "id": "gld",
@@ -201,12 +205,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "Deribit BTC-PERPETUAL only; 8-hour funding is not annualised. Positive funding is not a directional forecast.",
       "unit": "% / 8 hours",
-      "value": 0.001344,
+      "value": 0.000759,
       "period": "2026-12-17",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-17T06:40:22.950387+00:00",
+      "last_success": "2026-12-17T15:24:17.678058+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -418,7 +422,7 @@
         },
         {
           "date": "2026-12-17",
-          "value": 0.001344
+          "value": 0.000759
         }
       ],
       "percentile": null,
@@ -432,12 +436,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "USD notional can rise from price changes. One exchange does not measure all leverage.",
       "unit": "USD notional",
-      "value": 784522280.0,
+      "value": 752302730.0,
       "period": "2026-12-17",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-17T06:40:22.950387+00:00",
+      "last_success": "2026-12-17T15:24:17.678058+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -649,7 +653,7 @@
         },
         {
           "date": "2026-12-17",
-          "value": 784522280.0
+          "value": 752302730.0
         }
       ],
       "percentile": null,
@@ -668,7 +672,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-17T06:40:22.950387+00:00",
+      "last_success": "2026-12-17T15:24:17.678058+00:00",
       "history": [
         {
           "date": "2025-12-15",
@@ -2155,7 +2159,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-17T06:40:22.950387+00:00",
+      "last_success": "2026-12-17T15:24:17.678058+00:00",
       "history": [
         {
           "date": "2025-12-15",
@@ -3642,7 +3646,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-17T06:40:22.950387+00:00",
+      "last_success": "2026-12-17T15:24:17.678058+00:00",
       "history": [
         {
           "date": "2025-12-15",
@@ -5129,7 +5133,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-17T06:40:22.950387+00:00",
+      "last_success": "2026-12-17T15:24:17.678058+00:00",
       "history": [
         {
           "date": "2025-12-15",
@@ -6616,7 +6620,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-17T06:40:22.950387+00:00",
+      "last_success": "2026-12-17T15:24:17.678058+00:00",
       "history": [
         {
           "date": "2025-12-15",
@@ -8103,7 +8107,7 @@
       "status": "Fetched",
       "error": null,
       "stale": true,
-      "last_success": "2026-12-17T06:40:22.950387+00:00",
+      "last_success": "2026-12-17T15:24:17.678058+00:00",
       "history": [
         {
           "date": "2025-10-01",
@@ -8174,7 +8178,7 @@
       "status": "Fetched",
       "error": null,
       "stale": true,
-      "last_success": "2026-12-17T06:40:22.950387+00:00",
+      "last_success": "2026-12-17T15:24:17.678058+00:00",
       "history": [
         {
           "date": "2025-12-10",
@@ -9201,7 +9205,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-17T06:40:22.950387+00:00",
+      "last_success": "2026-12-17T15:24:17.678058+00:00",
       "history": [
         {
           "date": "2026-10-20",

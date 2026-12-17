@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-17T18:42:59Z",
-    "record_count": 197,
+    "updated_at": "2026-12-17T22:34:27Z",
+    "record_count": 198,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -5743,6 +5743,36 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "e65f08b28cfacc6ca7db45436ded256bca34e78e285dc8f4900c5d374adf7bdd"
+    },
+    {
+      "id": "509af7b40fd7f20d8aca3759",
+      "first_observed_at": "2026-12-17T22:34:27Z",
+      "snapshot": {
+        "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+        "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+        "publisher": "European Central Bank",
+        "published_at": "2026-12-17T14:00:00Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "eb00a638733b3d930ff54ea4f2300e013884856d2befe5f19b30cc0c400c493c"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-17T15:23:24Z",
-    "scan_started_at": "2026-12-17T15:18:21Z",
+    "checked_at": "2026-12-17T20:01:39Z",
+    "scan_started_at": "2026-12-17T19:54:46Z",
     "provider_requested": "local",
     "article_reads": 6,
-    "ai_interpretations": 3,
-    "new_interpretations": 1,
+    "ai_interpretations": 2,
+    "new_interpretations": 0,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -24,64 +24,23 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-17T13:15:00Z",
       "historical": null,
-      "read_at": "2026-12-17T15:18:24Z",
+      "read_at": "2026-12-17T19:54:48Z",
       "body_sha256": "777edeca77ffc3dcc95f70314c65c1aa9f8625664d59652146ddd73f053bf99b",
       "body_characters": 3665,
       "model_context_characters": 3665,
       "status": "Unavailable: AI reported event does not match the article topic"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-      "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
-      "publisher": "The Guardian US Politics",
-      "published_at": "2026-12-17T11:00:40Z",
-      "historical": null,
-      "read_at": "2026-12-17T15:21:44Z",
-      "body_sha256": "f482f5a63235958b2593273c7a88f95c00fd1b446ec6bb988b2ee1d152feee13",
-      "body_characters": 7251,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "US commerce secretary Lutnick faces a Senate hearing over alleged conflicts of interest and benefits to Nvidia.",
-        "evidence_ids": [
-          "E6",
-          "E7"
-        ],
-        "chain": [
-          "reported_event: Lutnick faces Senate hearing",
-          "financial_channel: If export controls are relaxed, risk appetite may increase",
-          "asset_hypothesis: If Lutnick's actions are seen as corrupt, gold may see increased demand as a safe haven"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If Lutnick's actions are seen as corrupt, gold may see increased demand as a safe haven"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If Bitcoin is seen as a hedge, its direction may depend on overall risk appetite"
-        },
-        "uncertainty": "If Lutnick's actions are deemed competent, gold and Bitcoin may not react strongly."
-      },
-      "evidence": {
-        "E6": "US commerce secretary accused of boosting Nvidia at contentious hearing before Senate",
-        "E7": "Lutnick testifies to Senate committee – follow live"
-      },
-      "analyzed_at": "2026-12-17T15:23:24Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "publisher": "BBC Business",
-      "published_at": "2026-12-17T00:01:02Z",
+      "published_at": "2026-12-16T09:11:30Z",
       "historical": null,
-      "read_at": "2026-12-17T15:23:24Z",
-      "body_sha256": "8313d8b44f9f8cdf20422b6f39297e80931c106aed4df9685d22d581bb1386fb",
-      "body_characters": 4379,
-      "model_context_characters": 4379,
-      "status": "Public body read; queued for AI"
+      "read_at": "2026-12-17T19:58:10Z",
+      "body_sha256": "3d41b316766253fb19ca2242fc4b162cab0836797d43eeb31b1e9334b36e11ee",
+      "body_characters": 4521,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI numerical statements require exact cited source support"
     },
     {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
@@ -125,18 +84,6 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-16T09:11:30Z",
-      "historical": null,
-      "read_at": "2026-12-17T15:23:24Z",
-      "body_sha256": "3d41b316766253fb19ca2242fc4b162cab0836797d43eeb31b1e9334b36e11ee",
-      "body_characters": 4521,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
       "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
       "publisher": "European Central Bank",
@@ -176,6 +123,30 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-17T14:00:00Z",
+      "historical": null,
+      "read_at": "2026-12-17T20:01:39Z",
+      "body_sha256": "1ba3536a90d7adbc636173737050ff8123565124c80c608a5a00db8c3122ac7e",
+      "body_characters": 12636,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-17T00:01:02Z",
+      "historical": null,
+      "read_at": "2026-12-17T20:01:39Z",
+      "body_sha256": "8313d8b44f9f8cdf20422b6f39297e80931c106aed4df9685d22d581bb1386fb",
+      "body_characters": 4379,
+      "model_context_characters": 4379,
+      "status": "Public body read; queued for AI"
     }
   ]
 }

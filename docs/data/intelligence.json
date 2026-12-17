@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-17T07:49:55Z",
-    "scan_started_at": "2026-12-17T07:39:34Z",
+    "checked_at": "2026-12-17T15:23:24Z",
+    "scan_started_at": "2026-12-17T15:18:21Z",
     "provider_requested": "local",
     "article_reads": 6,
-    "ai_interpretations": 4,
-    "new_interpretations": 0,
+    "ai_interpretations": 3,
+    "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -17,6 +17,71 @@
       "published_at": null,
       "historical": true,
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "title": "Monetary policy decisions",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-17T13:15:00Z",
+      "historical": null,
+      "read_at": "2026-12-17T15:18:24Z",
+      "body_sha256": "777edeca77ffc3dcc95f70314c65c1aa9f8625664d59652146ddd73f053bf99b",
+      "body_characters": 3665,
+      "model_context_characters": 3665,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+      "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
+      "publisher": "The Guardian US Politics",
+      "published_at": "2026-12-17T11:00:40Z",
+      "historical": null,
+      "read_at": "2026-12-17T15:21:44Z",
+      "body_sha256": "f482f5a63235958b2593273c7a88f95c00fd1b446ec6bb988b2ee1d152feee13",
+      "body_characters": 7251,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "US commerce secretary Lutnick faces a Senate hearing over alleged conflicts of interest and benefits to Nvidia.",
+        "evidence_ids": [
+          "E6",
+          "E7"
+        ],
+        "chain": [
+          "reported_event: Lutnick faces Senate hearing",
+          "financial_channel: If export controls are relaxed, risk appetite may increase",
+          "asset_hypothesis: If Lutnick's actions are seen as corrupt, gold may see increased demand as a safe haven"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If Lutnick's actions are seen as corrupt, gold may see increased demand as a safe haven"
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If Bitcoin is seen as a hedge, its direction may depend on overall risk appetite"
+        },
+        "uncertainty": "If Lutnick's actions are deemed competent, gold and Bitcoin may not react strongly."
+      },
+      "evidence": {
+        "E6": "US commerce secretary accused of boosting Nvidia at contentious hearing before Senate",
+        "E7": "Lutnick testifies to Senate committee – follow live"
+      },
+      "analyzed_at": "2026-12-17T15:23:24Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-17T00:01:02Z",
+      "historical": null,
+      "read_at": "2026-12-17T15:23:24Z",
+      "body_sha256": "8313d8b44f9f8cdf20422b6f39297e80931c106aed4df9685d22d581bb1386fb",
+      "body_characters": 4379,
+      "model_context_characters": 4379,
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
@@ -65,52 +130,11 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-16T09:11:30Z",
       "historical": null,
-      "read_at": "2026-12-17T07:39:36Z",
+      "read_at": "2026-12-17T15:23:24Z",
       "body_sha256": "3d41b316766253fb19ca2242fc4b162cab0836797d43eeb31b1e9334b36e11ee",
       "body_characters": 4521,
       "model_context_characters": 4500,
-      "status": "Unavailable: AI numerical statements require exact cited source support"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-15T21:42:25Z",
-      "historical": null,
-      "read_at": "2026-12-17T07:38:41Z",
-      "body_sha256": "e909f918aa6eb8fc7486e31c0ae3993377fe0b5817121c581d4393e269e18fc8",
-      "body_characters": 5232,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "UK Prime Minister Andy Burnham seeks voluntary AI safety standards at G20 summit, facing US opposition.",
-        "evidence_ids": [
-          "E3",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: UK seeks voluntary AI safety standards",
-          "financial_channel: If AI regulations are relaxed, risk appetite may increase",
-          "asset_hypothesis: If risk appetite increases, gold may be seen as a safe haven"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If AI regulations are relaxed, risk appetite may increase, making gold a preferred safe haven"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite increases, Bitcoin may also see interest, but if AI regulations are strict, it may remain unclear"
-        },
-        "uncertainty": "If China agrees to AI guardrails, the US may follow, reducing the need for a global agreement."
-      },
-      "evidence": {
-        "E3": "Andy Burnham has promised agreement will be voluntary as the US expresses",
-        "E4": "Andy Burnham has promised the UK is seeking only voluntary agreement on"
-      },
-      "analyzed_at": "2026-12-16T18:20:31Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
@@ -149,59 +173,6 @@
         "E3": "The Governing Council had no objection to the proposed candidates."
       },
       "analyzed_at": "2026-12-16T07:11:26Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "title": "Interest rate vote on knife-edge ahead of decision",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-17T00:07:29Z",
-      "historical": null,
-      "read_at": "2026-12-17T07:45:07Z",
-      "body_sha256": "bf1d5479bc555042dace42aba11416fde7c5e219aff37517d01dc87f450043e6",
-      "body_characters": 3583,
-      "model_context_characters": 3583,
-      "status": "Unavailable: AI chain contains no financial transmission mechanism"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-16T15:25:57Z",
-      "historical": null,
-      "read_at": "2026-12-17T00:32:28Z",
-      "body_sha256": "142cbd457caa6afd27a806439fec6c3d5edc16e18f6a3e6f8ab2ba9c6d5cc220",
-      "body_characters": 6098,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Four US states sued leading AI companies over safety concerns, comparing AI to nuclear weapons.",
-        "evidence_ids": [
-          "E1",
-          "E7"
-        ],
-        "chain": [
-          "reported_event: Four states sued AI companies",
-          "financial_channel: If risk appetite decreases, investors may seek safer assets",
-          "asset_hypothesis: If liquidity improves, investors may shift funds"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If risk appetite decreases, investors may seek gold as a safe haven"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If liquidity improves, Bitcoin may see increased trading but its direction is unclear due to competing risk appetite"
-        },
-        "uncertainty": "If AI technology proves to be less risky, the lawsuit may be seen as overblown and have no impact on asset prices."
-      },
-      "evidence": {
-        "E1": "A group of four US states ⁠sued leading American and Chinese AI",
-        "E7": "The suit insists that the “irreversible threat” posed by artificial intelligence requires"
-      },
-      "analyzed_at": "2026-12-17T00:35:06Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"

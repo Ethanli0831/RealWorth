@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-17T00:39:59Z",
-    "record_count": 193,
+    "updated_at": "2026-12-17T13:51:16Z",
+    "record_count": 196,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -5626,6 +5626,93 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "ed450041ee90fc6a680d779151d981b20813b502ecea7a441ef514fd3c2293b0"
+    },
+    {
+      "id": "515b435cbae13e8d3da6008b",
+      "first_observed_at": "2026-12-17T13:51:16Z",
+      "snapshot": {
+        "title": "Monetary policy decisions",
+        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+        "publisher": "European Central Bank",
+        "published_at": "2026-12-17T13:15:00Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "c392263422ea0db34fcd2ffc08f23aac65d935553e2e103d6f146dc12574424f"
+    },
+    {
+      "id": "e1b079fa470cd0cee37dcbdf",
+      "first_observed_at": "2026-12-17T13:51:16Z",
+      "snapshot": {
+        "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
+        "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+        "publisher": "The Guardian US Politics",
+        "published_at": "2026-12-17T11:00:40Z",
+        "categories": [
+          "ai_economics"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "99fa17b2b75c805dc4040c307183a9b484aae37a8f93aa087665508cab945de7",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "4ffff56eedb8ce9c272fdcf7a91199399e2cbaa15319e51ce4287f43c3678cae"
+    },
+    {
+      "id": "a7696ace00c0594fe4d63e74",
+      "first_observed_at": "2026-12-17T13:51:16Z",
+      "snapshot": {
+        "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+        "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-17T00:01:02Z",
+        "categories": [
+          "trade"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "3dd28088d5cd9fa6c2ddfd743c9cf5ec4b68eb099ba50df689f0464ff2d9c3bc",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "1bde2a4bb041118438843be933ebffe713cb3520264e9dec403f1ea83c471607"
     }
   ]
 }

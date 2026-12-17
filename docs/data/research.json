@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-17T06:41:57Z",
+    "checked_at": "2026-12-17T13:50:36Z",
     "region": "United States",
     "refresh": "15-minute scheduled scan; GitHub queue and publisher delays apply.",
     "model": "Transparent heuristic signals inspired by Dalio; not a Bridgewater model or official cycle call.",
@@ -8,7 +8,7 @@
     "analysis": "Headline-matched mechanism templates, not full-article reading, AI reporting or verified causal effects."
   },
   "macro": {
-    "checked_at": "2026-12-17T06:41:57Z",
+    "checked_at": "2026-12-17T13:50:36Z",
     "stale": false,
     "failures": [],
     "indicators": [
@@ -123,35 +123,12 @@
   },
   "news": [
     {
-      "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-      "published_at": "2026-12-17T02:49:36Z",
-      "source_id": "guardian_us_policy",
-      "publisher": "The Guardian US Politics",
-      "source_kind": "Publisher headline",
-      "topics": [],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "No clear macro impact",
-        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
-      },
-      "related_reports": [
-        {
-          "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-          "publisher": "The Guardian US Politics",
-          "published_at": "2026-12-17T02:49:36Z"
-        }
-      ]
-    },
-    {
-      "title": "Interest rate vote on knife-edge ahead of decision",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T00:07:29Z",
-      "source_id": "bbc",
-      "publisher": "BBC Business",
-      "source_kind": "Publisher headline",
+      "title": "Monetary policy decisions",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "published_at": "2026-12-17T13:15:00Z",
+      "source_id": "ecb",
+      "publisher": "European Central Bank",
+      "source_kind": "Primary institutional release",
       "topics": [
         "policy"
       ],
@@ -163,10 +140,83 @@
       },
       "related_reports": [
         {
-          "title": "Interest rate vote on knife-edge ahead of decision",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+          "title": "Monetary policy decisions",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "publisher": "European Central Bank",
+          "published_at": "2026-12-17T13:15:00Z"
+        }
+      ]
+    },
+    {
+      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T12:08:21Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "No clear macro impact",
+        "reason": "Personal, career or company-level story without an established economy-wide or asset transmission channel. No impact chain generated."
+      },
+      "related_reports": [
+        {
+          "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC Business",
-          "published_at": "2026-12-17T00:07:29Z"
+          "published_at": "2026-12-17T12:08:21Z"
+        }
+      ]
+    },
+    {
+      "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+      "published_at": "2026-12-17T11:00:40Z",
+      "source_id": "guardian_us_policy",
+      "publisher": "The Guardian US Politics",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "ai_economics"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+          "publisher": "The Guardian US Politics",
+          "published_at": "2026-12-17T11:00:40Z"
+        }
+      ]
+    },
+    {
+      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:01:02Z",
+      "source_id": "bbc",
+      "publisher": "BBC Business",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "trade"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC Business",
+          "published_at": "2026-12-17T00:01:02Z"
         }
       ]
     },
@@ -190,32 +240,6 @@
           "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC Business",
           "published_at": "2026-12-16T16:53:13Z"
-        }
-      ]
-    },
-    {
-      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-      "published_at": "2026-12-16T15:25:57Z",
-      "source_id": "guardian_technology",
-      "publisher": "The Guardian Technology",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "ai_regulation",
-        "ai_economics"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
-          "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-          "publisher": "The Guardian Technology",
-          "published_at": "2026-12-16T15:25:57Z"
         }
       ]
     },
@@ -264,31 +288,6 @@
           "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
           "publisher": "The Guardian Technology",
           "published_at": "2026-12-16T06:02:47Z"
-        }
-      ]
-    },
-    {
-      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-      "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-      "published_at": "2026-12-15T21:42:25Z",
-      "source_id": "guardian_technology",
-      "publisher": "The Guardian Technology",
-      "source_kind": "Publisher headline",
-      "topics": [
-        "ai_regulation"
-      ],
-      "cached": false,
-      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
-      "relevance": {
-        "status": "Relevant",
-        "reason": "Specific asset or macro context in the headline; article verification still required."
-      },
-      "related_reports": [
-        {
-          "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-          "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-          "publisher": "The Guardian Technology",
-          "published_at": "2026-12-15T21:42:25Z"
         }
       ]
     },
@@ -519,47 +518,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-17T06:41:57Z",
+      "checked_at": "2026-12-17T13:50:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-17T06:41:57Z",
+      "last_success": "2026-12-17T13:50:36Z",
       "matched": 2
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-17T06:41:57Z",
+      "checked_at": "2026-12-17T13:50:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-17T06:41:57Z",
-      "matched": 5
+      "last_success": "2026-12-17T13:50:36Z",
+      "matched": 6
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-17T06:41:57Z",
+      "checked_at": "2026-12-17T13:50:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-17T06:41:57Z",
-      "matched": 3
+      "last_success": "2026-12-17T13:50:36Z",
+      "matched": 4
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-17T06:41:57Z",
+      "checked_at": "2026-12-17T13:50:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-17T06:41:57Z",
+      "last_success": "2026-12-17T13:50:36Z",
       "matched": 1
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-17T06:41:57Z",
+      "checked_at": "2026-12-17T13:50:36Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -569,40 +568,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-17T06:41:57Z",
+      "checked_at": "2026-12-17T13:50:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-17T06:41:57Z",
+      "last_success": "2026-12-17T13:50:36Z",
       "matched": 0
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-17T06:41:57Z",
+      "checked_at": "2026-12-17T13:50:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-17T06:41:57Z",
-      "matched": 4
+      "last_success": "2026-12-17T13:50:36Z",
+      "matched": 2
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-17T06:41:57Z",
+      "checked_at": "2026-12-17T13:50:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-17T06:41:57Z",
+      "last_success": "2026-12-17T13:50:36Z",
       "matched": 1
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-17T06:41:57Z",
+      "checked_at": "2026-12-17T13:50:36Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-17T06:41:57Z",
+      "last_success": "2026-12-17T13:50:36Z",
       "matched": 0
     }
   ],

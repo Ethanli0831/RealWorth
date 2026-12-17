@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-16T18:52:04Z",
-    "record_count": 192,
+    "updated_at": "2026-12-17T00:39:59Z",
+    "record_count": 193,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -5596,6 +5596,36 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "01e772dd0ffa2dfc1b601bc3d3756e92fd239a78a1bcb7890424275a1939143d"
+    },
+    {
+      "id": "9e9d7627069b74a04f202627",
+      "first_observed_at": "2026-12-17T00:39:59Z",
+      "snapshot": {
+        "title": "Interest rate vote on knife-edge ahead of decision",
+        "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-17T00:07:29Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "ed450041ee90fc6a680d779151d981b20813b502ecea7a441ef514fd3c2293b0"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-12-16T18:52:04Z",
-    "source_checked_at": "2026-12-16T18:51:28Z",
+    "built_at": "2026-12-17T00:39:59Z",
+    "source_checked_at": "2026-12-17T00:39:20Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -10,7 +10,7 @@
     "disclosure": "Risk chains are transparent scenarios, not verified causal effects, probability forecasts or AI price targets. No warnings are backdated.",
     "feeds_fetched": 8,
     "feeds_total": 9,
-    "ledger_records": 192
+    "ledger_records": 193
   },
   "events": [
     {
@@ -149,6 +149,34 @@
       "digest": "8898a1b69ebc10c8903e81c0c8606b96a16feb0d7f34e3e6799e43772fa06630"
     },
     {
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-17T00:07:29Z",
+      "categories": [
+        "rates"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY",
+        "TLT"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "9e9d7627069b74a04f202627",
+      "first_observed_at": "2026-12-17T00:39:59Z",
+      "digest": "ed450041ee90fc6a680d779151d981b20813b502ecea7a441ef514fd3c2293b0"
+    },
+    {
       "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC Business",
@@ -175,34 +203,6 @@
       "id": "1b35a25629a00062056ca54a",
       "first_observed_at": "2026-12-16T18:52:04Z",
       "digest": "01e772dd0ffa2dfc1b601bc3d3756e92fd239a78a1bcb7890424275a1939143d"
-    },
-    {
-      "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-      "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-14T17:21:14Z",
-      "categories": [
-        "rates"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "8b9d235cfabbaf61b9ce84db",
-      "first_observed_at": "2026-12-14T23:19:22Z",
-      "digest": "b5f6c3aff7fef41edcbd70b32e6c1715beeac945c549a9052d1b381e7c01acf5"
     },
     {
       "title": "ECB selects design for new euro banknotes",
@@ -789,8 +789,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-12-16T18:52:04Z",
-      "attempted_at": "2026-12-16T18:52:04Z",
+      "last_success": "2026-12-17T00:39:59Z",
+      "attempted_at": "2026-12-17T00:39:59Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1080,7 +1080,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-12-16T18:52:04Z",
+      "attempted_at": "2026-12-17T00:39:59Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1092,47 +1092,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-16T18:51:28Z",
+      "checked_at": "2026-12-17T00:39:20Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T18:51:28Z",
+      "last_success": "2026-12-17T00:39:20Z",
       "matched": 2
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-16T18:51:28Z",
+      "checked_at": "2026-12-17T00:39:20Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T18:51:28Z",
+      "last_success": "2026-12-17T00:39:20Z",
       "matched": 5
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-16T18:51:28Z",
+      "checked_at": "2026-12-17T00:39:20Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T18:51:28Z",
+      "last_success": "2026-12-17T00:39:20Z",
       "matched": 5
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-16T18:51:28Z",
+      "checked_at": "2026-12-17T00:39:20Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T18:51:28Z",
-      "matched": 2
+      "last_success": "2026-12-17T00:39:20Z",
+      "matched": 1
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-16T18:51:28Z",
+      "checked_at": "2026-12-17T00:39:20Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1142,40 +1142,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-16T18:51:28Z",
+      "checked_at": "2026-12-17T00:39:20Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T18:51:28Z",
+      "last_success": "2026-12-17T00:39:20Z",
       "matched": 0
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-16T18:51:28Z",
+      "checked_at": "2026-12-17T00:39:20Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T18:51:28Z",
+      "last_success": "2026-12-17T00:39:20Z",
       "matched": 4
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-16T18:51:28Z",
+      "checked_at": "2026-12-17T00:39:20Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T18:51:28Z",
+      "last_success": "2026-12-17T00:39:20Z",
       "matched": 1
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-16T18:51:28Z",
+      "checked_at": "2026-12-17T00:39:20Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-16T18:51:28Z",
+      "last_success": "2026-12-17T00:39:20Z",
       "matched": 0
     }
   ],

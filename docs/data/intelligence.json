@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checked_at": "2026-12-18T18:27:26Z",
-    "scan_started_at": "2026-12-18T18:18:37Z",
+    "checked_at": "2026-12-18T22:29:30Z",
+    "scan_started_at": "2026-12-18T22:20:17Z",
     "provider_requested": "local",
     "article_reads": 10,
     "ai_interpretations": 2,
@@ -17,6 +17,30 @@
       "published_at": null,
       "historical": true,
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-18T02:13:28Z",
+      "historical": null,
+      "read_at": "2026-12-18T22:20:18Z",
+      "body_sha256": "c9145e03aa2c6e4703c8614641049e587d26e1c23e14b159c172dff5dafd7592",
+      "body_characters": 3290,
+      "model_context_characters": 3290,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-17T14:00:00Z",
+      "historical": null,
+      "read_at": "2026-12-18T22:24:43Z",
+      "body_sha256": "08755aa8fa7338b6377aac28cbe8c81a57f60fde41a8cf83ff4082aafafb4051",
+      "body_characters": 18000,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI reported event does not match the article topic"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
@@ -65,11 +89,11 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-17T13:15:00Z",
       "historical": null,
-      "read_at": "2026-12-18T18:18:39Z",
+      "read_at": "2026-12-18T22:29:28Z",
       "body_sha256": "777edeca77ffc3dcc95f70314c65c1aa9f8625664d59652146ddd73f053bf99b",
       "body_characters": 3665,
       "model_context_characters": 3665,
-      "status": "Unavailable: AI reported event does not match the article topic"
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
@@ -77,11 +101,11 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-16T09:11:30Z",
       "historical": null,
-      "read_at": "2026-12-18T18:22:58Z",
+      "read_at": "2026-12-18T22:29:28Z",
       "body_sha256": "3d41b316766253fb19ca2242fc4b162cab0836797d43eeb31b1e9334b36e11ee",
       "body_characters": 4521,
       "model_context_characters": 4500,
-      "status": "Unavailable: AI numerical statements require exact cited source support"
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
@@ -130,7 +154,7 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-18T14:00:00Z",
       "historical": null,
-      "read_at": "2026-12-18T18:27:24Z",
+      "read_at": "2026-12-18T22:29:29Z",
       "body_sha256": "f7732bd14aa2e3972f970ba0bd5a378787f682648c56d4ed185ba4f13e775e66",
       "body_characters": 8874,
       "model_context_characters": 4500,
@@ -142,7 +166,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-18T08:12:12Z",
       "historical": null,
-      "read_at": "2026-12-18T18:27:24Z",
+      "read_at": "2026-12-18T22:29:29Z",
       "body_sha256": "b9efac2f55899f38d404fae0915cf57f63040de6683baecc806abc6900d78993",
       "body_characters": 3294,
       "model_context_characters": 3294,
@@ -154,7 +178,7 @@
       "publisher": "The Guardian Technology",
       "published_at": "2026-12-16T15:25:57Z",
       "historical": null,
-      "read_at": "2026-12-18T18:27:24Z",
+      "read_at": "2026-12-18T22:29:29Z",
       "body_sha256": "142cbd457caa6afd27a806439fec6c3d5edc16e18f6a3e6f8ab2ba9c6d5cc220",
       "body_characters": 6098,
       "model_context_characters": 4500,
@@ -166,33 +190,9 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-18T09:00:00Z",
       "historical": null,
-      "read_at": "2026-12-18T18:27:25Z",
+      "read_at": "2026-12-18T22:29:30Z",
       "body_sha256": "8c71e9e9722cab3ccd3f3beef8c54c271d48625cafa34ceef0b910286a9d89d3",
       "body_characters": 7333,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-18T02:13:28Z",
-      "historical": null,
-      "read_at": "2026-12-18T18:27:25Z",
-      "body_sha256": "c9145e03aa2c6e4703c8614641049e587d26e1c23e14b159c172dff5dafd7592",
-      "body_characters": 3290,
-      "model_context_characters": 3290,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-17T14:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-18T18:27:26Z",
-      "body_sha256": "08755aa8fa7338b6377aac28cbe8c81a57f60fde41a8cf83ff4082aafafb4051",
-      "body_characters": 18000,
       "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
     }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-12-18T07:20:26Z",
-    "source_checked_at": "2026-12-18T07:19:46Z",
+    "built_at": "2026-12-18T14:05:11Z",
+    "source_checked_at": "2026-12-18T14:04:33Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -10,7 +10,7 @@
     "disclosure": "Risk chains are transparent scenarios, not verified causal effects, probability forecasts or AI price targets. No warnings are backdated.",
     "feeds_fetched": 8,
     "feeds_total": 9,
-    "ledger_records": 198
+    "ledger_records": 201
   },
   "events": [
     {
@@ -41,6 +41,33 @@
       "digest": "1bde2a4bb041118438843be933ebffe713cb3520264e9dec403f1ea83c471607"
     },
     {
+      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-16T15:25:57Z",
+      "categories": [
+        "ai_regulation",
+        "ai_economics"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "SPY"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "51d59ffd772b52ddab2816d6f43d03a7dedf8d0cab66ef7af05ddb3468d7e896",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "fae089caffb6abadd7b5621a",
+      "first_observed_at": "2026-12-16T18:52:04Z",
+      "digest": "b5dd3219e5bdc26a3bea03044c3985bad251292753c6c9e2910d118788ef1b56"
+    },
+    {
       "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
       "publisher": "European Central Bank",
@@ -65,34 +92,6 @@
       "id": "74ebcfef3a3a90bf54a17316",
       "first_observed_at": "2026-12-09T19:21:08Z",
       "digest": "64c9ea4691387e60400e602764e9b76a41da6a0f941e10ca75530b9f823d5964"
-    },
-    {
-      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-04T13:00:00Z",
-      "categories": [
-        "credit"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "f5f4760772f0c35a2d196bc569fef97edf52a7a0b595417ecebf49d00ed89304",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "2698de4616d2950981ec51ee",
-      "first_observed_at": "2026-12-04T16:27:02Z",
-      "digest": "429dfa6c05f4cff24c44e897887b15b7824494bf816d4d88ed6b307474ea53e6"
     },
     {
       "title": "Scheduled FOMC meeting final day",
@@ -121,6 +120,90 @@
       "id": "1e7208f38c57b139ad5a3453",
       "first_observed_at": "2026-12-13T14:58:33Z",
       "digest": "8898a1b69ebc10c8903e81c0c8606b96a16feb0d7f34e3e6799e43772fa06630"
+    },
+    {
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-18T14:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY",
+        "TLT"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "422c09ae09622c5a938b971d",
+      "first_observed_at": "2026-12-18T14:05:11Z",
+      "digest": "85a7ed354ae8bf1e43be3fdc8443c0e2f51f7b70e08c7c09a8de10f8b6241d31"
+    },
+    {
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-18T09:00:00Z",
+      "categories": [
+        "rates"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY",
+        "TLT"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "15e4ea68f6d2b99b08ef39e6",
+      "first_observed_at": "2026-12-18T14:05:11Z",
+      "digest": "6561a2657a9690156fd2f448cdf20decb0ee372d38633a0d2ee5ac792286bb0f"
+    },
+    {
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-18T08:12:12Z",
+      "categories": [
+        "rates"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY",
+        "TLT"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "550f0220c92d09c6c8f7629d",
+      "first_observed_at": "2026-12-18T14:05:11Z",
+      "digest": "6f63afcdc9cfeefdb4100ca28be86d9cb6184703dbd6f3cccae54b7f4f24199f"
     },
     {
       "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
@@ -317,34 +400,6 @@
       "id": "67e3d4742b942e64957438b8",
       "first_observed_at": "2026-12-09T19:21:08Z",
       "digest": "297bf07b5df244ba497770bf0b83d245e45dbc56730168d09df90f9d9e712e53"
-    },
-    {
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-04T08:15:00Z",
-      "categories": [
-        "rates"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "605732831eb8b656550ecf28",
-      "first_observed_at": "2026-12-04T16:27:02Z",
-      "digest": "ef3a24450aec8665bb5d222559b9d1efa1aecb26688bee83e993a9037dbc90ff"
     }
   ],
   "categories": [
@@ -392,7 +447,7 @@
         "Check whether it concerns model use, chip exports, electricity costs or construction.",
         "Verify effective dates and company guidance; do not infer a global ban."
       ],
-      "event_count": 1,
+      "event_count": 2,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -415,8 +470,8 @@
         "Check utilization, order cancellations, financing and customer concentration.",
         "Distinguish a lower share valuation from cash automatically moving to another country."
       ],
-      "event_count": 0,
-      "coverage": "No matching evidence in selected feeds; risk not ruled out"
+      "event_count": 1,
+      "coverage": "Limited selected-headline coverage"
     },
     {
       "id": "trade",
@@ -464,7 +519,7 @@
         "Check real yields, dollar funding and the policy response.",
         "Separate a growth shock from an inflation shock."
       ],
-      "event_count": 9,
+      "event_count": 11,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -489,8 +544,8 @@
         "Separate an isolated borrower from systemic funding stress.",
         "Inspect policy support, liquidity and currency denomination."
       ],
-      "event_count": 1,
-      "coverage": "Limited selected-headline coverage"
+      "event_count": 0,
+      "coverage": "No matching evidence in selected feeds; risk not ruled out"
     },
     {
       "id": "energy",
@@ -791,8 +846,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-12-18T07:20:26Z",
-      "attempted_at": "2026-12-18T07:20:26Z",
+      "last_success": "2026-12-18T14:05:11Z",
+      "attempted_at": "2026-12-18T14:05:11Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1082,7 +1137,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-12-18T07:20:26Z",
+      "attempted_at": "2026-12-18T14:05:11Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1094,47 +1149,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-18T07:19:46Z",
+      "checked_at": "2026-12-18T14:04:33Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-18T07:19:46Z",
+      "last_success": "2026-12-18T14:04:33Z",
       "matched": 2
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-18T07:19:46Z",
+      "checked_at": "2026-12-18T14:04:33Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-18T07:19:46Z",
+      "last_success": "2026-12-18T14:04:33Z",
       "matched": 7
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-18T07:19:46Z",
+      "checked_at": "2026-12-18T14:04:33Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-18T07:19:46Z",
-      "matched": 6
+      "last_success": "2026-12-18T14:04:33Z",
+      "matched": 8
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-18T07:19:46Z",
+      "checked_at": "2026-12-18T14:04:33Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-18T07:19:46Z",
+      "last_success": "2026-12-18T14:04:33Z",
       "matched": 1
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-18T07:19:46Z",
+      "checked_at": "2026-12-18T14:04:33Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1144,40 +1199,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-18T07:19:46Z",
+      "checked_at": "2026-12-18T14:04:33Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-18T07:19:46Z",
+      "last_success": "2026-12-18T14:04:33Z",
       "matched": 0
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-18T07:19:46Z",
+      "checked_at": "2026-12-18T14:04:33Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-18T07:19:46Z",
-      "matched": 2
+      "last_success": "2026-12-18T14:04:33Z",
+      "matched": 1
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-18T07:19:46Z",
+      "checked_at": "2026-12-18T14:04:33Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-18T07:19:46Z",
+      "last_success": "2026-12-18T14:04:33Z",
       "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-18T07:19:46Z",
+      "checked_at": "2026-12-18T14:04:33Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-18T07:19:46Z",
+      "last_success": "2026-12-18T14:04:33Z",
       "matched": 1
     }
   ],

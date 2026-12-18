@@ -1,9 +1,9 @@
 {
   "meta": {
-    "checked_at": "2026-12-18T05:55:15Z",
-    "scan_started_at": "2026-12-18T05:47:16Z",
+    "checked_at": "2026-12-18T13:23:45Z",
+    "scan_started_at": "2026-12-18T13:13:34Z",
     "provider_requested": "local",
-    "article_reads": 6,
+    "article_reads": 7,
     "ai_interpretations": 3,
     "new_interpretations": 0,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
@@ -19,12 +19,24 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-16T09:11:30Z",
+      "historical": null,
+      "read_at": "2026-12-18T13:13:35Z",
+      "body_sha256": "3d41b316766253fb19ca2242fc4b162cab0836797d43eeb31b1e9334b36e11ee",
+      "body_characters": 4521,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI numerical statements require exact cited source support"
+    },
+    {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
       "title": "ECB selects design for new euro banknotes",
       "publisher": "European Central Bank",
       "published_at": "2026-12-14T16:40:00Z",
       "historical": null,
-      "read_at": "2026-12-18T05:46:25Z",
+      "read_at": "2026-12-18T13:12:45Z",
       "body_sha256": "8a0804f61ee39fad1f209e25109daeff14f555dd409d3b67b769b5109d1cc154",
       "body_characters": 2406,
       "model_context_characters": 2406,
@@ -65,7 +77,7 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-14T15:00:00Z",
       "historical": null,
-      "read_at": "2026-12-18T05:46:26Z",
+      "read_at": "2026-12-18T13:12:45Z",
       "body_sha256": "846040515310d18365bf5bf0edc678a770b03bc4d2de0ca84ea0f1705599f757",
       "body_characters": 1637,
       "model_context_characters": 1637,
@@ -101,16 +113,28 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-18T02:13:28Z",
+      "historical": null,
+      "read_at": "2026-12-18T13:19:15Z",
+      "body_sha256": "c9145e03aa2c6e4703c8614641049e587d26e1c23e14b159c172dff5dafd7592",
+      "body_characters": 3290,
+      "model_context_characters": 3290,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
       "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
       "publisher": "European Central Bank",
       "published_at": "2026-12-17T14:00:00Z",
       "historical": null,
-      "read_at": "2026-12-18T05:47:18Z",
+      "read_at": "2026-12-18T13:23:44Z",
       "body_sha256": "08755aa8fa7338b6377aac28cbe8c81a57f60fde41a8cf83ff4082aafafb4051",
       "body_characters": 18000,
       "model_context_characters": 4500,
-      "status": "Unavailable: AI reported event does not match the article topic"
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
@@ -122,7 +146,7 @@
       "body_sha256": "8313d8b44f9f8cdf20422b6f39297e80931c106aed4df9685d22d581bb1386fb",
       "body_characters": 4379,
       "model_context_characters": 4379,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "Trump's tariffs have disrupted Irish whiskey sales, particularly in the US, with some distilleries facing financial difficulties.",
         "evidence_ids": [
@@ -159,22 +183,10 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-17T13:15:00Z",
       "historical": null,
-      "read_at": "2026-12-18T05:51:41Z",
+      "read_at": "2026-12-18T13:23:45Z",
       "body_sha256": "777edeca77ffc3dcc95f70314c65c1aa9f8625664d59652146ddd73f053bf99b",
       "body_characters": 3665,
       "model_context_characters": 3665,
-      "status": "Unavailable: AI reported event does not match the article topic"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-16T09:11:30Z",
-      "historical": null,
-      "read_at": "2026-12-18T05:55:15Z",
-      "body_sha256": "3d41b316766253fb19ca2242fc4b162cab0836797d43eeb31b1e9334b36e11ee",
-      "body_characters": 4521,
-      "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
     }
   ]

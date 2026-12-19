@@ -1,56 +1,39 @@
 {
   "meta": {
-    "checked_at": "2026-12-19T01:38:44Z",
+    "checked_at": "2026-12-19T06:57:38Z",
     "model": "empirical-log-return-quantiles-v2",
     "timezone": "America/Toronto",
-    "today": "2026-12-18",
-    "tomorrow": "2026-12-19",
+    "today": "2026-12-19",
+    "tomorrow": "2026-12-20",
     "quote_refresh": "Scheduled about every 15 minutes; provider and GitHub queue delays apply.",
     "disclosure": "Price-only empirical matching-horizon log-return scenarios, not AI price targets. Lower/central/upper bands are historical quantile ranges, not guaranteed probabilities. Bitcoin uses a frozen quote-to-24h target; ETFs use the last completed close to the first session close on/after tomorrow, with matching one/two-session returns. No forecasts are revised after issue.",
-    "failures": [
-      {
-        "ticker": "GLD",
-        "error": "ValueError"
-      },
-      {
-        "ticker": "SPY",
-        "error": "ValueError"
-      },
-      {
-        "ticker": "BIL",
-        "error": "ValueError"
-      },
-      {
-        "ticker": "TLT",
-        "error": "ValueError"
-      }
-    ]
+    "failures": []
   },
   "assets": [
     {
       "ticker": "BTC-USD",
       "asset": "Bitcoin / USD",
-      "quote": 47016.03,
-      "quote_at": "2026-12-19T01:38:37Z",
+      "quote": 47022.78,
+      "quote_at": "2026-12-19T06:57:33Z",
       "quote_stale": false,
       "market_status": "Continuous trading; quote may be delayed by provider",
       "tomorrow_has_session": true,
       "source": "https://finance.yahoo.com/quote/BTC-USD/",
       "forecast": {
-        "id": "BTC-USD|2026-12-18",
+        "id": "BTC-USD|2026-12-19",
         "ticker": "BTC-USD",
-        "issued_at": "2026-12-18T07:20:24Z",
-        "target_at": "2026-12-19T07:25:00Z",
-        "anchor_at": "2026-12-18T07:20:21Z",
-        "anchor_price": 44796.48,
+        "issued_at": "2026-12-19T06:57:36Z",
+        "target_at": "2026-12-20T07:00:00Z",
+        "anchor_at": "2026-12-19T06:57:33Z",
+        "anchor_price": 47022.78,
         "levels": {
-          "q10": 43626.8136,
-          "q30": 44440.1259,
-          "q40": 44652.2341,
-          "q50": 44782.7427,
-          "q60": 44927.2953,
-          "q70": 45120.4973,
-          "q90": 45666.7988
+          "q10": 45794.9834,
+          "q30": 46648.7158,
+          "q40": 46871.3654,
+          "q50": 47008.36,
+          "q60": 47160.0965,
+          "q70": 47362.9003,
+          "q90": 47936.352
         },
         "model": "empirical-log-return-quantiles-v2",
         "training_observations": 252,
@@ -64,7 +47,7 @@
           "horizon_sessions": 1,
           "method": "Walk-forward: each 1-session prediction uses 252 prior completed matching-horizon log returns. Overlapping training outcomes are not independent. Daily-close proxy for Bitcoin intraday 24h forecasts, not prospective accuracy."
         },
-        "issued_digest": "461e2db6bffbfd36796f5077d9bc039fbf00ca65483282195ae3948c890ee3ff"
+        "issued_digest": "266f5353ff44d9dd02c79723c670f32f02a17476f1c9ee9819edf8d41768f51c"
       },
       "error": null
     },
@@ -73,7 +56,7 @@
       "asset": "Gold ETF (GLD)",
       "quote": 333.99,
       "quote_at": "2026-12-18T21:00:00Z",
-      "quote_stale": true,
+      "quote_stale": false,
       "market_status": "Market closed · last reported quote",
       "tomorrow_has_session": false,
       "source": "https://finance.yahoo.com/quote/GLD/",
@@ -107,14 +90,14 @@
         },
         "issued_digest": "b3fdf0bda082c0ffbfa0abbfcd8d081fced905d6c81b9a8e9366d19ce02df0af"
       },
-      "error": "Latest refresh failed; retained previous snapshot"
+      "error": null
     },
     {
       "ticker": "SPY",
       "asset": "S&P 500 ETF (SPY)",
       "quote": 727.39,
       "quote_at": "2026-12-18T21:00:00Z",
-      "quote_stale": true,
+      "quote_stale": false,
       "market_status": "Market closed · last reported quote",
       "tomorrow_has_session": false,
       "source": "https://finance.yahoo.com/quote/SPY/",
@@ -148,14 +131,14 @@
         },
         "issued_digest": "58c0cd9fe1b7d89dd2cc8bb408794efee2872bc5f2263e3725020b0a3810fbc9"
       },
-      "error": "Latest refresh failed; retained previous snapshot"
+      "error": null
     },
     {
       "ticker": "BIL",
       "asset": "T-Bill ETF (BIL)",
       "quote": 91.57,
       "quote_at": "2026-12-18T21:00:00Z",
-      "quote_stale": true,
+      "quote_stale": false,
       "market_status": "Market closed · last reported quote",
       "tomorrow_has_session": false,
       "source": "https://finance.yahoo.com/quote/BIL/",
@@ -189,14 +172,14 @@
         },
         "issued_digest": "05e5602e2ffaf01a6689f7faa615f4d0c35868676b25e84b53b7c555533f9cc9"
       },
-      "error": "Latest refresh failed; retained previous snapshot"
+      "error": null
     },
     {
       "ticker": "TLT",
       "asset": "Long-bond ETF (TLT)",
       "quote": 80.34,
       "quote_at": "2026-12-18T21:00:00Z",
-      "quote_stale": true,
+      "quote_stale": false,
       "market_status": "Market closed · last reported quote",
       "tomorrow_has_session": false,
       "source": "https://finance.yahoo.com/quote/TLT/",
@@ -230,7 +213,7 @@
         },
         "issued_digest": "7403a30f370feed4163ff216c7c91f6c85721889225ef64a5527a204428081e2"
       },
-      "error": "Latest refresh failed; retained previous snapshot"
+      "error": null
     }
   ],
   "verification": {
@@ -238,7 +221,7 @@
     "verified_forecasts": 382,
     "outer_band_coverage_percent": 68.06,
     "mean_abs_median_error_percent": 1.241,
-    "pending": 9,
+    "pending": 10,
     "missed": 0
   }
 }

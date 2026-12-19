@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-19T06:57:38Z",
+    "checked_at": "2026-12-19T13:07:20Z",
     "model": "empirical-log-return-quantiles-v2",
     "timezone": "America/Toronto",
     "today": "2026-12-19",
@@ -13,8 +13,8 @@
     {
       "ticker": "BTC-USD",
       "asset": "Bitcoin / USD",
-      "quote": 47022.78,
-      "quote_at": "2026-12-19T06:57:33Z",
+      "quote": 47257.3,
+      "quote_at": "2026-12-19T13:07:14Z",
       "quote_stale": false,
       "market_status": "Continuous trading; quote may be delayed by provider",
       "tomorrow_has_session": true,
@@ -218,10 +218,10 @@
   ],
   "verification": {
     "invalidated": 1,
-    "verified_forecasts": 382,
-    "outer_band_coverage_percent": 68.06,
-    "mean_abs_median_error_percent": 1.241,
-    "pending": 10,
+    "verified_forecasts": 383,
+    "outer_band_coverage_percent": 67.89,
+    "mean_abs_median_error_percent": 1.25,
+    "pending": 9,
     "missed": 0
   }
 }

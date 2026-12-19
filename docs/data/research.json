@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-19T13:05:43Z",
+    "checked_at": "2026-12-19T17:34:32Z",
     "region": "United States",
     "refresh": "15-minute scheduled scan; GitHub queue and publisher delays apply.",
     "model": "Transparent heuristic signals inspired by Dalio; not a Bridgewater model or official cycle call.",
@@ -8,21 +8,9 @@
     "analysis": "Headline-matched mechanism templates, not full-article reading, AI reporting or verified causal effects."
   },
   "macro": {
-    "checked_at": "2026-12-18T18:47:49Z",
-    "stale": true,
+    "checked_at": "2026-12-19T17:34:32Z",
+    "stale": false,
     "failures": [
-      {
-        "series": "GDPC1",
-        "error": "HTTPError"
-      },
-      {
-        "series": "CPIAUCSL",
-        "error": "HTTPError"
-      },
-      {
-        "series": "FEDFUNDS",
-        "error": "HTTPError"
-      },
       {
         "series": "TDSP",
         "error": "HTTPError"
@@ -33,10 +21,6 @@
       },
       {
         "series": "GFDEGDQ188S",
-        "error": "HTTPError"
-      },
-      {
-        "series": "BAMLH0A0HYM2",
         "error": "HTTPError"
       },
       {
@@ -92,31 +76,31 @@
       {
         "id": "TDSP",
         "name": "Household debt service / disposable income",
-        "value": 11.068,
+        "value": null,
         "unit": "%",
-        "period": "2026Q3",
-        "stale": false,
-        "change": -0.104,
+        "period": null,
+        "stale": true,
+        "change": null,
         "source": "https://fred.stlouisfed.org/series/TDSP"
       },
       {
         "id": "QUSPAM770A",
         "name": "Private non-financial credit / GDP",
-        "value": 142.5,
+        "value": null,
         "unit": "%",
-        "period": "2026Q2",
-        "stale": false,
-        "change": -1.4,
+        "period": null,
+        "stale": true,
+        "change": null,
         "source": "https://fred.stlouisfed.org/series/QUSPAM770A"
       },
       {
         "id": "GFDEGDQ188S",
         "name": "Federal debt / GDP",
-        "value": 121.526,
+        "value": null,
         "unit": "%",
-        "period": "2026Q3",
-        "stale": false,
-        "change": 0.817,
+        "period": null,
+        "stale": true,
+        "change": null,
         "source": "https://fred.stlouisfed.org/series/GFDEGDQ188S"
       },
       {
@@ -132,21 +116,21 @@
       {
         "id": "DFII10",
         "name": "10-year Treasury real yield",
-        "value": 2.81,
+        "value": null,
         "unit": "%",
-        "period": "2026-12-16",
-        "stale": false,
-        "change": 0.67,
+        "period": null,
+        "stale": true,
+        "change": null,
         "source": "https://fred.stlouisfed.org/series/DFII10"
       },
       {
         "id": "T10Y3M",
         "name": "10-year minus 3-month Treasury yield",
-        "value": 0.59,
+        "value": null,
         "unit": "percentage points",
-        "period": "2026-12-17",
-        "stale": false,
-        "change": -0.07,
+        "period": null,
+        "stale": true,
+        "change": null,
         "source": "https://fred.stlouisfed.org/series/T10Y3M"
       }
     ],
@@ -156,10 +140,59 @@
     "short_cycle": "Partial short-cycle signals · labour baseline unavailable",
     "pressure_flags": [],
     "long_cycle": "Not identified: these US indicators do not establish a complete long-term debt-cycle phase.",
-    "outlook": "If growth keeps slowing while inflation rises, watch for a policy trade-off. If inflation eases without worsening credit or employment, a softer adjustment is more plausible. These are conditional scenarios, not probability forecasts.",
-    "attempted_at": "2026-12-19T13:05:43Z"
+    "outlook": "If growth keeps slowing while inflation rises, watch for a policy trade-off. If inflation eases without worsening credit or employment, a softer adjustment is more plausible. These are conditional scenarios, not probability forecasts."
   },
   "news": [
+    {
+      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "published_at": "2026-12-19T14:00:39Z",
+      "source_id": "guardian_technology",
+      "publisher": "The Guardian Technology",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "ai_regulation"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+          "publisher": "The Guardian Technology",
+          "published_at": "2026-12-19T14:00:39Z"
+        }
+      ]
+    },
+    {
+      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "published_at": "2026-12-18T19:37:05Z",
+      "source_id": "guardian_technology",
+      "publisher": "The Guardian Technology",
+      "source_kind": "Publisher headline",
+      "topics": [
+        "ai_economics"
+      ],
+      "cached": false,
+      "evidence": "Attributed publisher headline; article claims and causal effects have not been independently verified.",
+      "relevance": {
+        "status": "Relevant",
+        "reason": "Specific asset or macro context in the headline; article verification still required."
+      },
+      "related_reports": [
+        {
+          "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+          "publisher": "The Guardian Technology",
+          "published_at": "2026-12-18T19:37:05Z"
+        }
+      ]
+    },
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
       "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
@@ -606,47 +639,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
+      "last_success": "2026-12-19T17:34:32Z",
       "matched": 2
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
+      "last_success": "2026-12-19T17:34:32Z",
       "matched": 7
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
+      "last_success": "2026-12-19T17:34:32Z",
       "matched": 8
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
+      "last_success": "2026-12-19T17:34:32Z",
       "matched": 1
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -656,40 +689,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
+      "last_success": "2026-12-19T17:34:32Z",
       "matched": 0
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
-      "matched": 0
+      "last_success": "2026-12-19T17:34:32Z",
+      "matched": 2
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
+      "last_success": "2026-12-19T17:34:32Z",
       "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
+      "last_success": "2026-12-19T17:34:32Z",
       "matched": 1
     }
   ],

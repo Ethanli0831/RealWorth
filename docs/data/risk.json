@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-12-19T13:07:21Z",
-    "source_checked_at": "2026-12-19T13:05:43Z",
+    "built_at": "2026-12-19T17:35:49Z",
+    "source_checked_at": "2026-12-19T17:34:32Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -10,9 +10,61 @@
     "disclosure": "Risk chains are transparent scenarios, not verified causal effects, probability forecasts or AI price targets. No warnings are backdated.",
     "feeds_fetched": 8,
     "feeds_total": 9,
-    "ledger_records": 201
+    "ledger_records": 203
   },
   "events": [
+    {
+      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-19T14:00:39Z",
+      "categories": [
+        "ai_regulation"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "SPY"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "d77210c11ec7d3297483b641",
+      "first_observed_at": "2026-12-19T17:35:49Z",
+      "digest": "d5120f41e199b140744189f24af6189f1ec571f0f7560a4009571b42012ce18e"
+    },
+    {
+      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-18T19:37:05Z",
+      "categories": [
+        "ai_economics"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "SPY"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "99fa17b2b75c805dc4040c307183a9b484aae37a8f93aa087665508cab945de7",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "aaea3a294e87fe1441471e07",
+      "first_observed_at": "2026-12-19T17:35:49Z",
+      "digest": "357519eec985114b124210eabaeff25f593932cee3a2a593f84625986c0af42a"
+    },
     {
       "title": "How Trump's tariffs are reshaping Irish whiskey sales",
       "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
@@ -420,7 +472,7 @@
         "Check whether it concerns model use, chip exports, electricity costs or construction.",
         "Verify effective dates and company guidance; do not infer a global ban."
       ],
-      "event_count": 1,
+      "event_count": 2,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -443,8 +495,8 @@
         "Check utilization, order cancellations, financing and customer concentration.",
         "Distinguish a lower share valuation from cash automatically moving to another country."
       ],
-      "event_count": 0,
-      "coverage": "No matching evidence in selected feeds; risk not ruled out"
+      "event_count": 1,
+      "coverage": "Limited selected-headline coverage"
     },
     {
       "id": "trade",
@@ -819,8 +871,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-12-19T13:07:21Z",
-      "attempted_at": "2026-12-19T13:07:21Z",
+      "last_success": "2026-12-19T17:35:49Z",
+      "attempted_at": "2026-12-19T17:35:49Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1110,7 +1162,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-12-19T13:07:21Z",
+      "attempted_at": "2026-12-19T17:35:49Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1122,47 +1174,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
+      "last_success": "2026-12-19T17:34:32Z",
       "matched": 2
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
+      "last_success": "2026-12-19T17:34:32Z",
       "matched": 7
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
+      "last_success": "2026-12-19T17:34:32Z",
       "matched": 8
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
+      "last_success": "2026-12-19T17:34:32Z",
       "matched": 1
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1172,40 +1224,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
+      "last_success": "2026-12-19T17:34:32Z",
       "matched": 0
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
-      "matched": 0
+      "last_success": "2026-12-19T17:34:32Z",
+      "matched": 2
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
+      "last_success": "2026-12-19T17:34:32Z",
       "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-19T13:05:43Z",
+      "checked_at": "2026-12-19T17:34:32Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-19T13:05:43Z",
+      "last_success": "2026-12-19T17:34:32Z",
       "matched": 1
     }
   ],

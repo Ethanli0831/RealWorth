@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-18T14:05:11Z",
-    "record_count": 201,
+    "updated_at": "2026-12-19T17:35:49Z",
+    "record_count": 203,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -5863,6 +5863,62 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "6f63afcdc9cfeefdb4100ca28be86d9cb6184703dbd6f3cccae54b7f4f24199f"
+    },
+    {
+      "id": "d77210c11ec7d3297483b641",
+      "first_observed_at": "2026-12-19T17:35:49Z",
+      "snapshot": {
+        "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+        "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-19T14:00:39Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "d5120f41e199b140744189f24af6189f1ec571f0f7560a4009571b42012ce18e"
+    },
+    {
+      "id": "aaea3a294e87fe1441471e07",
+      "first_observed_at": "2026-12-19T17:35:49Z",
+      "snapshot": {
+        "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-18T19:37:05Z",
+        "categories": [
+          "ai_economics"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "99fa17b2b75c805dc4040c307183a9b484aae37a8f93aa087665508cab945de7",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "357519eec985114b124210eabaeff25f593932cee3a2a593f84625986c0af42a"
     }
   ]
 }

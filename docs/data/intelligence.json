@@ -1,10 +1,10 @@
 {
   "meta": {
-    "checked_at": "2026-12-19T14:38:36Z",
-    "scan_started_at": "2026-12-19T14:29:46Z",
+    "checked_at": "2026-12-19T18:55:52Z",
+    "scan_started_at": "2026-12-19T18:46:12Z",
     "provider_requested": "local",
     "article_reads": 10,
-    "ai_interpretations": 3,
+    "ai_interpretations": 2,
     "new_interpretations": 0,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
@@ -19,16 +19,93 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-18T09:00:00Z",
+      "historical": null,
+      "read_at": "2026-12-19T18:46:14Z",
+      "body_sha256": "8c71e9e9722cab3ccd3f3beef8c54c271d48625cafa34ceef0b910286a9d89d3",
+      "body_characters": 7333,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI numerical statements require exact cited source support"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-18T02:13:28Z",
+      "historical": null,
+      "read_at": "2026-12-19T18:51:51Z",
+      "body_sha256": "c9145e03aa2c6e4703c8614641049e587d26e1c23e14b159c172dff5dafd7592",
+      "body_characters": 3290,
+      "model_context_characters": 3290,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-17T14:00:00Z",
+      "historical": null,
+      "read_at": "2026-12-19T18:55:50Z",
+      "body_sha256": "08755aa8fa7338b6377aac28cbe8c81a57f60fde41a8cf83ff4082aafafb4051",
+      "body_characters": 18000,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-17T00:01:02Z",
+      "historical": null,
+      "read_at": "2026-12-19T08:22:26Z",
+      "body_sha256": "8313d8b44f9f8cdf20422b6f39297e80931c106aed4df9685d22d581bb1386fb",
+      "body_characters": 4379,
+      "model_context_characters": 4379,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Trump's tariffs have disrupted Irish whiskey sales, particularly in the US, with some distilleries facing financial difficulties.",
+        "evidence_ids": [
+          "E5",
+          "E8"
+        ],
+        "chain": [
+          "reported_event: Trump's tariffs disrupted Irish whiskey sales",
+          "financial_channel: If demand for US whiskey decreases, Irish whiskey may see increased demand",
+          "asset_hypothesis: If Irish whiskey becomes a preferred alternative, its value may increase"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global economic uncertainty increases, gold may be seen as a safer haven"
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, investors may shift to traditional safe-havens like gold; if liquidity improves, Bitcoin may see increased trading volume"
+        },
+        "uncertainty": "If Trump's tariff promises are not fulfilled, Irish whiskey sales may continue to struggle."
+      },
+      "evidence": {
+        "E5": "President Trump's tariffs have been a source of disruption and uncertainty, particularly",
+        "E8": "It was accompanied by a wave of distillery openings, from just four"
+      },
+      "analyzed_at": "2026-12-17T23:55:34Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "title": "Monetary policy decisions",
       "publisher": "European Central Bank",
       "published_at": "2026-12-17T13:15:00Z",
       "historical": null,
-      "read_at": "2026-12-19T14:29:48Z",
+      "read_at": "2026-12-19T18:55:51Z",
       "body_sha256": "777edeca77ffc3dcc95f70314c65c1aa9f8625664d59652146ddd73f053bf99b",
       "body_characters": 3665,
       "model_context_characters": 3665,
-      "status": "Unavailable: AI reported event does not match the article topic"
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
@@ -36,63 +113,22 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-16T09:11:30Z",
       "historical": null,
-      "read_at": "2026-12-19T14:34:07Z",
+      "read_at": "2026-12-19T18:55:51Z",
       "body_sha256": "3d41b316766253fb19ca2242fc4b162cab0836797d43eeb31b1e9334b36e11ee",
       "body_characters": 4521,
       "model_context_characters": 4500,
-      "status": "Unavailable: AI numerical statements require exact cited source support"
+      "status": "Public body read; queued for AI"
     },
     {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-      "title": "ECB selects design for new euro banknotes",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-14T16:40:00Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-19T14:00:39Z",
       "historical": null,
-      "read_at": "2026-12-18T13:12:45Z",
-      "body_sha256": "8a0804f61ee39fad1f209e25109daeff14f555dd409d3b67b769b5109d1cc154",
-      "body_characters": 2406,
-      "model_context_characters": 2406,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The European Central Bank selected design H for the next series of euro banknotes featuring rivers, birds, and European institutions.",
-        "evidence_ids": [
-          "E3",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: ECB selects new euro banknote design",
-          "financial_channel: If the design increases trust in the euro, it could affect liquidity.",
-          "asset_hypothesis: If the design enhances the euro's appeal, it could impact gold and Bitcoin demand."
-        ],
-        "gold": {
-          "direction": "mixed",
-          "condition": "If the design increases trust in the euro, it could reduce gold demand as a safe-haven, but if it enhances the euro's appeal, it could increase gold as a store of value."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If the design enhances the euro's appeal, it could reduce Bitcoin's appeal as an alternative hedge, but if it increases trust in the euro, it could increase Bitcoin's liquidity."
-        },
-        "uncertainty": "If the design does not significantly impact public trust or the euro's appeal, it may have little effect on gold or Bitcoin."
-      },
-      "evidence": {
-        "E3": "The European Central Bank (ECB) today announced that design proposal H ,",
-        "E4": "“With this decision, we are shaping the future of euro banknotes, the"
-      },
-      "analyzed_at": "2026-12-16T07:09:59Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-14T15:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-19T14:38:34Z",
-      "body_sha256": "846040515310d18365bf5bf0edc678a770b03bc4d2de0ca84ea0f1705599f757",
-      "body_characters": 1637,
-      "model_context_characters": 1637,
+      "read_at": "2026-12-19T18:55:51Z",
+      "body_sha256": "368b8402620fc5cff4879aacd4ba8dba4b6a258551d03adef89e32ec2a11c59a",
+      "body_characters": 7166,
+      "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
     },
     {
@@ -101,7 +137,7 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-18T14:00:00Z",
       "historical": null,
-      "read_at": "2026-12-19T14:38:35Z",
+      "read_at": "2026-12-19T18:55:52Z",
       "body_sha256": "f7732bd14aa2e3972f970ba0bd5a378787f682648c56d4ed185ba4f13e775e66",
       "body_characters": 8874,
       "model_context_characters": 4500,
@@ -149,81 +185,16 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-      "title": "ECB wage tracker at 2.7% in 2027",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-18T09:00:00Z",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-18T19:37:05Z",
       "historical": null,
-      "read_at": "2026-12-19T14:38:35Z",
-      "body_sha256": "8c71e9e9722cab3ccd3f3beef8c54c271d48625cafa34ceef0b910286a9d89d3",
-      "body_characters": 7333,
+      "read_at": "2026-12-19T18:55:52Z",
+      "body_sha256": "e045a41fa1f8e307091bcf2e54c07a2af51b9769ce7c77197d671819431a477a",
+      "body_characters": 5981,
       "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-18T02:13:28Z",
-      "historical": null,
-      "read_at": "2026-12-19T14:38:36Z",
-      "body_sha256": "c9145e03aa2c6e4703c8614641049e587d26e1c23e14b159c172dff5dafd7592",
-      "body_characters": 3290,
-      "model_context_characters": 3290,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-17T14:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-19T14:38:36Z",
-      "body_sha256": "08755aa8fa7338b6377aac28cbe8c81a57f60fde41a8cf83ff4082aafafb4051",
-      "body_characters": 18000,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-17T00:01:02Z",
-      "historical": null,
-      "read_at": "2026-12-19T08:22:26Z",
-      "body_sha256": "8313d8b44f9f8cdf20422b6f39297e80931c106aed4df9685d22d581bb1386fb",
-      "body_characters": 4379,
-      "model_context_characters": 4379,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Trump's tariffs have disrupted Irish whiskey sales, particularly in the US, with some distilleries facing financial difficulties.",
-        "evidence_ids": [
-          "E5",
-          "E8"
-        ],
-        "chain": [
-          "reported_event: Trump's tariffs disrupted Irish whiskey sales",
-          "financial_channel: If demand for US whiskey decreases, Irish whiskey may see increased demand",
-          "asset_hypothesis: If Irish whiskey becomes a preferred alternative, its value may increase"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global economic uncertainty increases, gold may be seen as a safer haven"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, investors may shift to traditional safe-havens like gold; if liquidity improves, Bitcoin may see increased trading volume"
-        },
-        "uncertainty": "If Trump's tariff promises are not fulfilled, Irish whiskey sales may continue to struggle."
-      },
-      "evidence": {
-        "E5": "President Trump's tariffs have been a source of disruption and uncertainty, particularly",
-        "E8": "It was accompanied by a wave of distillery openings, from just four"
-      },
-      "analyzed_at": "2026-12-17T23:55:34Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     }
   ]
 }

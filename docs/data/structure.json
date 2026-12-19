@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-19T19:58:04.376469+00:00",
+    "checked_at": "2026-12-19T23:35:16.817907+00:00",
     "refresh": "Every four hours requested; source publication and GitHub delays apply.",
     "scope": "Selected free public sources. Missing/paid sources are not substituted with estimates."
   },
@@ -12,12 +12,12 @@
       "source": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
       "note": "Fund bitcoins are not net flows. AUM changes include price effects.",
       "unit": "BTC",
-      "value": 700338.9976,
-      "period": "2026-12-17",
+      "value": 700746.3137,
+      "period": "2026-12-18",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-19T19:58:04.376469+00:00",
+      "last_success": "2026-12-19T23:35:16.817907+00:00",
       "history": [
         {
           "date": "2026-10-22",
@@ -178,11 +178,15 @@
         {
           "date": "2026-12-17",
           "value": 700338.9976
+        },
+        {
+          "date": "2026-12-18",
+          "value": 700746.3137
         }
       ],
       "percentile": null,
       "percentile_minimum": 250,
-      "observations": 40
+      "observations": 41
     },
     {
       "id": "gld",
@@ -209,12 +213,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "Deribit BTC-PERPETUAL only; 8-hour funding is not annualised. Positive funding is not a directional forecast.",
       "unit": "% / 8 hours",
-      "value": 0.001578,
+      "value": 0.001741,
       "period": "2026-12-19",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-19T19:58:04.376469+00:00",
+      "last_success": "2026-12-19T23:35:16.817907+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -434,7 +438,7 @@
         },
         {
           "date": "2026-12-19",
-          "value": 0.001578
+          "value": 0.001741
         }
       ],
       "percentile": null,
@@ -448,12 +452,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "USD notional can rise from price changes. One exchange does not measure all leverage.",
       "unit": "USD notional",
-      "value": 710375610.0,
+      "value": 712544170.0,
       "period": "2026-12-19",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-19T19:58:04.376469+00:00",
+      "last_success": "2026-12-19T23:35:16.817907+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -673,7 +677,7 @@
         },
         {
           "date": "2026-12-19",
-          "value": 710375610.0
+          "value": 712544170.0
         }
       ],
       "percentile": null,
@@ -692,7 +696,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-19T19:58:04.376469+00:00",
+      "last_success": "2026-12-19T23:35:16.817907+00:00",
       "history": [
         {
           "date": "2025-12-17",
@@ -2179,7 +2183,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-19T19:58:04.376469+00:00",
+      "last_success": "2026-12-19T23:35:16.817907+00:00",
       "history": [
         {
           "date": "2025-12-17",
@@ -3666,7 +3670,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-19T19:58:04.376469+00:00",
+      "last_success": "2026-12-19T23:35:16.817907+00:00",
       "history": [
         {
           "date": "2025-12-17",
@@ -5153,7 +5157,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-19T19:58:04.376469+00:00",
+      "last_success": "2026-12-19T23:35:16.817907+00:00",
       "history": [
         {
           "date": "2025-12-17",
@@ -6640,7 +6644,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-19T19:58:04.376469+00:00",
+      "last_success": "2026-12-19T23:35:16.817907+00:00",
       "history": [
         {
           "date": "2025-12-17",
@@ -8195,10 +8199,10 @@
       "unit": "% / 20 observations",
       "value": 2.13549,
       "period": "2026-12-11",
-      "status": "Source unavailable; dated history retained",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
+      "status": "Fetched",
+      "error": null,
       "stale": true,
-      "last_success": "2026-12-19T14:42:15.641883+00:00",
+      "last_success": "2026-12-19T23:35:16.817907+00:00",
       "history": [
         {
           "date": "2025-12-10",
@@ -9225,7 +9229,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-19T19:58:04.376469+00:00",
+      "last_success": "2026-12-19T23:35:16.817907+00:00",
       "history": [
         {
           "date": "2026-10-20",

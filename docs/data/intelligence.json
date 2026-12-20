@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checked_at": "2026-12-20T07:04:58Z",
-    "scan_started_at": "2026-12-20T06:56:14Z",
+    "checked_at": "2026-12-20T13:50:33Z",
+    "scan_started_at": "2026-12-20T13:40:31Z",
     "provider_requested": "local",
     "article_reads": 10,
     "ai_interpretations": 3,
@@ -19,60 +19,12 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-      "title": "Monetary policy decisions",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-17T13:15:00Z",
-      "historical": null,
-      "read_at": "2026-12-20T06:56:15Z",
-      "body_sha256": "777edeca77ffc3dcc95f70314c65c1aa9f8625664d59652146ddd73f053bf99b",
-      "body_characters": 3665,
-      "model_context_characters": 3665,
-      "status": "Unavailable: AI reported event does not match the article topic"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-16T09:11:30Z",
-      "historical": null,
-      "read_at": "2026-12-20T07:00:31Z",
-      "body_sha256": "3d41b316766253fb19ca2242fc4b162cab0836797d43eeb31b1e9334b36e11ee",
-      "body_characters": 4521,
-      "model_context_characters": 4500,
-      "status": "Unavailable: AI numerical statements require exact cited source support"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
-      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-19T14:00:39Z",
-      "historical": null,
-      "read_at": "2026-12-20T07:04:56Z",
-      "body_sha256": "368b8402620fc5cff4879aacd4ba8dba4b6a258551d03adef89e32ec2a11c59a",
-      "body_characters": 7166,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-18T14:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-20T07:04:57Z",
-      "body_sha256": "f7732bd14aa2e3972f970ba0bd5a378787f682648c56d4ed185ba4f13e775e66",
-      "body_characters": 8874,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
       "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
       "publisher": "BBC Business",
       "published_at": "2026-12-18T08:12:12Z",
       "historical": null,
-      "read_at": "2026-12-19T22:27:47Z",
+      "read_at": "2026-12-20T13:39:40Z",
       "body_sha256": "b9efac2f55899f38d404fae0915cf57f63040de6683baecc806abc6900d78993",
       "body_characters": 3294,
       "model_context_characters": 3294,
@@ -113,7 +65,7 @@
       "publisher": "The Guardian Technology",
       "published_at": "2026-12-18T19:37:05Z",
       "historical": null,
-      "read_at": "2026-12-19T22:28:44Z",
+      "read_at": "2026-12-20T13:39:41Z",
       "body_sha256": "e045a41fa1f8e307091bcf2e54c07a2af51b9769ce7c77197d671819431a477a",
       "body_characters": 5981,
       "model_context_characters": 4500,
@@ -154,11 +106,11 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-18T09:00:00Z",
       "historical": null,
-      "read_at": "2026-12-20T07:04:57Z",
+      "read_at": "2026-12-20T13:40:33Z",
       "body_sha256": "8c71e9e9722cab3ccd3f3beef8c54c271d48625cafa34ceef0b910286a9d89d3",
       "body_characters": 7333,
       "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
+      "status": "Unavailable: AI numerical statements require exact cited source support"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
@@ -166,11 +118,11 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-18T02:13:28Z",
       "historical": null,
-      "read_at": "2026-12-20T07:04:57Z",
+      "read_at": "2026-12-20T13:46:22Z",
       "body_sha256": "c9145e03aa2c6e4703c8614641049e587d26e1c23e14b159c172dff5dafd7592",
       "body_characters": 3290,
       "model_context_characters": 3290,
-      "status": "Public body read; queued for AI"
+      "status": "Unavailable: AI reported event does not match the article topic"
     },
     {
       "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
@@ -178,7 +130,7 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-17T14:00:00Z",
       "historical": null,
-      "read_at": "2026-12-20T07:04:58Z",
+      "read_at": "2026-12-20T13:50:31Z",
       "body_sha256": "08755aa8fa7338b6377aac28cbe8c81a57f60fde41a8cf83ff4082aafafb4051",
       "body_characters": 18000,
       "model_context_characters": 4500,
@@ -224,6 +176,54 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "title": "Monetary policy decisions",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-17T13:15:00Z",
+      "historical": null,
+      "read_at": "2026-12-20T13:50:32Z",
+      "body_sha256": "777edeca77ffc3dcc95f70314c65c1aa9f8625664d59652146ddd73f053bf99b",
+      "body_characters": 3665,
+      "model_context_characters": 3665,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-16T09:11:30Z",
+      "historical": null,
+      "read_at": "2026-12-20T13:50:32Z",
+      "body_sha256": "3d41b316766253fb19ca2242fc4b162cab0836797d43eeb31b1e9334b36e11ee",
+      "body_characters": 4521,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-19T14:00:39Z",
+      "historical": null,
+      "read_at": "2026-12-20T13:50:32Z",
+      "body_sha256": "368b8402620fc5cff4879aacd4ba8dba4b6a258551d03adef89e32ec2a11c59a",
+      "body_characters": 7166,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-18T14:00:00Z",
+      "historical": null,
+      "read_at": "2026-12-20T13:50:33Z",
+      "body_sha256": "f7732bd14aa2e3972f970ba0bd5a378787f682648c56d4ed185ba4f13e775e66",
+      "body_characters": 8874,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-19T23:26:39Z",
+    "updated_at": "2026-12-20T02:18:26Z",
     "retention_days": 120,
     "verification": "Bitcoin: first completed 5-minute bar at/after target, at most 5 minutes late. ETFs: scheduled session close. Missing target data never becomes a fabricated outcome."
   },

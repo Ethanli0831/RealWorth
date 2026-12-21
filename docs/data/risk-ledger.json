@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-19T17:35:49Z",
-    "record_count": 203,
+    "updated_at": "2026-12-21T17:10:07Z",
+    "record_count": 207,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -5919,6 +5919,125 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "357519eec985114b124210eabaeff25f593932cee3a2a593f84625986c0af42a"
+    },
+    {
+      "id": "9f123bb8d6ac9426a3a95bc1",
+      "first_observed_at": "2026-12-21T17:10:07Z",
+      "snapshot": {
+        "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+        "publisher": "The Guardian US Politics",
+        "published_at": "2026-12-21T16:42:41Z",
+        "categories": [
+          "trade"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "3dd28088d5cd9fa6c2ddfd743c9cf5ec4b68eb099ba50df689f0464ff2d9c3bc",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "c89b411eebec4da7fb4d150a80dc42bf468f3d8fb70d12f9759ed46b4b11edb1"
+    },
+    {
+      "id": "7d1f6b5eb07ee651ddf5f9ad",
+      "first_observed_at": "2026-12-21T17:10:07Z",
+      "snapshot": {
+        "title": "China vows measures against US laws to restrict AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-21T15:54:41Z",
+        "categories": [
+          "ai_regulation",
+          "trade"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "b610c8f0b7aaef76dc5c784839a6b421855c0f6a8538fb5858ccb6527972ee23",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "fcd45dc690160e92eaf6ab950133a4cbe55088758bf95ae5ac0988e0a31c4169"
+    },
+    {
+      "id": "2c9752036363d1accd5ed1bc",
+      "first_observed_at": "2026-12-21T17:10:07Z",
+      "snapshot": {
+        "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+        "publisher": "European Central Bank",
+        "published_at": "2026-12-21T11:00:00Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "4e2506b32a6f63c9fe43ffa810be8313572d73b401b68b9423397e55df7a7cab"
+    },
+    {
+      "id": "634219e0188967fe4b14c4ac",
+      "first_observed_at": "2026-12-21T17:10:07Z",
+      "snapshot": {
+        "title": "Philip R. Lane: The December 2026 monetary policy decision",
+        "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+        "publisher": "European Central Bank",
+        "published_at": "2026-12-21T00:00:00Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "9dbc45f8f8c363840f4aa60dbb7ce97381e2c593a9f6ffa7a0fe915e2ad6d96c"
     }
   ]
 }

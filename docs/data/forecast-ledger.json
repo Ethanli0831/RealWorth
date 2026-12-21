@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-21T07:26:45Z",
+    "updated_at": "2026-12-21T17:10:06Z",
     "retention_days": 120,
     "verification": "Bitcoin: first completed 5-minute bar at/after target, at most 5 minutes late. ETFs: scheduled session close. Missing target data never becomes a fabricated outcome."
   },
@@ -161,7 +161,6 @@
       "issued_at": "2026-12-20T08:24:49Z",
       "target_at": "2026-12-21T08:25:00Z",
       "anchor_at": "2026-12-20T08:24:43Z",
-      "anchor_price": 46507.12,
       "levels": {
         "q10": 45292.7876,
         "q30": 46137.1578,
@@ -174,7 +173,7 @@
       "model": "empirical-log-return-quantiles-v2",
       "training_observations": 252,
       "horizon_sessions": 1,
-      "status": "Pending future observation",
+      "status": "Verified against later observation",
       "backtest": {
         "observations": 90,
         "coverage_percent": 74.44,
@@ -183,7 +182,13 @@
         "horizon_sessions": 1,
         "method": "Walk-forward: each 1-session prediction uses 252 prior completed matching-horizon log returns. Overlapping training outcomes are not independent. Daily-close proxy for Bitcoin intraday 24h forecasts, not prospective accuracy."
       },
-      "issued_digest": "931733261654d218ca6f2716f35b4d014d00ffc40cd516995355ecb78ae7f514"
+      "issued_digest": "931733261654d218ca6f2716f35b4d014d00ffc40cd516995355ecb78ae7f514",
+      "verified_at": "2026-12-21T17:10:04Z",
+      "realized_at": "2026-12-21T08:25:00Z",
+      "actual_return_percent": -2.1626,
+      "median_error_percent": 2.1791,
+      "inside_outer_band": true,
+      "observation_lag_seconds": 0
     },
     {
       "id": "BTC-USD|2026-12-19",

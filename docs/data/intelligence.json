@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checked_at": "2026-12-21T02:40:36Z",
-    "scan_started_at": "2026-12-21T02:30:21Z",
+    "checked_at": "2026-12-21T09:41:59Z",
+    "scan_started_at": "2026-12-21T09:34:36Z",
     "provider_requested": "local",
     "article_reads": 10,
     "ai_interpretations": 4,
@@ -19,28 +19,187 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-18T08:12:12Z",
+      "historical": null,
+      "read_at": "2026-12-21T09:33:46Z",
+      "body_sha256": "b9efac2f55899f38d404fae0915cf57f63040de6683baecc806abc6900d78993",
+      "body_characters": 3294,
+      "model_context_characters": 3294,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "The Bank of Japan raised its interest rate to 1.5% from 1.25%, ending the year with the most hikes since 1989.",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: BoJ raises interest rate",
+          "financial_channel: If real yields increase, it may attract foreign investment.",
+          "asset_hypothesis: If risk appetite remains stable, gold may remain mixed."
+        ],
+        "gold": {
+          "direction": "mixed",
+          "condition": "If real yields increase, gold may face some selling pressure, but if risk appetite remains stable, gold may hold its value."
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If liquidity improves, Bitcoin may see some inflows, but if risk appetite remains stable, Bitcoin may not react strongly."
+        },
+        "uncertainty": "If the yen does not strengthen significantly, the BoJ's rate hike may not effectively control inflation."
+      },
+      "evidence": {
+        "E1": "The BoJ, which raised its policy rate to 1.5% from 1.25%, is",
+        "E2": "The Bank of Japan (BoJ) has raised its interest rate for the"
+      },
+      "analyzed_at": "2026-12-19T01:39:36Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-18T19:37:05Z",
+      "historical": null,
+      "read_at": "2026-12-21T09:33:46Z",
+      "body_sha256": "e045a41fa1f8e307091bcf2e54c07a2af51b9769ce7c77197d671819431a477a",
+      "body_characters": 5981,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Google AI researcher Neel Nanda resigns, warning of AI risks and calling for a slowdown in development.",
+        "evidence_ids": [
+          "E1",
+          "E3"
+        ],
+        "chain": [
+          "reported_event: Neel Nanda resigns",
+          "financial_channel: If risk appetite decreases, investors may seek safer assets",
+          "asset_hypothesis: If AI development slows, alternative hedge channels may be less active"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If risk appetite decreases, investors may seek gold as a safe haven"
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If AI development slows, Bitcoin may lose some speculative interest but still serve as a hedge"
+        },
+        "uncertainty": "If AI development continues at the same pace, the resignation may not significantly impact market sentiment."
+      },
+      "evidence": {
+        "E1": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing",
+        "E3": "Neel Nanda said he believed the artificial intelligence industry was advancing too"
+      },
+      "analyzed_at": "2026-12-19T22:31:27Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-18T09:00:00Z",
+      "historical": null,
+      "read_at": "2026-12-21T09:34:38Z",
+      "body_sha256": "8c71e9e9722cab3ccd3f3beef8c54c271d48625cafa34ceef0b910286a9d89d3",
+      "body_characters": 7333,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI numerical statements require exact cited source support"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-18T02:13:28Z",
+      "historical": null,
+      "read_at": "2026-12-21T09:38:53Z",
+      "body_sha256": "c9145e03aa2c6e4703c8614641049e587d26e1c23e14b159c172dff5dafd7592",
+      "body_characters": 3290,
+      "model_context_characters": 3290,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-17T14:00:00Z",
+      "historical": null,
+      "read_at": "2026-12-21T09:41:58Z",
+      "body_sha256": "08755aa8fa7338b6377aac28cbe8c81a57f60fde41a8cf83ff4082aafafb4051",
+      "body_characters": 18000,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-17T00:01:02Z",
+      "historical": null,
+      "read_at": "2026-12-19T08:22:26Z",
+      "body_sha256": "8313d8b44f9f8cdf20422b6f39297e80931c106aed4df9685d22d581bb1386fb",
+      "body_characters": 4379,
+      "model_context_characters": 4379,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Trump's tariffs have disrupted Irish whiskey sales, particularly in the US, with some distilleries facing financial difficulties.",
+        "evidence_ids": [
+          "E5",
+          "E8"
+        ],
+        "chain": [
+          "reported_event: Trump's tariffs disrupted Irish whiskey sales",
+          "financial_channel: If demand for US whiskey decreases, Irish whiskey may see increased demand",
+          "asset_hypothesis: If Irish whiskey becomes a preferred alternative, its value may increase"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global economic uncertainty increases, gold may be seen as a safer haven"
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, investors may shift to traditional safe-havens like gold; if liquidity improves, Bitcoin may see increased trading volume"
+        },
+        "uncertainty": "If Trump's tariff promises are not fulfilled, Irish whiskey sales may continue to struggle."
+      },
+      "evidence": {
+        "E5": "President Trump's tariffs have been a source of disruption and uncertainty, particularly",
+        "E8": "It was accompanied by a wave of distillery openings, from just four"
+      },
+      "analyzed_at": "2026-12-17T23:55:34Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "title": "Monetary policy decisions",
       "publisher": "European Central Bank",
       "published_at": "2026-12-17T13:15:00Z",
       "historical": null,
-      "read_at": "2026-12-21T02:30:23Z",
+      "read_at": "2026-12-21T09:41:58Z",
       "body_sha256": "777edeca77ffc3dcc95f70314c65c1aa9f8625664d59652146ddd73f053bf99b",
       "body_characters": 3665,
       "model_context_characters": 3665,
-      "status": "Unavailable: AI reported event does not match the article topic"
+      "status": "Public body read; queued for AI"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-16T09:11:30Z",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "title": "ECB selects design for new euro banknotes",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-14T16:40:00Z",
       "historical": null,
-      "read_at": "2026-12-21T02:35:23Z",
-      "body_sha256": "3d41b316766253fb19ca2242fc4b162cab0836797d43eeb31b1e9334b36e11ee",
-      "body_characters": 4521,
-      "model_context_characters": 4500,
-      "status": "Unavailable: AI numerical statements require exact cited source support"
+      "read_at": "2026-12-21T09:41:59Z",
+      "body_sha256": "8a0804f61ee39fad1f209e25109daeff14f555dd409d3b67b769b5109d1cc154",
+      "body_characters": 2406,
+      "model_context_characters": 2406,
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
@@ -89,170 +248,11 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-18T14:00:00Z",
       "historical": null,
-      "read_at": "2026-12-21T02:40:34Z",
+      "read_at": "2026-12-21T09:41:59Z",
       "body_sha256": "f7732bd14aa2e3972f970ba0bd5a378787f682648c56d4ed185ba4f13e775e66",
       "body_characters": 8874,
       "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-18T08:12:12Z",
-      "historical": null,
-      "read_at": "2026-12-20T18:43:25Z",
-      "body_sha256": "b9efac2f55899f38d404fae0915cf57f63040de6683baecc806abc6900d78993",
-      "body_characters": 3294,
-      "model_context_characters": 3294,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The Bank of Japan raised its interest rate to 1.5% from 1.25%, ending the year with the most hikes since 1989.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: BoJ raises interest rate",
-          "financial_channel: If real yields increase, it may attract foreign investment.",
-          "asset_hypothesis: If risk appetite remains stable, gold may remain mixed."
-        ],
-        "gold": {
-          "direction": "mixed",
-          "condition": "If real yields increase, gold may face some selling pressure, but if risk appetite remains stable, gold may hold its value."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If liquidity improves, Bitcoin may see some inflows, but if risk appetite remains stable, Bitcoin may not react strongly."
-        },
-        "uncertainty": "If the yen does not strengthen significantly, the BoJ's rate hike may not effectively control inflation."
-      },
-      "evidence": {
-        "E1": "The BoJ, which raised its policy rate to 1.5% from 1.25%, is",
-        "E2": "The Bank of Japan (BoJ) has raised its interest rate for the"
-      },
-      "analyzed_at": "2026-12-19T01:39:36Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-18T19:37:05Z",
-      "historical": null,
-      "read_at": "2026-12-20T18:43:26Z",
-      "body_sha256": "e045a41fa1f8e307091bcf2e54c07a2af51b9769ce7c77197d671819431a477a",
-      "body_characters": 5981,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Google AI researcher Neel Nanda resigns, warning of AI risks and calling for a slowdown in development.",
-        "evidence_ids": [
-          "E1",
-          "E3"
-        ],
-        "chain": [
-          "reported_event: Neel Nanda resigns",
-          "financial_channel: If risk appetite decreases, investors may seek safer assets",
-          "asset_hypothesis: If AI development slows, alternative hedge channels may be less active"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If risk appetite decreases, investors may seek gold as a safe haven"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If AI development slows, Bitcoin may lose some speculative interest but still serve as a hedge"
-        },
-        "uncertainty": "If AI development continues at the same pace, the resignation may not significantly impact market sentiment."
-      },
-      "evidence": {
-        "E1": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing",
-        "E3": "Neel Nanda said he believed the artificial intelligence industry was advancing too"
-      },
-      "analyzed_at": "2026-12-19T22:31:27Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-      "title": "ECB wage tracker at 2.7% in 2027",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-18T09:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-21T02:40:35Z",
-      "body_sha256": "8c71e9e9722cab3ccd3f3beef8c54c271d48625cafa34ceef0b910286a9d89d3",
-      "body_characters": 7333,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-18T02:13:28Z",
-      "historical": null,
-      "read_at": "2026-12-21T02:40:35Z",
-      "body_sha256": "c9145e03aa2c6e4703c8614641049e587d26e1c23e14b159c172dff5dafd7592",
-      "body_characters": 3290,
-      "model_context_characters": 3290,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-17T14:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-21T02:40:36Z",
-      "body_sha256": "08755aa8fa7338b6377aac28cbe8c81a57f60fde41a8cf83ff4082aafafb4051",
-      "body_characters": 18000,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-17T00:01:02Z",
-      "historical": null,
-      "read_at": "2026-12-19T08:22:26Z",
-      "body_sha256": "8313d8b44f9f8cdf20422b6f39297e80931c106aed4df9685d22d581bb1386fb",
-      "body_characters": 4379,
-      "model_context_characters": 4379,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Trump's tariffs have disrupted Irish whiskey sales, particularly in the US, with some distilleries facing financial difficulties.",
-        "evidence_ids": [
-          "E5",
-          "E8"
-        ],
-        "chain": [
-          "reported_event: Trump's tariffs disrupted Irish whiskey sales",
-          "financial_channel: If demand for US whiskey decreases, Irish whiskey may see increased demand",
-          "asset_hypothesis: If Irish whiskey becomes a preferred alternative, its value may increase"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global economic uncertainty increases, gold may be seen as a safer haven"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, investors may shift to traditional safe-havens like gold; if liquidity improves, Bitcoin may see increased trading volume"
-        },
-        "uncertainty": "If Trump's tariff promises are not fulfilled, Irish whiskey sales may continue to struggle."
-      },
-      "evidence": {
-        "E5": "President Trump's tariffs have been a source of disruption and uncertainty, particularly",
-        "E8": "It was accompanied by a wave of distillery openings, from just four"
-      },
-      "analyzed_at": "2026-12-17T23:55:34Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     }
   ]
 }

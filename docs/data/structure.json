@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-21T06:24:32.773528+00:00",
+    "checked_at": "2026-12-21T18:14:34.352407+00:00",
     "refresh": "Every four hours requested; source publication and GitHub delays apply.",
     "scope": "Selected free public sources. Missing/paid sources are not substituted with estimates."
   },
@@ -17,7 +17,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-21T06:24:32.773528+00:00",
+      "last_success": "2026-12-21T18:14:34.352407+00:00",
       "history": [
         {
           "date": "2026-10-22",
@@ -213,12 +213,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "Deribit BTC-PERPETUAL only; 8-hour funding is not annualised. Positive funding is not a directional forecast.",
       "unit": "% / 8 hours",
-      "value": 0.0001,
+      "value": 0.000901,
       "period": "2026-12-21",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-21T06:24:32.773528+00:00",
+      "last_success": "2026-12-21T18:14:34.352407+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -446,7 +446,7 @@
         },
         {
           "date": "2026-12-21",
-          "value": 0.0001
+          "value": 0.000901
         }
       ],
       "percentile": null,
@@ -460,12 +460,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "USD notional can rise from price changes. One exchange does not measure all leverage.",
       "unit": "USD notional",
-      "value": 709341770.0,
+      "value": 705068510.0,
       "period": "2026-12-21",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-21T06:24:32.773528+00:00",
+      "last_success": "2026-12-21T18:14:34.352407+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -693,7 +693,7 @@
         },
         {
           "date": "2026-12-21",
-          "value": 709341770.0
+          "value": 705068510.0
         }
       ],
       "percentile": null,
@@ -712,7 +712,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-21T06:24:32.773528+00:00",
+      "last_success": "2026-12-21T18:14:34.352407+00:00",
       "history": [
         {
           "date": "2025-12-19",
@@ -2199,7 +2199,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-21T06:24:32.773528+00:00",
+      "last_success": "2026-12-21T18:14:34.352407+00:00",
       "history": [
         {
           "date": "2025-12-19",
@@ -3686,7 +3686,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-21T06:24:32.773528+00:00",
+      "last_success": "2026-12-21T18:14:34.352407+00:00",
       "history": [
         {
           "date": "2025-12-19",
@@ -5173,7 +5173,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-21T06:24:32.773528+00:00",
+      "last_success": "2026-12-21T18:14:34.352407+00:00",
       "history": [
         {
           "date": "2025-12-19",
@@ -6660,7 +6660,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-21T06:24:32.773528+00:00",
+      "last_success": "2026-12-21T18:14:34.352407+00:00",
       "history": [
         {
           "date": "2025-12-19",
@@ -8144,8 +8144,8 @@
       "unit": "% YoY",
       "value": 5.893417,
       "period": "2026-10-01",
-      "status": "Fetched",
-      "error": null,
+      "status": "Source unavailable; dated history retained",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL",
       "stale": true,
       "last_success": "2026-12-21T06:24:32.773528+00:00",
       "history": [
@@ -8215,8 +8215,8 @@
       "unit": "% / 20 observations",
       "value": 2.13549,
       "period": "2026-12-11",
-      "status": "Fetched",
-      "error": null,
+      "status": "Source unavailable; dated history retained",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
       "stale": true,
       "last_success": "2026-12-21T06:24:32.773528+00:00",
       "history": [
@@ -9245,7 +9245,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-21T06:24:32.773528+00:00",
+      "last_success": "2026-12-21T18:14:34.352407+00:00",
       "history": [
         {
           "date": "2026-10-20",

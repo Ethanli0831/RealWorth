@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-21T17:10:07Z",
-    "record_count": 207,
+    "updated_at": "2026-12-21T23:39:16Z",
+    "record_count": 211,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -6038,6 +6038,126 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "9dbc45f8f8c363840f4aa60dbb7ce97381e2c593a9f6ffa7a0fe915e2ad6d96c"
+    },
+    {
+      "id": "36c44c32de293bdf99c3c9b2",
+      "first_observed_at": "2026-12-21T23:39:16Z",
+      "snapshot": {
+        "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+        "publisher": "The Guardian US Politics",
+        "published_at": "2026-12-21T23:20:18Z",
+        "categories": [
+          "trade"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "3dd28088d5cd9fa6c2ddfd743c9cf5ec4b68eb099ba50df689f0464ff2d9c3bc",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "f7a6831909c3a65a2b2d4a2b68947a4b9bfb3afa1994acb08f7ef944ebd985f8"
+    },
+    {
+      "id": "1a8c241247af2b9b8d11ae5e",
+      "first_observed_at": "2026-12-21T23:39:16Z",
+      "snapshot": {
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-21T22:52:24Z",
+        "categories": [
+          "elections",
+          "ai_regulation",
+          "trade"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Decision or implementation reported; primary legal text not verified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "6882d3683534d54f1a39240a313358641393df130a0ec8f4e0574b3f1d9e3096",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "ce90ac4d2ee9c81c3d1fdb168e2f1f04333bbc2ddee39ba8d4b42829295db8ab"
+    },
+    {
+      "id": "42d2f64c905f394cfa38978a",
+      "first_observed_at": "2026-12-21T23:39:16Z",
+      "snapshot": {
+        "title": "China vows measures against US laws to restrict AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Technology",
+        "published_at": "2026-12-21T15:54:41Z",
+        "categories": [
+          "ai_regulation",
+          "trade"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "b610c8f0b7aaef76dc5c784839a6b421855c0f6a8538fb5858ccb6527972ee23",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "b5f9379a9cd81db224c88b2c1c45c3cd2195291fecb15078c6876a1e27cdfbfd"
+    },
+    {
+      "id": "3b9f0cdd388e0a9fd38b6111",
+      "first_observed_at": "2026-12-21T23:39:16Z",
+      "snapshot": {
+        "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+        "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+        "publisher": "The Guardian Business",
+        "published_at": "2026-12-21T15:07:24Z",
+        "categories": [
+          "trade"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "3dd28088d5cd9fa6c2ddfd743c9cf5ec4b68eb099ba50df689f0464ff2d9c3bc",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "480906f14f213adb0e19b16b16032a0725bbe131664dc546dea1a663410b1acd"
     }
   ]
 }

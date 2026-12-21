@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-20T22:49:45Z",
-    "scan_started_at": "2026-12-20T22:41:18Z",
+    "checked_at": "2026-12-21T02:40:36Z",
+    "scan_started_at": "2026-12-21T02:30:21Z",
     "provider_requested": "local",
     "article_reads": 10,
     "ai_interpretations": 4,
-    "new_interpretations": 1,
+    "new_interpretations": 0,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,6 +19,30 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "title": "Monetary policy decisions",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-17T13:15:00Z",
+      "historical": null,
+      "read_at": "2026-12-21T02:30:23Z",
+      "body_sha256": "777edeca77ffc3dcc95f70314c65c1aa9f8625664d59652146ddd73f053bf99b",
+      "body_characters": 3665,
+      "model_context_characters": 3665,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-16T09:11:30Z",
+      "historical": null,
+      "read_at": "2026-12-21T02:35:23Z",
+      "body_sha256": "3d41b316766253fb19ca2242fc4b162cab0836797d43eeb31b1e9334b36e11ee",
+      "body_characters": 4521,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI numerical statements require exact cited source support"
+    },
+    {
       "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
       "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
       "publisher": "The Guardian Technology",
@@ -28,7 +52,7 @@
       "body_sha256": "368b8402620fc5cff4879aacd4ba8dba4b6a258551d03adef89e32ec2a11c59a",
       "body_characters": 7166,
       "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "Elliot Callender, 22, ended a 25-day hunger strike in front of Anthropic's headquarters in San Francisco to protest AI safety standards.",
         "evidence_ids": [
@@ -65,11 +89,11 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-18T14:00:00Z",
       "historical": null,
-      "read_at": "2026-12-20T22:44:24Z",
+      "read_at": "2026-12-21T02:40:34Z",
       "body_sha256": "f7732bd14aa2e3972f970ba0bd5a378787f682648c56d4ed185ba4f13e775e66",
       "body_characters": 8874,
       "model_context_characters": 4500,
-      "status": "Unavailable: AI reported event does not match the article topic"
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
@@ -159,7 +183,7 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-18T09:00:00Z",
       "historical": null,
-      "read_at": "2026-12-20T22:49:43Z",
+      "read_at": "2026-12-21T02:40:35Z",
       "body_sha256": "8c71e9e9722cab3ccd3f3beef8c54c271d48625cafa34ceef0b910286a9d89d3",
       "body_characters": 7333,
       "model_context_characters": 4500,
@@ -171,7 +195,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-18T02:13:28Z",
       "historical": null,
-      "read_at": "2026-12-20T22:49:43Z",
+      "read_at": "2026-12-21T02:40:35Z",
       "body_sha256": "c9145e03aa2c6e4703c8614641049e587d26e1c23e14b159c172dff5dafd7592",
       "body_characters": 3290,
       "model_context_characters": 3290,
@@ -183,7 +207,7 @@
       "publisher": "European Central Bank",
       "published_at": "2026-12-17T14:00:00Z",
       "historical": null,
-      "read_at": "2026-12-20T22:49:44Z",
+      "read_at": "2026-12-21T02:40:36Z",
       "body_sha256": "08755aa8fa7338b6377aac28cbe8c81a57f60fde41a8cf83ff4082aafafb4051",
       "body_characters": 18000,
       "model_context_characters": 4500,
@@ -229,30 +253,6 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-      "title": "Monetary policy decisions",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-17T13:15:00Z",
-      "historical": null,
-      "read_at": "2026-12-20T22:49:45Z",
-      "body_sha256": "777edeca77ffc3dcc95f70314c65c1aa9f8625664d59652146ddd73f053bf99b",
-      "body_characters": 3665,
-      "model_context_characters": 3665,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-16T09:11:30Z",
-      "historical": null,
-      "read_at": "2026-12-20T22:49:45Z",
-      "body_sha256": "3d41b316766253fb19ca2242fc4b162cab0836797d43eeb31b1e9334b36e11ee",
-      "body_characters": 4521,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
     }
   ]
 }

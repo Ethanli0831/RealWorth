@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-20T23:53:37.487582+00:00",
+    "checked_at": "2026-12-21T06:24:32.773528+00:00",
     "refresh": "Every four hours requested; source publication and GitHub delays apply.",
     "scope": "Selected free public sources. Missing/paid sources are not substituted with estimates."
   },
@@ -17,7 +17,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-20T23:53:37.487582+00:00",
+      "last_success": "2026-12-21T06:24:32.773528+00:00",
       "history": [
         {
           "date": "2026-10-22",
@@ -213,12 +213,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "Deribit BTC-PERPETUAL only; 8-hour funding is not annualised. Positive funding is not a directional forecast.",
       "unit": "% / 8 hours",
-      "value": 0.001847,
-      "period": "2026-12-20",
+      "value": 0.0001,
+      "period": "2026-12-21",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-20T23:53:37.487582+00:00",
+      "last_success": "2026-12-21T06:24:32.773528+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -443,11 +443,15 @@
         {
           "date": "2026-12-20",
           "value": 0.001847
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0.0001
         }
       ],
       "percentile": null,
       "percentile_minimum": 250,
-      "observations": 56
+      "observations": 57
     },
     {
       "id": "oi",
@@ -456,12 +460,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "USD notional can rise from price changes. One exchange does not measure all leverage.",
       "unit": "USD notional",
-      "value": 703806180.0,
-      "period": "2026-12-20",
+      "value": 709341770.0,
+      "period": "2026-12-21",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-20T23:53:37.487582+00:00",
+      "last_success": "2026-12-21T06:24:32.773528+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -686,11 +690,15 @@
         {
           "date": "2026-12-20",
           "value": 703806180.0
+        },
+        {
+          "date": "2026-12-21",
+          "value": 709341770.0
         }
       ],
       "percentile": null,
       "percentile_minimum": 250,
-      "observations": 56
+      "observations": 57
     },
     {
       "id": "dvol",
@@ -699,17 +707,13 @@
       "source": "https://docs.deribit.com/#public-get_volatility_index_data",
       "note": "Deribit DVOL is annualised implied volatility, not a price direction or an observed future outcome.",
       "unit": "% annualised IV",
-      "value": 66.92,
-      "period": "2026-12-19",
+      "value": 69.68,
+      "period": "2026-12-20",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-20T23:53:37.487582+00:00",
+      "last_success": "2026-12-21T06:24:32.773528+00:00",
       "history": [
-        {
-          "date": "2025-12-18",
-          "value": 47.48
-        },
         {
           "date": "2025-12-19",
           "value": 45.06
@@ -2173,9 +2177,13 @@
         {
           "date": "2026-12-19",
           "value": 66.92
+        },
+        {
+          "date": "2026-12-20",
+          "value": 69.68
         }
       ],
-      "percentile": 95.9,
+      "percentile": 97.3,
       "percentile_minimum": 250,
       "observations": 367
     },
@@ -2186,17 +2194,13 @@
       "source": "https://docs.coinmetrics.io/asset-metrics/addresses/adractcnt",
       "note": "Coin Metrics community coverage. Addresses are not distinct people.",
       "unit": "addresses / day",
-      "value": 607665.0,
-      "period": "2026-12-19",
+      "value": 520055.0,
+      "period": "2026-12-20",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-20T23:53:37.487582+00:00",
+      "last_success": "2026-12-21T06:24:32.773528+00:00",
       "history": [
-        {
-          "date": "2025-12-18",
-          "value": 725880.0
-        },
         {
           "date": "2025-12-19",
           "value": 735738.0
@@ -3660,9 +3664,13 @@
         {
           "date": "2026-12-19",
           "value": 607665.0
+        },
+        {
+          "date": "2026-12-20",
+          "value": 520055.0
         }
       ],
-      "percentile": 25.1,
+      "percentile": 2.5,
       "percentile_minimum": 250,
       "observations": 367
     },
@@ -3673,17 +3681,13 @@
       "source": "https://docs.coinmetrics.io/asset-metrics/transactions/txcnt",
       "note": "Transactions include exchange and self transfers; not a direct adoption or valuation measure.",
       "unit": "transactions / day",
-      "value": 538042.0,
-      "period": "2026-12-19",
+      "value": 674394.0,
+      "period": "2026-12-20",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-20T23:53:37.487582+00:00",
+      "last_success": "2026-12-21T06:24:32.773528+00:00",
       "history": [
-        {
-          "date": "2025-12-18",
-          "value": 461224.0
-        },
         {
           "date": "2025-12-19",
           "value": 433546.0
@@ -5147,9 +5151,13 @@
         {
           "date": "2026-12-19",
           "value": 538042.0
+        },
+        {
+          "date": "2026-12-20",
+          "value": 674394.0
         }
       ],
-      "percentile": 38.4,
+      "percentile": 71.4,
       "percentile_minimum": 250,
       "observations": 367
     },
@@ -5160,17 +5168,13 @@
       "source": "https://docs.coinmetrics.io/asset-metrics/fees/feetotntv",
       "note": "BTC per day; fee changes can reflect congestion, not just demand.",
       "unit": "BTC / day",
-      "value": 2.335775,
-      "period": "2026-12-19",
+      "value": 1.796184,
+      "period": "2026-12-20",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-20T23:53:37.487582+00:00",
+      "last_success": "2026-12-21T06:24:32.773528+00:00",
       "history": [
-        {
-          "date": "2025-12-18",
-          "value": 2.769061
-        },
         {
           "date": "2025-12-19",
           "value": 3.299756
@@ -6634,9 +6638,13 @@
         {
           "date": "2026-12-19",
           "value": 2.335775
+        },
+        {
+          "date": "2026-12-20",
+          "value": 1.796184
         }
       ],
-      "percentile": 21.3,
+      "percentile": 1.6,
       "percentile_minimum": 250,
       "observations": 367
     },
@@ -6647,17 +6655,13 @@
       "source": "https://docs.coinmetrics.io/asset-metrics/mining/hashrate",
       "note": "Estimated network security input, not a price target.",
       "unit": "TH/s",
-      "value": 890407008.711727,
-      "period": "2026-12-19",
+      "value": 910491374.139947,
+      "period": "2026-12-20",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-20T23:53:37.487582+00:00",
+      "last_success": "2026-12-21T06:24:32.773528+00:00",
       "history": [
-        {
-          "date": "2025-12-18",
-          "value": 1060823325.733951
-        },
         {
           "date": "2025-12-19",
           "value": 1068190149.670111
@@ -8121,9 +8125,13 @@
         {
           "date": "2026-12-19",
           "value": 890407008.711727
+        },
+        {
+          "date": "2026-12-20",
+          "value": 910491374.139947
         }
       ],
-      "percentile": 21.8,
+      "percentile": 28.6,
       "percentile_minimum": 250,
       "observations": 367
     },
@@ -8139,7 +8147,7 @@
       "status": "Fetched",
       "error": null,
       "stale": true,
-      "last_success": "2026-12-20T23:53:37.487582+00:00",
+      "last_success": "2026-12-21T06:24:32.773528+00:00",
       "history": [
         {
           "date": "2025-10-01",
@@ -8207,10 +8215,10 @@
       "unit": "% / 20 observations",
       "value": 2.13549,
       "period": "2026-12-11",
-      "status": "Source unavailable; dated history retained",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
+      "status": "Fetched",
+      "error": null,
       "stale": true,
-      "last_success": "2026-12-20T14:53:00.982773+00:00",
+      "last_success": "2026-12-21T06:24:32.773528+00:00",
       "history": [
         {
           "date": "2025-12-10",
@@ -9237,7 +9245,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-20T23:53:37.487582+00:00",
+      "last_success": "2026-12-21T06:24:32.773528+00:00",
       "history": [
         {
           "date": "2026-10-20",

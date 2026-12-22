@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-22T02:27:13Z",
-    "scan_started_at": "2026-12-22T02:20:27Z",
+    "checked_at": "2026-12-22T09:29:57Z",
+    "scan_started_at": "2026-12-22T09:25:18Z",
     "provider_requested": "local",
     "article_reads": 9,
-    "ai_interpretations": 5,
-    "new_interpretations": 1,
+    "ai_interpretations": 7,
+    "new_interpretations": 2,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -17,6 +17,223 @@
       "published_at": null,
       "historical": true,
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-22T01:35:15Z",
+      "historical": null,
+      "read_at": "2026-12-22T09:25:19Z",
+      "body_sha256": "3a5ad3ad1692aa5c567e8d4f1bae1675057c9f449f99d6b239870757109b2219",
+      "body_characters": 7577,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "US Congress passes export restrictions on AI chips following a scandal involving Nvidia's CEO.",
+        "evidence_ids": [
+          "E6",
+          "E5"
+        ],
+        "chain": [
+          "reported_event: US Congress passes export restrictions",
+          "financial_channel: If supply chain disruptions occur, it could affect chip prices.",
+          "asset_hypothesis: If chip supply is restricted, it could impact tech companies' operations."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If the US restricts chip exports, it could lead to increased demand for gold as a safe-haven asset."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If chip supply is restricted, tech companies might seek alternative investments, but Bitcoin's role as a safe-haven is unclear."
+        },
+        "uncertainty": "China's countermeasures could disrupt global trade, affecting both gold and Bitcoin markets."
+      },
+      "evidence": {
+        "E6": "The US Congress has passed export legislation imposing controls on countries that",
+        "E5": "The legislation comes after Nvidia's Jensen Huang admitted having an affair with"
+      },
+      "analyzed_at": "2026-12-22T09:27:47Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+      "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
+      "publisher": "The Guardian US Politics",
+      "published_at": "2026-12-21T23:20:18Z",
+      "historical": null,
+      "read_at": "2026-12-22T09:24:19Z",
+      "body_sha256": "d5212d2634c0df7c81cfcf897d186f3fc6865467ef08ea83c4e4640fcd116017",
+      "body_characters": 1679,
+      "model_context_characters": 1679,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "US lawmakers celebrate the bipartisan passage of an AI chip export control bill, with Democrats vowing to strengthen export controls further.",
+        "evidence_ids": [
+          "E4",
+          "E5"
+        ],
+        "chain": [
+          "reported_event: Bipartisan passage of AI chip export control bill",
+          "financial_channel: If export controls tighten, risk appetite may decline",
+          "asset_hypothesis: If risk appetite declines, gold may see an up direction"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If export controls tighten, risk appetite may decline, leading to increased demand for gold as a safe-haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite declines, Bitcoin may face downward pressure, but if it becomes a perceived alternative hedge, it could rise."
+        },
+        "uncertainty": "If the Trump Administration signs the bill, the need for further legislative action by Democrats may be reduced."
+      },
+      "evidence": {
+        "E4": "US lawmakers on both sides of the aisle are celebrating the passage",
+        "E5": "“Today, the House passed the bipartisan export control package."
+      },
+      "analyzed_at": "2026-12-22T02:27:13Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "publisher": "BBC Technology",
+      "published_at": "2026-12-21T15:54:41Z",
+      "historical": null,
+      "read_at": "2026-12-22T09:27:47Z",
+      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
+      "body_characters": 5633,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "China threatens measures against US laws to restrict AI chip exports, following Nvidia CEO's extramarital affair with a suspected Chinese spy.",
+        "evidence_ids": [
+          "E5",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: China threatens measures",
+          "financial_channel: If supply chain disruptions increase, ",
+          "asset_hypothesis: If geopolitical tensions rise"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If supply chain disruptions increase, gold may be seen as a safer haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If geopolitical tensions rise, Bitcoin may be seen as a hedge, but if risk appetite falls, it may underperform."
+        },
+        "uncertainty": "If the US and China resolve their issues through dialogue, China may not take any resolute measures."
+      },
+      "evidence": {
+        "E5": "China says it will take \"resolute measures\" as US Congress votes on",
+        "E4": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese"
+      },
+      "analyzed_at": "2026-12-22T09:29:55Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-21T15:07:24Z",
+      "historical": null,
+      "read_at": "2026-12-22T09:29:55Z",
+      "body_sha256": "78500210c8768568cd7d977f3a30941f9a53d83104d023c38ae85873d9ea1808",
+      "body_characters": 4355,
+      "model_context_characters": 4355,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-21T11:00:00Z",
+      "historical": null,
+      "read_at": "2026-12-21T19:56:00Z",
+      "body_sha256": "282016c782f25f2021a90325e8a3f559ecafbf6eeaeccedfc0f690ff76341f34",
+      "body_characters": 2974,
+      "model_context_characters": 2974,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "The European Central Bank updated its macroprudential policy strategy for the banking sector, focusing on capital buffers and borrower-based measures.",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: ECB updates macroprudential policy",
+          "financial_channel: If risk appetite decreases, banks may hold more capital",
+          "asset_hypothesis: If systemic risks increase, capital buffers will be built"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global economic uncertainty rises, gold is seen as a safe haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, Bitcoin may underperform traditional safe-havens like gold."
+        },
+        "uncertainty": "If the banking sector remains resilient, the need for capital buffers may not materialize."
+      },
+      "evidence": {
+        "E1": "The European Central Bank (ECB) today published its updated macroprudential policy strategy",
+        "E2": "The primary objective of the updated strategy is to ensure that the"
+      },
+      "analyzed_at": "2026-12-21T19:58:09Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-19T14:00:39Z",
+      "historical": null,
+      "read_at": "2026-12-21T19:54:35Z",
+      "body_sha256": "368b8402620fc5cff4879aacd4ba8dba4b6a258551d03adef89e32ec2a11c59a",
+      "body_characters": 7166,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Elliot Callender, 22, ended a 25-day hunger strike in front of Anthropic's headquarters in San Francisco to protest AI safety standards.",
+        "evidence_ids": [
+          "E7",
+          "E8"
+        ],
+        "chain": [
+          "reported_event: Hunger strike ends",
+          "financial_channel: If risk appetite decreases, liquidity may improve",
+          "asset_hypothesis: If investors seek safety, gold may rise"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If risk appetite decreases, investors may seek safety in gold."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, liquidity may improve, but Bitcoin is not a clear safe-haven."
+        },
+        "uncertainty": "If AI safety concerns ease, the protest may not significantly impact financial markets."
+      },
+      "evidence": {
+        "E7": "Elliot Callender had been stationed on a busy street corner in downtown",
+        "E8": "Next to him a sign read: “Hunger strike: day 25.”"
+      },
+      "analyzed_at": "2026-12-20T22:44:22Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
@@ -114,170 +331,11 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-18T02:13:28Z",
       "historical": null,
-      "read_at": "2026-12-22T02:20:30Z",
+      "read_at": "2026-12-22T09:29:57Z",
       "body_sha256": "83701f3328b8514562fe934789822db70582c2f9fd1616a93cff5bcf0bdb2af0",
       "body_characters": 3285,
       "model_context_characters": 3285,
-      "status": "Unavailable: AI reported event does not match the article topic"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-      "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
-      "publisher": "The Guardian US Politics",
-      "published_at": "2026-12-21T23:20:18Z",
-      "historical": null,
-      "read_at": "2026-12-22T02:25:30Z",
-      "body_sha256": "d5212d2634c0df7c81cfcf897d186f3fc6865467ef08ea83c4e4640fcd116017",
-      "body_characters": 1679,
-      "model_context_characters": 1679,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "US lawmakers celebrate the bipartisan passage of an AI chip export control bill, with Democrats vowing to strengthen export controls further.",
-        "evidence_ids": [
-          "E4",
-          "E5"
-        ],
-        "chain": [
-          "reported_event: Bipartisan passage of AI chip export control bill",
-          "financial_channel: If export controls tighten, risk appetite may decline",
-          "asset_hypothesis: If risk appetite declines, gold may see an up direction"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If export controls tighten, risk appetite may decline, leading to increased demand for gold as a safe-haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite declines, Bitcoin may face downward pressure, but if it becomes a perceived alternative hedge, it could rise."
-        },
-        "uncertainty": "If the Trump Administration signs the bill, the need for further legislative action by Democrats may be reduced."
-      },
-      "evidence": {
-        "E4": "US lawmakers on both sides of the aisle are celebrating the passage",
-        "E5": "“Today, the House passed the bipartisan export control package."
-      },
-      "analyzed_at": "2026-12-22T02:27:13Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-21T22:52:24Z",
-      "historical": null,
-      "read_at": "2026-12-22T02:27:13Z",
-      "body_sha256": "657280d4ba9ab340b38fce6747d6ff7341dc982a17fea69c070786eff50c256d",
-      "body_characters": 7036,
-      "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "publisher": "BBC Technology",
-      "published_at": "2026-12-21T15:54:41Z",
-      "historical": null,
-      "read_at": "2026-12-22T02:27:13Z",
-      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
-      "body_characters": 5633,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-21T15:07:24Z",
-      "historical": null,
-      "read_at": "2026-12-22T02:27:13Z",
-      "body_sha256": "78500210c8768568cd7d977f3a30941f9a53d83104d023c38ae85873d9ea1808",
-      "body_characters": 4355,
-      "model_context_characters": 4355,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-21T11:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-21T19:56:00Z",
-      "body_sha256": "282016c782f25f2021a90325e8a3f559ecafbf6eeaeccedfc0f690ff76341f34",
-      "body_characters": 2974,
-      "model_context_characters": 2974,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The European Central Bank updated its macroprudential policy strategy for the banking sector, focusing on capital buffers and borrower-based measures.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: ECB updates macroprudential policy",
-          "financial_channel: If risk appetite decreases, banks may hold more capital",
-          "asset_hypothesis: If systemic risks increase, capital buffers will be built"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global economic uncertainty rises, gold is seen as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, Bitcoin may underperform traditional safe-havens like gold."
-        },
-        "uncertainty": "If the banking sector remains resilient, the need for capital buffers may not materialize."
-      },
-      "evidence": {
-        "E1": "The European Central Bank (ECB) today published its updated macroprudential policy strategy",
-        "E2": "The primary objective of the updated strategy is to ensure that the"
-      },
-      "analyzed_at": "2026-12-21T19:58:09Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
-      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-19T14:00:39Z",
-      "historical": null,
-      "read_at": "2026-12-21T19:54:35Z",
-      "body_sha256": "368b8402620fc5cff4879aacd4ba8dba4b6a258551d03adef89e32ec2a11c59a",
-      "body_characters": 7166,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Elliot Callender, 22, ended a 25-day hunger strike in front of Anthropic's headquarters in San Francisco to protest AI safety standards.",
-        "evidence_ids": [
-          "E7",
-          "E8"
-        ],
-        "chain": [
-          "reported_event: Hunger strike ends",
-          "financial_channel: If risk appetite decreases, liquidity may improve",
-          "asset_hypothesis: If investors seek safety, gold may rise"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If risk appetite decreases, investors may seek safety in gold."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, liquidity may improve, but Bitcoin is not a clear safe-haven."
-        },
-        "uncertainty": "If AI safety concerns ease, the protest may not significantly impact financial markets."
-      },
-      "evidence": {
-        "E7": "Elliot Callender had been stationed on a busy street corner in downtown",
-        "E8": "Next to him a sign read: “Hunger strike: day 25.”"
-      },
-      "analyzed_at": "2026-12-20T22:44:22Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-12-22T04:21:56Z",
-    "source_checked_at": "2026-12-22T04:21:49Z",
+    "built_at": "2026-12-22T11:51:02Z",
+    "source_checked_at": "2026-12-22T11:50:56Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -10,14 +10,14 @@
     "disclosure": "Risk chains are transparent scenarios, not verified causal effects, probability forecasts or AI price targets. No warnings are backdated.",
     "feeds_fetched": 8,
     "feeds_total": 9,
-    "ledger_records": 213
+    "ledger_records": 216
   },
   "events": [
     {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC Business",
-      "published_at": "2026-12-22T01:35:15Z",
+      "published_at": "2026-12-22T11:42:30Z",
       "categories": [
         "elections",
         "ai_regulation",
@@ -39,9 +39,67 @@
       "framework_version": "event-risk-v1",
       "framework_digest": "6882d3683534d54f1a39240a313358641393df130a0ec8f4e0574b3f1d9e3096",
       "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "0c024428c8377ba2b4c10584",
-      "first_observed_at": "2026-12-22T04:21:56Z",
-      "digest": "38cdde09a61bb1586c9a3bbdc7ea91ebd8f96d8a11d5e88b7dc59f4db11b91bf"
+      "id": "59b977f51a62f2bf98828cff",
+      "first_observed_at": "2026-12-22T11:51:02Z",
+      "digest": "d2dd626935b6662843a033538b1142022807ce337fe35100fb7dd1a5b173f8f5"
+    },
+    {
+      "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "publisher": "The Guardian US Politics",
+      "published_at": "2026-12-22T11:38:34Z",
+      "categories": [
+        "elections",
+        "ai_economics",
+        "trade"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY",
+        "TLT"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "eb20e3bdf1e3c2ccdfb0304c50643be4f2c8f93766586d925441fabd1ce08ac3",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "7d1c5f30b9f809bbef65c3fc",
+      "first_observed_at": "2026-12-22T11:51:02Z",
+      "digest": "8785b782a8275548f65cefcc16eea3157c962b9572c09b3bd30887c27a4c279b"
+    },
+    {
+      "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-22T03:55:45Z",
+      "categories": [
+        "ai_regulation",
+        "trade"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "b610c8f0b7aaef76dc5c784839a6b421855c0f6a8538fb5858ccb6527972ee23",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "61817249ca2f5b9264fcaf67",
+      "first_observed_at": "2026-12-22T11:51:02Z",
+      "digest": "b1573c6fee8b942421256948dceb1cd195cfbabaf4c5cafc9fdaa3cce1c4704c"
     },
     {
       "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
@@ -562,7 +620,7 @@
         "Separate campaign promises, introduced bills, enacted law and effective dates.",
         "Check company exposures rather than treating a party as an automatic buy/sell signal."
       ],
-      "event_count": 1,
+      "event_count": 2,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -585,7 +643,7 @@
         "Check whether it concerns model use, chip exports, electricity costs or construction.",
         "Verify effective dates and company guidance; do not infer a global ban."
       ],
-      "event_count": 4,
+      "event_count": 5,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -608,7 +666,7 @@
         "Check utilization, order cancellations, financing and customer concentration.",
         "Distinguish a lower share valuation from cash automatically moving to another country."
       ],
-      "event_count": 1,
+      "event_count": 2,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -632,7 +690,7 @@
         "Map supplier revenue by customer and destination.",
         "Review retaliation, substitution and currency exposure."
       ],
-      "event_count": 4,
+      "event_count": 6,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -984,8 +1042,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-12-22T04:21:56Z",
-      "attempted_at": "2026-12-22T04:21:56Z",
+      "last_success": "2026-12-22T11:51:02Z",
+      "attempted_at": "2026-12-22T11:51:02Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1275,7 +1333,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-12-22T04:21:56Z",
+      "attempted_at": "2026-12-22T11:51:02Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1287,47 +1345,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-22T04:21:49Z",
+      "checked_at": "2026-12-22T11:50:56Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-22T04:21:49Z",
+      "last_success": "2026-12-22T11:50:56Z",
       "matched": 2
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-22T04:21:49Z",
+      "checked_at": "2026-12-22T11:50:56Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-22T04:21:49Z",
+      "last_success": "2026-12-22T11:50:56Z",
       "matched": 9
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-22T04:21:49Z",
+      "checked_at": "2026-12-22T11:50:56Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-22T04:21:49Z",
+      "last_success": "2026-12-22T11:50:56Z",
       "matched": 8
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-22T04:21:49Z",
+      "checked_at": "2026-12-22T11:50:56Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-22T04:21:49Z",
+      "last_success": "2026-12-22T11:50:56Z",
       "matched": 2
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-22T04:21:49Z",
+      "checked_at": "2026-12-22T11:50:56Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1337,40 +1395,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-22T04:21:49Z",
+      "checked_at": "2026-12-22T11:50:56Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-22T04:21:49Z",
+      "last_success": "2026-12-22T11:50:56Z",
       "matched": 0
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-22T04:21:49Z",
+      "checked_at": "2026-12-22T11:50:56Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-22T04:21:49Z",
-      "matched": 3
+      "last_success": "2026-12-22T11:50:56Z",
+      "matched": 4
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-22T04:21:49Z",
+      "checked_at": "2026-12-22T11:50:56Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-22T04:21:49Z",
-      "matched": 1
+      "last_success": "2026-12-22T11:50:56Z",
+      "matched": 2
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-22T04:21:49Z",
+      "checked_at": "2026-12-22T11:50:56Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-22T04:21:49Z",
+      "last_success": "2026-12-22T11:50:56Z",
       "matched": 2
     }
   ],

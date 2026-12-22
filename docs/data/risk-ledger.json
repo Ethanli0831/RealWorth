@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-22T04:21:56Z",
-    "record_count": 213,
+    "updated_at": "2026-12-22T11:51:02Z",
+    "record_count": 216,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -6219,6 +6219,100 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "be9de478704d2339dc0de78aab040c45a50a17071887ece6e98e7d723b54cd4d"
+    },
+    {
+      "id": "59b977f51a62f2bf98828cff",
+      "first_observed_at": "2026-12-22T11:51:02Z",
+      "snapshot": {
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-22T11:42:30Z",
+        "categories": [
+          "elections",
+          "ai_regulation",
+          "trade"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Decision or implementation reported; primary legal text not verified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "6882d3683534d54f1a39240a313358641393df130a0ec8f4e0574b3f1d9e3096",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "d2dd626935b6662843a033538b1142022807ce337fe35100fb7dd1a5b173f8f5"
+    },
+    {
+      "id": "7d1c5f30b9f809bbef65c3fc",
+      "first_observed_at": "2026-12-22T11:51:02Z",
+      "snapshot": {
+        "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+        "publisher": "The Guardian US Politics",
+        "published_at": "2026-12-22T11:38:34Z",
+        "categories": [
+          "elections",
+          "ai_economics",
+          "trade"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "eb20e3bdf1e3c2ccdfb0304c50643be4f2c8f93766586d925441fabd1ce08ac3",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "8785b782a8275548f65cefcc16eea3157c962b9572c09b3bd30887c27a4c279b"
+    },
+    {
+      "id": "61817249ca2f5b9264fcaf67",
+      "first_observed_at": "2026-12-22T11:51:02Z",
+      "snapshot": {
+        "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-22T03:55:45Z",
+        "categories": [
+          "ai_regulation",
+          "trade"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "b610c8f0b7aaef76dc5c784839a6b421855c0f6a8538fb5858ccb6527972ee23",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "b1573c6fee8b942421256948dceb1cd195cfbabaf4c5cafc9fdaa3cce1c4704c"
     }
   ]
 }

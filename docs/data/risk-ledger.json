@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-22T18:21:34Z",
-    "record_count": 217,
+    "updated_at": "2026-12-22T23:22:00Z",
+    "record_count": 218,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -6343,6 +6343,36 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "735a28e332aaf6a951c810f06f79381415b0e9679e72b72a1a72401371f33668"
+    },
+    {
+      "id": "b0c8553cb512362a817ded87",
+      "first_observed_at": "2026-12-22T23:22:00Z",
+      "snapshot": {
+        "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+        "publisher": "The Guardian US Politics",
+        "published_at": "2026-12-22T18:25:10Z",
+        "categories": [
+          "growth"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "15fceee2932d3982f99570c393cee785424b5f365cd0711d789d44177099c20a",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "ba941908b16a1bbd254d9d5545abc2a9b2411eed7bd0237fed69af0e06eccd11"
     }
   ]
 }

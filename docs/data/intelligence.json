@@ -1,10 +1,10 @@
 {
   "meta": {
-    "checked_at": "2026-12-21T20:02:17Z",
-    "scan_started_at": "2026-12-21T19:55:57Z",
+    "checked_at": "2026-12-22T02:27:13Z",
+    "scan_started_at": "2026-12-22T02:20:27Z",
     "provider_requested": "local",
     "article_reads": 9,
-    "ai_interpretations": 4,
+    "ai_interpretations": 5,
     "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
@@ -19,6 +19,185 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-18T08:12:12Z",
+      "historical": null,
+      "read_at": "2026-12-22T02:19:29Z",
+      "body_sha256": "b9efac2f55899f38d404fae0915cf57f63040de6683baecc806abc6900d78993",
+      "body_characters": 3294,
+      "model_context_characters": 3294,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "The Bank of Japan raised its interest rate to 1.5% from 1.25%, ending the year with the most hikes since 1989.",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: BoJ raises interest rate",
+          "financial_channel: If real yields increase, it may attract foreign investment.",
+          "asset_hypothesis: If risk appetite remains stable, gold may remain mixed."
+        ],
+        "gold": {
+          "direction": "mixed",
+          "condition": "If real yields increase, gold may face some selling pressure, but if risk appetite remains stable, gold may hold its value."
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If liquidity improves, Bitcoin may see some inflows, but if risk appetite remains stable, Bitcoin may not react strongly."
+        },
+        "uncertainty": "If the yen does not strengthen significantly, the BoJ's rate hike may not effectively control inflation."
+      },
+      "evidence": {
+        "E1": "The BoJ, which raised its policy rate to 1.5% from 1.25%, is",
+        "E2": "The Bank of Japan (BoJ) has raised its interest rate for the"
+      },
+      "analyzed_at": "2026-12-19T01:39:36Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "title": "Philip R. Lane: The December 2026 monetary policy decision",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-21T00:00:00Z",
+      "historical": null,
+      "status": "Unavailable: No readable article container"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-18T19:37:05Z",
+      "historical": null,
+      "read_at": "2026-12-22T02:19:32Z",
+      "body_sha256": "e045a41fa1f8e307091bcf2e54c07a2af51b9769ce7c77197d671819431a477a",
+      "body_characters": 5981,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Google AI researcher Neel Nanda resigns, warning of AI risks and calling for a slowdown in development.",
+        "evidence_ids": [
+          "E1",
+          "E3"
+        ],
+        "chain": [
+          "reported_event: Neel Nanda resigns",
+          "financial_channel: If risk appetite decreases, investors may seek safer assets",
+          "asset_hypothesis: If AI development slows, alternative hedge channels may be less active"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If risk appetite decreases, investors may seek gold as a safe haven"
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If AI development slows, Bitcoin may lose some speculative interest but still serve as a hedge"
+        },
+        "uncertainty": "If AI development continues at the same pace, the resignation may not significantly impact market sentiment."
+      },
+      "evidence": {
+        "E1": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing",
+        "E3": "Neel Nanda said he believed the artificial intelligence industry was advancing too"
+      },
+      "analyzed_at": "2026-12-19T22:31:27Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-18T02:13:28Z",
+      "historical": null,
+      "read_at": "2026-12-22T02:20:30Z",
+      "body_sha256": "83701f3328b8514562fe934789822db70582c2f9fd1616a93cff5bcf0bdb2af0",
+      "body_characters": 3285,
+      "model_context_characters": 3285,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+      "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
+      "publisher": "The Guardian US Politics",
+      "published_at": "2026-12-21T23:20:18Z",
+      "historical": null,
+      "read_at": "2026-12-22T02:25:30Z",
+      "body_sha256": "d5212d2634c0df7c81cfcf897d186f3fc6865467ef08ea83c4e4640fcd116017",
+      "body_characters": 1679,
+      "model_context_characters": 1679,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "US lawmakers celebrate the bipartisan passage of an AI chip export control bill, with Democrats vowing to strengthen export controls further.",
+        "evidence_ids": [
+          "E4",
+          "E5"
+        ],
+        "chain": [
+          "reported_event: Bipartisan passage of AI chip export control bill",
+          "financial_channel: If export controls tighten, risk appetite may decline",
+          "asset_hypothesis: If risk appetite declines, gold may see an up direction"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If export controls tighten, risk appetite may decline, leading to increased demand for gold as a safe-haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite declines, Bitcoin may face downward pressure, but if it becomes a perceived alternative hedge, it could rise."
+        },
+        "uncertainty": "If the Trump Administration signs the bill, the need for further legislative action by Democrats may be reduced."
+      },
+      "evidence": {
+        "E4": "US lawmakers on both sides of the aisle are celebrating the passage",
+        "E5": "“Today, the House passed the bipartisan export control package."
+      },
+      "analyzed_at": "2026-12-22T02:27:13Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-21T22:52:24Z",
+      "historical": null,
+      "read_at": "2026-12-22T02:27:13Z",
+      "body_sha256": "657280d4ba9ab340b38fce6747d6ff7341dc982a17fea69c070786eff50c256d",
+      "body_characters": 7036,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "publisher": "BBC Technology",
+      "published_at": "2026-12-21T15:54:41Z",
+      "historical": null,
+      "read_at": "2026-12-22T02:27:13Z",
+      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
+      "body_characters": 5633,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-21T15:07:24Z",
+      "historical": null,
+      "read_at": "2026-12-22T02:27:13Z",
+      "body_sha256": "78500210c8768568cd7d977f3a30941f9a53d83104d023c38ae85873d9ea1808",
+      "body_characters": 4355,
+      "model_context_characters": 4355,
+      "status": "Public body read; queued for AI"
+    },
+    {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
       "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
       "publisher": "European Central Bank",
@@ -28,7 +207,7 @@
       "body_sha256": "282016c782f25f2021a90325e8a3f559ecafbf6eeaeccedfc0f690ff76341f34",
       "body_characters": 2974,
       "model_context_characters": 2974,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "The European Central Bank updated its macroprudential policy strategy for the banking sector, focusing on capital buffers and borrower-based measures.",
         "evidence_ids": [
@@ -99,156 +278,6 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-18T08:12:12Z",
-      "historical": null,
-      "read_at": "2026-12-21T19:54:35Z",
-      "body_sha256": "b9efac2f55899f38d404fae0915cf57f63040de6683baecc806abc6900d78993",
-      "body_characters": 3294,
-      "model_context_characters": 3294,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The Bank of Japan raised its interest rate to 1.5% from 1.25%, ending the year with the most hikes since 1989.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: BoJ raises interest rate",
-          "financial_channel: If real yields increase, it may attract foreign investment.",
-          "asset_hypothesis: If risk appetite remains stable, gold may remain mixed."
-        ],
-        "gold": {
-          "direction": "mixed",
-          "condition": "If real yields increase, gold may face some selling pressure, but if risk appetite remains stable, gold may hold its value."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If liquidity improves, Bitcoin may see some inflows, but if risk appetite remains stable, Bitcoin may not react strongly."
-        },
-        "uncertainty": "If the yen does not strengthen significantly, the BoJ's rate hike may not effectively control inflation."
-      },
-      "evidence": {
-        "E1": "The BoJ, which raised its policy rate to 1.5% from 1.25%, is",
-        "E2": "The Bank of Japan (BoJ) has raised its interest rate for the"
-      },
-      "analyzed_at": "2026-12-19T01:39:36Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-      "title": "Philip R. Lane: The December 2026 monetary policy decision",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-21T00:00:00Z",
-      "historical": null,
-      "status": "Unavailable: No readable article container"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-18T19:37:05Z",
-      "historical": null,
-      "read_at": "2026-12-21T19:54:37Z",
-      "body_sha256": "e045a41fa1f8e307091bcf2e54c07a2af51b9769ce7c77197d671819431a477a",
-      "body_characters": 5981,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Google AI researcher Neel Nanda resigns, warning of AI risks and calling for a slowdown in development.",
-        "evidence_ids": [
-          "E1",
-          "E3"
-        ],
-        "chain": [
-          "reported_event: Neel Nanda resigns",
-          "financial_channel: If risk appetite decreases, investors may seek safer assets",
-          "asset_hypothesis: If AI development slows, alternative hedge channels may be less active"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If risk appetite decreases, investors may seek gold as a safe haven"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If AI development slows, Bitcoin may lose some speculative interest but still serve as a hedge"
-        },
-        "uncertainty": "If AI development continues at the same pace, the resignation may not significantly impact market sentiment."
-      },
-      "evidence": {
-        "E1": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing",
-        "E3": "Neel Nanda said he believed the artificial intelligence industry was advancing too"
-      },
-      "analyzed_at": "2026-12-19T22:31:27Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-18T02:13:28Z",
-      "historical": null,
-      "read_at": "2026-12-21T19:58:11Z",
-      "body_sha256": "83701f3328b8514562fe934789822db70582c2f9fd1616a93cff5bcf0bdb2af0",
-      "body_characters": 3285,
-      "model_context_characters": 3285,
-      "status": "Unavailable: AI reported event does not match the article topic"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-18T14:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-21T20:02:16Z",
-      "body_sha256": "f7732bd14aa2e3972f970ba0bd5a378787f682648c56d4ed185ba4f13e775e66",
-      "body_characters": 8874,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-      "title": "ECB wage tracker at 2.7% in 2027",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-18T09:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-21T20:02:17Z",
-      "body_sha256": "8c71e9e9722cab3ccd3f3beef8c54c271d48625cafa34ceef0b910286a9d89d3",
-      "body_characters": 7333,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-      "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
-      "publisher": "The Guardian US Politics",
-      "published_at": "2026-12-21T16:42:41Z",
-      "historical": null,
-      "read_at": "2026-12-21T20:02:17Z",
-      "body_sha256": "0fc9a3a6376415ac9f1a9de0a5653685dfe23f9f703d0d1a933308f73b975f37",
-      "body_characters": 987,
-      "model_context_characters": 987,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-21T15:54:41Z",
-      "historical": null,
-      "read_at": "2026-12-21T20:02:17Z",
-      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
-      "body_characters": 5633,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
     }
   ]
 }

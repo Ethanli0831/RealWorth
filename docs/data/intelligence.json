@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-22T09:29:57Z",
-    "scan_started_at": "2026-12-22T09:25:18Z",
+    "checked_at": "2026-12-22T17:12:08Z",
+    "scan_started_at": "2026-12-22T17:06:37Z",
     "provider_requested": "local",
     "article_reads": 9,
-    "ai_interpretations": 7,
-    "new_interpretations": 2,
+    "ai_interpretations": 6,
+    "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,42 +19,42 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
       "publisher": "BBC Business",
-      "published_at": "2026-12-22T01:35:15Z",
+      "published_at": "2026-12-18T08:12:12Z",
       "historical": null,
-      "read_at": "2026-12-22T09:25:19Z",
-      "body_sha256": "3a5ad3ad1692aa5c567e8d4f1bae1675057c9f449f99d6b239870757109b2219",
-      "body_characters": 7577,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
+      "read_at": "2026-12-22T17:05:53Z",
+      "body_sha256": "b9efac2f55899f38d404fae0915cf57f63040de6683baecc806abc6900d78993",
+      "body_characters": 3294,
+      "model_context_characters": 3294,
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
-        "summary": "US Congress passes export restrictions on AI chips following a scandal involving Nvidia's CEO.",
+        "summary": "The Bank of Japan raised its interest rate to 1.5% from 1.25%, ending the year with the most hikes since 1989.",
         "evidence_ids": [
-          "E6",
-          "E5"
+          "E1",
+          "E2"
         ],
         "chain": [
-          "reported_event: US Congress passes export restrictions",
-          "financial_channel: If supply chain disruptions occur, it could affect chip prices.",
-          "asset_hypothesis: If chip supply is restricted, it could impact tech companies' operations."
+          "reported_event: BoJ raises interest rate",
+          "financial_channel: If real yields increase, it may attract foreign investment.",
+          "asset_hypothesis: If risk appetite remains stable, gold may remain mixed."
         ],
         "gold": {
-          "direction": "up",
-          "condition": "If the US restricts chip exports, it could lead to increased demand for gold as a safe-haven asset."
+          "direction": "mixed",
+          "condition": "If real yields increase, gold may face some selling pressure, but if risk appetite remains stable, gold may hold its value."
         },
         "bitcoin": {
-          "direction": "mixed",
-          "condition": "If chip supply is restricted, tech companies might seek alternative investments, but Bitcoin's role as a safe-haven is unclear."
+          "direction": "unclear",
+          "condition": "If liquidity improves, Bitcoin may see some inflows, but if risk appetite remains stable, Bitcoin may not react strongly."
         },
-        "uncertainty": "China's countermeasures could disrupt global trade, affecting both gold and Bitcoin markets."
+        "uncertainty": "If the yen does not strengthen significantly, the BoJ's rate hike may not effectively control inflation."
       },
       "evidence": {
-        "E6": "The US Congress has passed export legislation imposing controls on countries that",
-        "E5": "The legislation comes after Nvidia's Jensen Huang admitted having an affair with"
+        "E1": "The BoJ, which raised its policy rate to 1.5% from 1.25%, is",
+        "E2": "The Bank of Japan (BoJ) has raised its interest rate for the"
       },
-      "analyzed_at": "2026-12-22T09:27:47Z",
+      "analyzed_at": "2026-12-19T01:39:36Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
@@ -65,7 +65,7 @@
       "publisher": "The Guardian US Politics",
       "published_at": "2026-12-21T23:20:18Z",
       "historical": null,
-      "read_at": "2026-12-22T09:24:19Z",
+      "read_at": "2026-12-22T17:05:53Z",
       "body_sha256": "d5212d2634c0df7c81cfcf897d186f3fc6865467ef08ea83c4e4640fcd116017",
       "body_characters": 1679,
       "model_context_characters": 1679,
@@ -101,6 +101,120 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-19T14:00:39Z",
+      "historical": null,
+      "read_at": "2026-12-22T17:05:53Z",
+      "body_sha256": "368b8402620fc5cff4879aacd4ba8dba4b6a258551d03adef89e32ec2a11c59a",
+      "body_characters": 7166,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Elliot Callender, 22, ended a 25-day hunger strike in front of Anthropic's headquarters in San Francisco to protest AI safety standards.",
+        "evidence_ids": [
+          "E7",
+          "E8"
+        ],
+        "chain": [
+          "reported_event: Hunger strike ends",
+          "financial_channel: If risk appetite decreases, liquidity may improve",
+          "asset_hypothesis: If investors seek safety, gold may rise"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If risk appetite decreases, investors may seek safety in gold."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, liquidity may improve, but Bitcoin is not a clear safe-haven."
+        },
+        "uncertainty": "If AI safety concerns ease, the protest may not significantly impact financial markets."
+      },
+      "evidence": {
+        "E7": "Elliot Callender had been stationed on a busy street corner in downtown",
+        "E8": "Next to him a sign read: “Hunger strike: day 25.”"
+      },
+      "analyzed_at": "2026-12-20T22:44:22Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "title": "Philip R. Lane: The December 2026 monetary policy decision",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-21T00:00:00Z",
+      "historical": null,
+      "status": "Unavailable: No readable article container"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-22T11:42:30Z",
+      "historical": null,
+      "read_at": "2026-12-22T17:06:40Z",
+      "body_sha256": "0053bfbd2577453354a1c71c4d12382f14c6a01d968bc650a89370e2c2689159",
+      "body_characters": 6968,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "US Congress passes AI chip export restrictions following the Nvidia scandal.",
+        "evidence_ids": [
+          "E4",
+          "E5"
+        ],
+        "chain": [
+          "reported_event: US Congress passes AI chip export restrictions",
+          "financial_channel: If supply chain disruptions occur, it could affect chip availability.",
+          "asset_hypothesis: If chip supply is restricted, it could impact tech companies' operations."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If trade tensions escalate, gold may be seen as a safe-haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If tech companies face supply chain issues, Bitcoin may be seen as an alternative hedge, but if tensions ease, Bitcoin's appeal may wane."
+        },
+        "uncertainty": "China's countermeasures could lead to a relaxation of export controls if tensions are resolved."
+      },
+      "evidence": {
+        "E4": "The legislation comes after Nvidia's Jensen Huang admitted having an affair with",
+        "E5": "China and the European Union have criticised new US laws that will"
+      },
+      "analyzed_at": "2026-12-22T17:09:33Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
+      "publisher": "The Guardian US Politics",
+      "published_at": "2026-12-22T11:38:34Z",
+      "historical": null,
+      "read_at": "2026-12-22T17:09:34Z",
+      "body_sha256": "c04c7f1188dea3a5d1515928736c7013fa689c198a167c27a647d22c8b1866bc",
+      "body_characters": 553,
+      "model_context_characters": 553,
+      "status": "Unavailable: AI chain contains no financial transmission mechanism"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+      "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-22T03:55:45Z",
+      "historical": null,
+      "read_at": "2026-12-22T17:12:08Z",
+      "body_sha256": "1c6ae8739dacb974c56a8d1d69e1f42216133a7de4dde12c71a3f07a1b13a10f",
+      "body_characters": 4261,
+      "model_context_characters": 4261,
+      "status": "Public body read; queued for AI"
+    },
+    {
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
       "title": "China vows measures against US laws to restrict AI chip exports",
       "publisher": "BBC Technology",
@@ -110,7 +224,7 @@
       "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
       "body_characters": 5633,
       "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "China threatens measures against US laws to restrict AI chip exports, following Nvidia CEO's extramarital affair with a suspected Chinese spy.",
         "evidence_ids": [
@@ -147,7 +261,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-21T15:07:24Z",
       "historical": null,
-      "read_at": "2026-12-22T09:29:55Z",
+      "read_at": "2026-12-22T17:12:08Z",
       "body_sha256": "78500210c8768568cd7d977f3a30941f9a53d83104d023c38ae85873d9ea1808",
       "body_characters": 4355,
       "model_context_characters": 4355,
@@ -193,149 +307,6 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
-      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-19T14:00:39Z",
-      "historical": null,
-      "read_at": "2026-12-21T19:54:35Z",
-      "body_sha256": "368b8402620fc5cff4879aacd4ba8dba4b6a258551d03adef89e32ec2a11c59a",
-      "body_characters": 7166,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Elliot Callender, 22, ended a 25-day hunger strike in front of Anthropic's headquarters in San Francisco to protest AI safety standards.",
-        "evidence_ids": [
-          "E7",
-          "E8"
-        ],
-        "chain": [
-          "reported_event: Hunger strike ends",
-          "financial_channel: If risk appetite decreases, liquidity may improve",
-          "asset_hypothesis: If investors seek safety, gold may rise"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If risk appetite decreases, investors may seek safety in gold."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, liquidity may improve, but Bitcoin is not a clear safe-haven."
-        },
-        "uncertainty": "If AI safety concerns ease, the protest may not significantly impact financial markets."
-      },
-      "evidence": {
-        "E7": "Elliot Callender had been stationed on a busy street corner in downtown",
-        "E8": "Next to him a sign read: “Hunger strike: day 25.”"
-      },
-      "analyzed_at": "2026-12-20T22:44:22Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-18T08:12:12Z",
-      "historical": null,
-      "read_at": "2026-12-22T02:19:29Z",
-      "body_sha256": "b9efac2f55899f38d404fae0915cf57f63040de6683baecc806abc6900d78993",
-      "body_characters": 3294,
-      "model_context_characters": 3294,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The Bank of Japan raised its interest rate to 1.5% from 1.25%, ending the year with the most hikes since 1989.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: BoJ raises interest rate",
-          "financial_channel: If real yields increase, it may attract foreign investment.",
-          "asset_hypothesis: If risk appetite remains stable, gold may remain mixed."
-        ],
-        "gold": {
-          "direction": "mixed",
-          "condition": "If real yields increase, gold may face some selling pressure, but if risk appetite remains stable, gold may hold its value."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If liquidity improves, Bitcoin may see some inflows, but if risk appetite remains stable, Bitcoin may not react strongly."
-        },
-        "uncertainty": "If the yen does not strengthen significantly, the BoJ's rate hike may not effectively control inflation."
-      },
-      "evidence": {
-        "E1": "The BoJ, which raised its policy rate to 1.5% from 1.25%, is",
-        "E2": "The Bank of Japan (BoJ) has raised its interest rate for the"
-      },
-      "analyzed_at": "2026-12-19T01:39:36Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-      "title": "Philip R. Lane: The December 2026 monetary policy decision",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-21T00:00:00Z",
-      "historical": null,
-      "status": "Unavailable: No readable article container"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-18T19:37:05Z",
-      "historical": null,
-      "read_at": "2026-12-22T02:19:32Z",
-      "body_sha256": "e045a41fa1f8e307091bcf2e54c07a2af51b9769ce7c77197d671819431a477a",
-      "body_characters": 5981,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Google AI researcher Neel Nanda resigns, warning of AI risks and calling for a slowdown in development.",
-        "evidence_ids": [
-          "E1",
-          "E3"
-        ],
-        "chain": [
-          "reported_event: Neel Nanda resigns",
-          "financial_channel: If risk appetite decreases, investors may seek safer assets",
-          "asset_hypothesis: If AI development slows, alternative hedge channels may be less active"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If risk appetite decreases, investors may seek gold as a safe haven"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If AI development slows, Bitcoin may lose some speculative interest but still serve as a hedge"
-        },
-        "uncertainty": "If AI development continues at the same pace, the resignation may not significantly impact market sentiment."
-      },
-      "evidence": {
-        "E1": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing",
-        "E3": "Neel Nanda said he believed the artificial intelligence industry was advancing too"
-      },
-      "analyzed_at": "2026-12-19T22:31:27Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-18T02:13:28Z",
-      "historical": null,
-      "read_at": "2026-12-22T09:29:57Z",
-      "body_sha256": "83701f3328b8514562fe934789822db70582c2f9fd1616a93cff5bcf0bdb2af0",
-      "body_characters": 3285,
-      "model_context_characters": 3285,
-      "status": "Public body read; queued for AI"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-22T11:51:02Z",
-    "record_count": 216,
+    "updated_at": "2026-12-22T18:21:34Z",
+    "record_count": 217,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -6313,6 +6313,36 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "b1573c6fee8b942421256948dceb1cd195cfbabaf4c5cafc9fdaa3cce1c4704c"
+    },
+    {
+      "id": "673eb7ca150416849ec0c7ac",
+      "first_observed_at": "2026-12-22T18:21:34Z",
+      "snapshot": {
+        "title": "China and EU criticise US move to restrict AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-22T14:38:28Z",
+        "categories": [
+          "ai_regulation",
+          "trade"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "b610c8f0b7aaef76dc5c784839a6b421855c0f6a8538fb5858ccb6527972ee23",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "735a28e332aaf6a951c810f06f79381415b0e9679e72b72a1a72401371f33668"
     }
   ]
 }

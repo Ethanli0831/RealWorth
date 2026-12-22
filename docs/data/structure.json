@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-22T02:25:55.688054+00:00",
+    "checked_at": "2026-12-22T12:09:14.607446+00:00",
     "refresh": "Every four hours requested; source publication and GitHub delays apply.",
     "scope": "Selected free public sources. Missing/paid sources are not substituted with estimates."
   },
@@ -17,7 +17,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-22T02:25:55.688054+00:00",
+      "last_success": "2026-12-22T12:09:14.607446+00:00",
       "history": [
         {
           "date": "2026-10-22",
@@ -213,12 +213,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "Deribit BTC-PERPETUAL only; 8-hour funding is not annualised. Positive funding is not a directional forecast.",
       "unit": "% / 8 hours",
-      "value": 0.00156,
+      "value": 0.000483,
       "period": "2026-12-22",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-22T02:25:55.688054+00:00",
+      "last_success": "2026-12-22T12:09:14.607446+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -450,7 +450,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 0.00156
+          "value": 0.000483
         }
       ],
       "percentile": null,
@@ -464,12 +464,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "USD notional can rise from price changes. One exchange does not measure all leverage.",
       "unit": "USD notional",
-      "value": 694617080.0,
+      "value": 708154290.0,
       "period": "2026-12-22",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-22T02:25:55.688054+00:00",
+      "last_success": "2026-12-22T12:09:14.607446+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -701,7 +701,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 694617080.0
+          "value": 708154290.0
         }
       ],
       "percentile": null,
@@ -720,7 +720,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-22T02:25:55.688054+00:00",
+      "last_success": "2026-12-22T12:09:14.607446+00:00",
       "history": [
         {
           "date": "2025-12-20",
@@ -2207,7 +2207,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-22T02:25:55.688054+00:00",
+      "last_success": "2026-12-22T12:09:14.607446+00:00",
       "history": [
         {
           "date": "2025-12-20",
@@ -3694,7 +3694,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-22T02:25:55.688054+00:00",
+      "last_success": "2026-12-22T12:09:14.607446+00:00",
       "history": [
         {
           "date": "2025-12-20",
@@ -5181,7 +5181,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-22T02:25:55.688054+00:00",
+      "last_success": "2026-12-22T12:09:14.607446+00:00",
       "history": [
         {
           "date": "2025-12-20",
@@ -6668,7 +6668,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-22T02:25:55.688054+00:00",
+      "last_success": "2026-12-22T12:09:14.607446+00:00",
       "history": [
         {
           "date": "2025-12-20",
@@ -8155,7 +8155,7 @@
       "status": "Fetched",
       "error": null,
       "stale": true,
-      "last_success": "2026-12-22T02:25:55.688054+00:00",
+      "last_success": "2026-12-22T12:09:14.607446+00:00",
       "history": [
         {
           "date": "2025-10-01",
@@ -8226,7 +8226,7 @@
       "status": "Fetched",
       "error": null,
       "stale": true,
-      "last_success": "2026-12-22T02:25:55.688054+00:00",
+      "last_success": "2026-12-22T12:09:14.607446+00:00",
       "history": [
         {
           "date": "2025-12-17",
@@ -9253,7 +9253,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-22T02:25:55.688054+00:00",
+      "last_success": "2026-12-22T12:09:14.607446+00:00",
       "history": [
         {
           "date": "2026-10-20",

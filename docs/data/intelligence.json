@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checked_at": "2026-12-23T18:11:23Z",
-    "scan_started_at": "2026-12-23T18:05:51Z",
+    "checked_at": "2026-12-23T23:32:36Z",
+    "scan_started_at": "2026-12-23T23:24:47Z",
     "provider_requested": "local",
     "article_reads": 9,
     "ai_interpretations": 4,
@@ -24,13 +24,13 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-23T14:22:17Z",
       "historical": null,
-      "read_at": "2026-12-23T18:05:52Z",
-      "body_sha256": "ac3cc6e74df4073851cf7f8cf429b34219e81aff19ef41a17c0dc421779355b2",
-      "body_characters": 3000,
-      "model_context_characters": 3000,
+      "read_at": "2026-12-23T23:24:48Z",
+      "body_sha256": "34931b188758ecd30512ac24a5d5a6c16fea55313099017582de11d7f1232936",
+      "body_characters": 2967,
+      "model_context_characters": 2967,
       "status": "AI interpretation generated · not independently verified",
       "analysis": {
-        "summary": "Oil prices fell after Trump stated no immediate plans for strikes on Iran, bringing Brent crude to $90.51 a barrel.",
+        "summary": "Oil prices fell after Trump stated no immediate plans for strikes on Iran, ending a five-day rise.",
         "evidence_ids": [
           "E3",
           "E4"
@@ -46,15 +46,15 @@
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If geopolitical tensions ease, risk appetite may shift, but liquidity remains a concern"
+          "condition": "If geopolitical tensions ease, risk appetite may shift, but Bitcoin's role as a hedge is unclear"
         },
-        "uncertainty": "If Iran escalates tensions further, oil prices could rise again."
+        "uncertainty": "If Trump changes his stance, oil prices could rise again."
       },
       "evidence": {
-        "E3": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing",
+        "E3": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run",
         "E4": "The price of oil has fallen after Donald Trump said there were"
       },
-      "analyzed_at": "2026-12-23T18:07:40Z",
+      "analyzed_at": "2026-12-23T23:27:20Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
@@ -65,7 +65,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-23T00:01:37Z",
       "historical": null,
-      "read_at": "2026-12-23T18:07:41Z",
+      "read_at": "2026-12-23T23:27:20Z",
       "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
       "body_characters": 6273,
       "model_context_characters": 4500,
@@ -85,7 +85,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-22T12:00:04Z",
       "historical": null,
-      "read_at": "2026-12-23T18:11:22Z",
+      "read_at": "2026-12-23T23:32:36Z",
       "body_sha256": "e72de5a863b859f5f0e594685e53970b62b66f7ae04cb92f6743abdafe7a77da",
       "body_characters": 3885,
       "model_context_characters": 3885,
@@ -97,7 +97,7 @@
       "publisher": "The Guardian Technology",
       "published_at": "2026-12-23T17:14:53Z",
       "historical": null,
-      "read_at": "2026-12-23T18:11:22Z",
+      "read_at": "2026-12-23T23:32:36Z",
       "body_sha256": "1deb7baff7a50cdc2d8980201fd7724c100dd7430d595605cd4c9239429f01ae",
       "body_characters": 4583,
       "model_context_characters": 4500,
@@ -109,7 +109,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-23T14:38:20Z",
       "historical": null,
-      "read_at": "2026-12-23T18:11:22Z",
+      "read_at": "2026-12-23T23:32:36Z",
       "body_sha256": "f5d95be41f87e43e79bfb6147d2155fa6c53a95fd96e746fc3f08bddd528d639",
       "body_characters": 3412,
       "model_context_characters": 3412,
@@ -121,7 +121,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-23T12:36:17Z",
       "historical": null,
-      "read_at": "2026-12-23T18:11:23Z",
+      "read_at": "2026-12-23T23:32:36Z",
       "body_sha256": "b7200d60b6c2a5bfaf9e4ff8447c9e8a3b2d2ff143cc9e01918fd5a07bb3ac2f",
       "body_characters": 4665,
       "model_context_characters": 4500,

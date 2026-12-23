@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-22T22:30:06Z",
-    "scan_started_at": "2026-12-22T22:19:50Z",
+    "checked_at": "2026-12-23T02:51:44Z",
+    "scan_started_at": "2026-12-23T02:46:38Z",
     "provider_requested": "local",
     "article_reads": 9,
-    "ai_interpretations": 5,
-    "new_interpretations": 0,
+    "ai_interpretations": 7,
+    "new_interpretations": 2,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,12 +19,176 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "publisher": "BBC Technology",
+      "published_at": "2026-12-21T15:54:41Z",
+      "historical": null,
+      "read_at": "2026-12-23T02:45:43Z",
+      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
+      "body_characters": 5633,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "China threatens measures against US laws to restrict AI chip exports, following Nvidia CEO's extramarital affair with a suspected Chinese spy.",
+        "evidence_ids": [
+          "E5",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: China threatens measures",
+          "financial_channel: If supply chain disruptions increase, ",
+          "asset_hypothesis: If geopolitical tensions rise"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If supply chain disruptions increase, gold may be seen as a safer haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If geopolitical tensions rise, Bitcoin may be seen as a hedge, but if risk appetite falls, it may underperform."
+        },
+        "uncertainty": "If the US and China resolve their issues through dialogue, China may not take any resolute measures."
+      },
+      "evidence": {
+        "E5": "China says it will take \"resolute measures\" as US Congress votes on",
+        "E4": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese"
+      },
+      "analyzed_at": "2026-12-22T09:29:55Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-21T11:00:00Z",
+      "historical": null,
+      "read_at": "2026-12-23T02:45:45Z",
+      "body_sha256": "282016c782f25f2021a90325e8a3f559ecafbf6eeaeccedfc0f690ff76341f34",
+      "body_characters": 2974,
+      "model_context_characters": 2974,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "The European Central Bank updated its macroprudential policy strategy for the banking sector, focusing on capital buffers and borrower-based measures.",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: ECB updates macroprudential policy",
+          "financial_channel: If risk appetite decreases, banks may hold more capital",
+          "asset_hypothesis: If systemic risks increase, capital buffers will be built"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global economic uncertainty rises, gold is seen as a safe haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, Bitcoin may underperform traditional safe-havens like gold."
+        },
+        "uncertainty": "If the banking sector remains resilient, the need for capital buffers may not materialize."
+      },
+      "evidence": {
+        "E1": "The European Central Bank (ECB) today published its updated macroprudential policy strategy",
+        "E2": "The primary objective of the updated strategy is to ensure that the"
+      },
+      "analyzed_at": "2026-12-21T19:58:09Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-18T08:12:12Z",
+      "historical": null,
+      "read_at": "2026-12-23T02:45:45Z",
+      "body_sha256": "b9efac2f55899f38d404fae0915cf57f63040de6683baecc806abc6900d78993",
+      "body_characters": 3294,
+      "model_context_characters": 3294,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "The Bank of Japan raised its interest rate to 1.5% from 1.25%, ending the year with the most hikes since 1989.",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: BoJ raises interest rate",
+          "financial_channel: If real yields increase, it may attract foreign investment.",
+          "asset_hypothesis: If risk appetite remains stable, gold may remain mixed."
+        ],
+        "gold": {
+          "direction": "mixed",
+          "condition": "If real yields increase, gold may face some selling pressure, but if risk appetite remains stable, gold may hold its value."
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If liquidity improves, Bitcoin may see some inflows, but if risk appetite remains stable, Bitcoin may not react strongly."
+        },
+        "uncertainty": "If the yen does not strengthen significantly, the BoJ's rate hike may not effectively control inflation."
+      },
+      "evidence": {
+        "E1": "The BoJ, which raised its policy rate to 1.5% from 1.25%, is",
+        "E2": "The Bank of Japan (BoJ) has raised its interest rate for the"
+      },
+      "analyzed_at": "2026-12-19T01:39:36Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-21T15:07:24Z",
+      "historical": null,
+      "read_at": "2026-12-23T02:46:39Z",
+      "body_sha256": "78500210c8768568cd7d977f3a30941f9a53d83104d023c38ae85873d9ea1808",
+      "body_characters": 4355,
+      "model_context_characters": 4355,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "The EU and UK agreed to suspend tariffs on each other’s electric vehicle exports for two years.",
+        "evidence_ids": [
+          "E3",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: EU and UK suspend tariffs on EV exports",
+          "financial_channel: If supply chain costs decrease, then",
+          "asset_hypothesis: If car manufacturers benefit, then"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If the suspension reduces supply chain costs, then car manufacturers may invest more, boosting demand for gold as a hedge."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If car manufacturers benefit, they may have more liquidity to invest in Bitcoin or other assets."
+        },
+        "uncertainty": "If the Chinese market continues to compete aggressively, the suspension may not significantly impact the EU and UK car industries."
+      },
+      "evidence": {
+        "E3": "The EU and the UK have agreed to suspend tariffs on each",
+        "E4": "Mike Hawes, the chief executive of the UK’s Society of Motor Manufacturers"
+      },
+      "analyzed_at": "2026-12-23T02:49:27Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
       "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
       "publisher": "The Guardian Technology",
       "published_at": "2026-12-19T14:00:39Z",
       "historical": null,
-      "read_at": "2026-12-22T22:19:00Z",
+      "read_at": "2026-12-23T02:45:45Z",
       "body_sha256": "368b8402620fc5cff4879aacd4ba8dba4b6a258551d03adef89e32ec2a11c59a",
       "body_characters": 7166,
       "model_context_characters": 4500,
@@ -68,28 +232,45 @@
       "status": "Unavailable: No readable article container"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-18T02:13:28Z",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+      "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
+      "publisher": "The Guardian US Politics",
+      "published_at": "2026-12-22T18:25:10Z",
       "historical": null,
-      "read_at": "2026-12-22T22:19:53Z",
-      "body_sha256": "83701f3328b8514562fe934789822db70582c2f9fd1616a93cff5bcf0bdb2af0",
-      "body_characters": 3285,
-      "model_context_characters": 3285,
-      "status": "Unavailable: AI reported event does not match the article topic"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-18T14:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-22T22:24:48Z",
-      "body_sha256": "f7732bd14aa2e3972f970ba0bd5a378787f682648c56d4ed185ba4f13e775e66",
-      "body_characters": 8874,
-      "model_context_characters": 4500,
-      "status": "Unavailable: AI reported event does not match the article topic"
+      "read_at": "2026-12-23T02:49:29Z",
+      "body_sha256": "4303ea1b352b03bbbd6e9a4c0839c29219c96d5643f7fa529229f99752d4fa77",
+      "body_characters": 3892,
+      "model_context_characters": 3892,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Argentina's economy contracted, despite promises of economic freedom and prosperity under President Javier Milei.",
+        "evidence_ids": [
+          "E3",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Argentina's economy contracted",
+          "financial_channel: If funding costs increase, debt refinancing becomes more challenging.",
+          "asset_hypothesis: If risk appetite decreases, investors may pull out, worsening the situation."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global risk appetite decreases, gold is seen as a safe haven."
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If liquidity dries up, Bitcoin may face selling pressure, but it's not a clear safe-haven asset."
+        },
+        "uncertainty": "If the US extends financial support indefinitely, Argentina's economic challenges may be mitigated."
+      },
+      "evidence": {
+        "E3": "Yet figures out last week show that South America’s second-largest economy contracted",
+        "E4": "It needs to refinance more than $20bn of debt next year, including"
+      },
+      "analyzed_at": "2026-12-23T02:51:43Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -133,151 +314,28 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
+      "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+      "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-22T12:00:04Z",
+      "historical": null,
+      "read_at": "2026-12-23T02:51:43Z",
+      "body_sha256": "e72de5a863b859f5f0e594685e53970b62b66f7ae04cb92f6743abdafe7a77da",
+      "body_characters": 3885,
+      "model_context_characters": 3885,
+      "status": "Public body read; queued for AI"
+    },
+    {
       "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
       "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
       "publisher": "The Guardian Technology",
       "published_at": "2026-12-22T03:55:45Z",
       "historical": null,
-      "read_at": "2026-12-22T22:30:06Z",
+      "read_at": "2026-12-23T02:51:44Z",
       "body_sha256": "1c6ae8739dacb974c56a8d1d69e1f42216133a7de4dde12c71a3f07a1b13a10f",
       "body_characters": 4261,
       "model_context_characters": 4261,
       "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "publisher": "BBC Technology",
-      "published_at": "2026-12-21T15:54:41Z",
-      "historical": null,
-      "read_at": "2026-12-22T09:27:47Z",
-      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
-      "body_characters": 5633,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "China threatens measures against US laws to restrict AI chip exports, following Nvidia CEO's extramarital affair with a suspected Chinese spy.",
-        "evidence_ids": [
-          "E5",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: China threatens measures",
-          "financial_channel: If supply chain disruptions increase, ",
-          "asset_hypothesis: If geopolitical tensions rise"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If supply chain disruptions increase, gold may be seen as a safer haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If geopolitical tensions rise, Bitcoin may be seen as a hedge, but if risk appetite falls, it may underperform."
-        },
-        "uncertainty": "If the US and China resolve their issues through dialogue, China may not take any resolute measures."
-      },
-      "evidence": {
-        "E5": "China says it will take \"resolute measures\" as US Congress votes on",
-        "E4": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese"
-      },
-      "analyzed_at": "2026-12-22T09:29:55Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-21T15:07:24Z",
-      "historical": null,
-      "read_at": "2026-12-22T22:30:06Z",
-      "body_sha256": "78500210c8768568cd7d977f3a30941f9a53d83104d023c38ae85873d9ea1808",
-      "body_characters": 4355,
-      "model_context_characters": 4355,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-21T11:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-21T19:56:00Z",
-      "body_sha256": "282016c782f25f2021a90325e8a3f559ecafbf6eeaeccedfc0f690ff76341f34",
-      "body_characters": 2974,
-      "model_context_characters": 2974,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The European Central Bank updated its macroprudential policy strategy for the banking sector, focusing on capital buffers and borrower-based measures.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: ECB updates macroprudential policy",
-          "financial_channel: If risk appetite decreases, banks may hold more capital",
-          "asset_hypothesis: If systemic risks increase, capital buffers will be built"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global economic uncertainty rises, gold is seen as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, Bitcoin may underperform traditional safe-havens like gold."
-        },
-        "uncertainty": "If the banking sector remains resilient, the need for capital buffers may not materialize."
-      },
-      "evidence": {
-        "E1": "The European Central Bank (ECB) today published its updated macroprudential policy strategy",
-        "E2": "The primary objective of the updated strategy is to ensure that the"
-      },
-      "analyzed_at": "2026-12-21T19:58:09Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-18T08:12:12Z",
-      "historical": null,
-      "read_at": "2026-12-22T17:05:53Z",
-      "body_sha256": "b9efac2f55899f38d404fae0915cf57f63040de6683baecc806abc6900d78993",
-      "body_characters": 3294,
-      "model_context_characters": 3294,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The Bank of Japan raised its interest rate to 1.5% from 1.25%, ending the year with the most hikes since 1989.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: BoJ raises interest rate",
-          "financial_channel: If real yields increase, it may attract foreign investment.",
-          "asset_hypothesis: If risk appetite remains stable, gold may remain mixed."
-        ],
-        "gold": {
-          "direction": "mixed",
-          "condition": "If real yields increase, gold may face some selling pressure, but if risk appetite remains stable, gold may hold its value."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If liquidity improves, Bitcoin may see some inflows, but if risk appetite remains stable, Bitcoin may not react strongly."
-        },
-        "uncertainty": "If the yen does not strengthen significantly, the BoJ's rate hike may not effectively control inflation."
-      },
-      "evidence": {
-        "E1": "The BoJ, which raised its policy rate to 1.5% from 1.25%, is",
-        "E2": "The Bank of Japan (BoJ) has raised its interest rate for the"
-      },
-      "analyzed_at": "2026-12-19T01:39:36Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     }
   ]
 }

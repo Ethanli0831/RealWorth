@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-23T10:52:03Z",
-    "scan_started_at": "2026-12-23T10:42:52Z",
+    "checked_at": "2026-12-23T18:11:23Z",
+    "scan_started_at": "2026-12-23T18:05:51Z",
     "provider_requested": "local",
     "article_reads": 9,
-    "ai_interpretations": 6,
-    "new_interpretations": 0,
+    "ai_interpretations": 4,
+    "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,16 +19,113 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-23T14:22:17Z",
+      "historical": null,
+      "read_at": "2026-12-23T18:05:52Z",
+      "body_sha256": "ac3cc6e74df4073851cf7f8cf429b34219e81aff19ef41a17c0dc421779355b2",
+      "body_characters": 3000,
+      "model_context_characters": 3000,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Oil prices fell after Trump stated no immediate plans for strikes on Iran, bringing Brent crude to $90.51 a barrel.",
+        "evidence_ids": [
+          "E3",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Trump stated no immediate plans for strikes on Iran",
+          "financial_channel: If geopolitical tensions ease, demand for oil may decrease",
+          "asset_hypothesis: If geopolitical tensions ease, oil prices may fall"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If geopolitical tensions ease, gold may be seen as less of a safe-haven"
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If geopolitical tensions ease, risk appetite may shift, but liquidity remains a concern"
+        },
+        "uncertainty": "If Iran escalates tensions further, oil prices could rise again."
+      },
+      "evidence": {
+        "E3": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing",
+        "E4": "The price of oil has fallen after Donald Trump said there were"
+      },
+      "analyzed_at": "2026-12-23T18:07:40Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
       "title": "Why TV prices are beating inflation",
       "publisher": "BBC Business",
       "published_at": "2026-12-23T00:01:37Z",
       "historical": null,
-      "read_at": "2026-12-23T10:42:53Z",
+      "read_at": "2026-12-23T18:07:41Z",
       "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
       "body_characters": 6273,
       "model_context_characters": 4500,
       "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "title": "Philip R. Lane: The December 2026 monetary policy decision",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-21T00:00:00Z",
+      "historical": null,
+      "status": "Unavailable: No readable article container"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+      "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-22T12:00:04Z",
+      "historical": null,
+      "read_at": "2026-12-23T18:11:22Z",
+      "body_sha256": "e72de5a863b859f5f0e594685e53970b62b66f7ae04cb92f6743abdafe7a77da",
+      "body_characters": 3885,
+      "model_context_characters": 3885,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-23T17:14:53Z",
+      "historical": null,
+      "read_at": "2026-12-23T18:11:22Z",
+      "body_sha256": "1deb7baff7a50cdc2d8980201fd7724c100dd7430d595605cd4c9239429f01ae",
+      "body_characters": 4583,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-23T14:38:20Z",
+      "historical": null,
+      "read_at": "2026-12-23T18:11:22Z",
+      "body_sha256": "f5d95be41f87e43e79bfb6147d2155fa6c53a95fd96e746fc3f08bddd528d639",
+      "body_characters": 3412,
+      "model_context_characters": 3412,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-23T12:36:17Z",
+      "historical": null,
+      "read_at": "2026-12-23T18:11:23Z",
+      "body_sha256": "b7200d60b6c2a5bfaf9e4ff8447c9e8a3b2d2ff143cc9e01918fd5a07bb3ac2f",
+      "body_characters": 4665,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
@@ -40,7 +137,7 @@
       "body_sha256": "4303ea1b352b03bbbd6e9a4c0839c29219c96d5643f7fa529229f99752d4fa77",
       "body_characters": 3892,
       "model_context_characters": 3892,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "Argentina's economy contracted, despite promises of economic freedom and prosperity under President Javier Milei.",
         "evidence_ids": [
@@ -70,30 +167,6 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
-      "title": "Gold poised for worst year since 2013 and first annual fall in four years",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-22T12:00:04Z",
-      "historical": null,
-      "read_at": "2026-12-23T10:47:47Z",
-      "body_sha256": "e72de5a863b859f5f0e594685e53970b62b66f7ae04cb92f6743abdafe7a77da",
-      "body_characters": 3885,
-      "model_context_characters": 3885,
-      "status": "Unavailable: AI numerical statements require exact cited source support"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
-      "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-22T03:55:45Z",
-      "historical": null,
-      "read_at": "2026-12-23T10:52:01Z",
-      "body_sha256": "1c6ae8739dacb974c56a8d1d69e1f42216133a7de4dde12c71a3f07a1b13a10f",
-      "body_characters": 4261,
-      "model_context_characters": 4261,
-      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
@@ -176,137 +249,6 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-22T11:42:30Z",
-      "historical": null,
-      "read_at": "2026-12-22T17:06:40Z",
-      "body_sha256": "0053bfbd2577453354a1c71c4d12382f14c6a01d968bc650a89370e2c2689159",
-      "body_characters": 6968,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "US Congress passes AI chip export restrictions following the Nvidia scandal.",
-        "evidence_ids": [
-          "E4",
-          "E5"
-        ],
-        "chain": [
-          "reported_event: US Congress passes AI chip export restrictions",
-          "financial_channel: If supply chain disruptions occur, it could affect chip availability.",
-          "asset_hypothesis: If chip supply is restricted, it could impact tech companies' operations."
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If trade tensions escalate, gold may be seen as a safe-haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If tech companies face supply chain issues, Bitcoin may be seen as an alternative hedge, but if tensions ease, Bitcoin's appeal may wane."
-        },
-        "uncertainty": "China's countermeasures could lead to a relaxation of export controls if tensions are resolved."
-      },
-      "evidence": {
-        "E4": "The legislation comes after Nvidia's Jensen Huang admitted having an affair with",
-        "E5": "China and the European Union have criticised new US laws that will"
-      },
-      "analyzed_at": "2026-12-22T17:09:33Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-21T15:07:24Z",
-      "historical": null,
-      "read_at": "2026-12-23T02:46:39Z",
-      "body_sha256": "78500210c8768568cd7d977f3a30941f9a53d83104d023c38ae85873d9ea1808",
-      "body_characters": 4355,
-      "model_context_characters": 4355,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The EU and UK agreed to suspend tariffs on each other’s electric vehicle exports for two years.",
-        "evidence_ids": [
-          "E3",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: EU and UK suspend tariffs on EV exports",
-          "financial_channel: If supply chain costs decrease, then",
-          "asset_hypothesis: If car manufacturers benefit, then"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If the suspension reduces supply chain costs, then car manufacturers may invest more, boosting demand for gold as a hedge."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If car manufacturers benefit, they may have more liquidity to invest in Bitcoin or other assets."
-        },
-        "uncertainty": "If the Chinese market continues to compete aggressively, the suspension may not significantly impact the EU and UK car industries."
-      },
-      "evidence": {
-        "E3": "The EU and the UK have agreed to suspend tariffs on each",
-        "E4": "Mike Hawes, the chief executive of the UK’s Society of Motor Manufacturers"
-      },
-      "analyzed_at": "2026-12-23T02:49:27Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
-      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-19T14:00:39Z",
-      "historical": null,
-      "read_at": "2026-12-23T02:45:45Z",
-      "body_sha256": "368b8402620fc5cff4879aacd4ba8dba4b6a258551d03adef89e32ec2a11c59a",
-      "body_characters": 7166,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Elliot Callender, 22, ended a 25-day hunger strike in front of Anthropic's headquarters in San Francisco to protest AI safety standards.",
-        "evidence_ids": [
-          "E7",
-          "E8"
-        ],
-        "chain": [
-          "reported_event: Hunger strike ends",
-          "financial_channel: If risk appetite decreases, liquidity may improve",
-          "asset_hypothesis: If investors seek safety, gold may rise"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If risk appetite decreases, investors may seek safety in gold."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, liquidity may improve, but Bitcoin is not a clear safe-haven."
-        },
-        "uncertainty": "If AI safety concerns ease, the protest may not significantly impact financial markets."
-      },
-      "evidence": {
-        "E7": "Elliot Callender had been stationed on a busy street corner in downtown",
-        "E8": "Next to him a sign read: “Hunger strike: day 25.”"
-      },
-      "analyzed_at": "2026-12-20T22:44:22Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-      "title": "Philip R. Lane: The December 2026 monetary policy decision",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-21T00:00:00Z",
-      "historical": null,
-      "status": "Unavailable: No readable article container"
     }
   ]
 }

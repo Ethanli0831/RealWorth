@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-23T03:26:23Z",
-    "record_count": 219,
+    "updated_at": "2026-12-23T17:38:08Z",
+    "record_count": 223,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -6403,6 +6403,122 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "9a2ffd59c431d0a09d6019198f091a875a39a8cbb250ea70605a7b02fe26e350"
+    },
+    {
+      "id": "924ab776d4bab8434821086b",
+      "first_observed_at": "2026-12-23T17:38:08Z",
+      "snapshot": {
+        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+        "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-23T17:14:53Z",
+        "categories": [
+          "ai_regulation",
+          "trade"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "b610c8f0b7aaef76dc5c784839a6b421855c0f6a8538fb5858ccb6527972ee23",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "807ae27b5c67e07be6c187e15375350503e065d925a5fe23bf787ac7cc592df8"
+    },
+    {
+      "id": "ecfba99666a33a94c60680fb",
+      "first_observed_at": "2026-12-23T17:38:08Z",
+      "snapshot": {
+        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+        "publisher": "The Guardian Business",
+        "published_at": "2026-12-23T14:38:20Z",
+        "categories": [
+          "ai_economics"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "99fa17b2b75c805dc4040c307183a9b484aae37a8f93aa087665508cab945de7",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "9907ae8144631860f9cccd8e94d6dc229165e936f5bba53963038d73e8797d0b"
+    },
+    {
+      "id": "6cadff3c61ff6766128e5f3e",
+      "first_observed_at": "2026-12-23T17:38:08Z",
+      "snapshot": {
+        "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+        "publisher": "The Guardian Business",
+        "published_at": "2026-12-23T14:22:17Z",
+        "categories": [
+          "energy"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "14f90628ab3239efaf1f31d9cc6fe7814474300b06341751a8092c451cbeeb4d"
+    },
+    {
+      "id": "8208c95469da8e416256ceff",
+      "first_observed_at": "2026-12-23T17:38:08Z",
+      "snapshot": {
+        "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+        "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business",
+        "published_at": "2026-12-23T12:36:17Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Proposal or possibility reported; not enacted law",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "65768c0092e47dfd463adfac41e796fc83c7a32fd1e1eef5bb8ec73b0d0235c9"
     }
   ]
 }

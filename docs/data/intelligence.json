@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-23T02:51:44Z",
-    "scan_started_at": "2026-12-23T02:46:38Z",
+    "checked_at": "2026-12-23T10:52:03Z",
+    "scan_started_at": "2026-12-23T10:42:52Z",
     "provider_requested": "local",
     "article_reads": 9,
-    "ai_interpretations": 7,
-    "new_interpretations": 2,
+    "ai_interpretations": 6,
+    "new_interpretations": 0,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -17,6 +17,83 @@
       "published_at": null,
       "historical": true,
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "title": "Why TV prices are beating inflation",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-23T00:01:37Z",
+      "historical": null,
+      "read_at": "2026-12-23T10:42:53Z",
+      "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
+      "body_characters": 6273,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+      "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
+      "publisher": "The Guardian US Politics",
+      "published_at": "2026-12-22T18:25:10Z",
+      "historical": null,
+      "read_at": "2026-12-23T10:41:48Z",
+      "body_sha256": "4303ea1b352b03bbbd6e9a4c0839c29219c96d5643f7fa529229f99752d4fa77",
+      "body_characters": 3892,
+      "model_context_characters": 3892,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Argentina's economy contracted, despite promises of economic freedom and prosperity under President Javier Milei.",
+        "evidence_ids": [
+          "E3",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Argentina's economy contracted",
+          "financial_channel: If funding costs increase, debt refinancing becomes more challenging.",
+          "asset_hypothesis: If risk appetite decreases, investors may pull out, worsening the situation."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global risk appetite decreases, gold is seen as a safe haven."
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If liquidity dries up, Bitcoin may face selling pressure, but it's not a clear safe-haven asset."
+        },
+        "uncertainty": "If the US extends financial support indefinitely, Argentina's economic challenges may be mitigated."
+      },
+      "evidence": {
+        "E3": "Yet figures out last week show that South America’s second-largest economy contracted",
+        "E4": "It needs to refinance more than $20bn of debt next year, including"
+      },
+      "analyzed_at": "2026-12-23T02:51:43Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+      "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-22T12:00:04Z",
+      "historical": null,
+      "read_at": "2026-12-23T10:47:47Z",
+      "body_sha256": "e72de5a863b859f5f0e594685e53970b62b66f7ae04cb92f6743abdafe7a77da",
+      "body_characters": 3885,
+      "model_context_characters": 3885,
+      "status": "Unavailable: AI numerical statements require exact cited source support"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+      "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-22T03:55:45Z",
+      "historical": null,
+      "read_at": "2026-12-23T10:52:01Z",
+      "body_sha256": "1c6ae8739dacb974c56a8d1d69e1f42216133a7de4dde12c71a3f07a1b13a10f",
+      "body_characters": 4261,
+      "model_context_characters": 4261,
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
@@ -101,42 +178,42 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "publisher": "BBC Business",
-      "published_at": "2026-12-18T08:12:12Z",
+      "published_at": "2026-12-22T11:42:30Z",
       "historical": null,
-      "read_at": "2026-12-23T02:45:45Z",
-      "body_sha256": "b9efac2f55899f38d404fae0915cf57f63040de6683baecc806abc6900d78993",
-      "body_characters": 3294,
-      "model_context_characters": 3294,
+      "read_at": "2026-12-22T17:06:40Z",
+      "body_sha256": "0053bfbd2577453354a1c71c4d12382f14c6a01d968bc650a89370e2c2689159",
+      "body_characters": 6968,
+      "model_context_characters": 4500,
       "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
-        "summary": "The Bank of Japan raised its interest rate to 1.5% from 1.25%, ending the year with the most hikes since 1989.",
+        "summary": "US Congress passes AI chip export restrictions following the Nvidia scandal.",
         "evidence_ids": [
-          "E1",
-          "E2"
+          "E4",
+          "E5"
         ],
         "chain": [
-          "reported_event: BoJ raises interest rate",
-          "financial_channel: If real yields increase, it may attract foreign investment.",
-          "asset_hypothesis: If risk appetite remains stable, gold may remain mixed."
+          "reported_event: US Congress passes AI chip export restrictions",
+          "financial_channel: If supply chain disruptions occur, it could affect chip availability.",
+          "asset_hypothesis: If chip supply is restricted, it could impact tech companies' operations."
         ],
         "gold": {
-          "direction": "mixed",
-          "condition": "If real yields increase, gold may face some selling pressure, but if risk appetite remains stable, gold may hold its value."
+          "direction": "up",
+          "condition": "If trade tensions escalate, gold may be seen as a safe-haven."
         },
         "bitcoin": {
-          "direction": "unclear",
-          "condition": "If liquidity improves, Bitcoin may see some inflows, but if risk appetite remains stable, Bitcoin may not react strongly."
+          "direction": "mixed",
+          "condition": "If tech companies face supply chain issues, Bitcoin may be seen as an alternative hedge, but if tensions ease, Bitcoin's appeal may wane."
         },
-        "uncertainty": "If the yen does not strengthen significantly, the BoJ's rate hike may not effectively control inflation."
+        "uncertainty": "China's countermeasures could lead to a relaxation of export controls if tensions are resolved."
       },
       "evidence": {
-        "E1": "The BoJ, which raised its policy rate to 1.5% from 1.25%, is",
-        "E2": "The Bank of Japan (BoJ) has raised its interest rate for the"
+        "E4": "The legislation comes after Nvidia's Jensen Huang admitted having an affair with",
+        "E5": "China and the European Union have criticised new US laws that will"
       },
-      "analyzed_at": "2026-12-19T01:39:36Z",
+      "analyzed_at": "2026-12-22T17:09:33Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
@@ -151,7 +228,7 @@
       "body_sha256": "78500210c8768568cd7d977f3a30941f9a53d83104d023c38ae85873d9ea1808",
       "body_characters": 4355,
       "model_context_characters": 4355,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "The EU and UK agreed to suspend tariffs on each other’s electric vehicle exports for two years.",
         "evidence_ids": [
@@ -230,112 +307,6 @@
       "published_at": "2026-12-21T00:00:00Z",
       "historical": null,
       "status": "Unavailable: No readable article container"
-    },
-    {
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
-      "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
-      "publisher": "The Guardian US Politics",
-      "published_at": "2026-12-22T18:25:10Z",
-      "historical": null,
-      "read_at": "2026-12-23T02:49:29Z",
-      "body_sha256": "4303ea1b352b03bbbd6e9a4c0839c29219c96d5643f7fa529229f99752d4fa77",
-      "body_characters": 3892,
-      "model_context_characters": 3892,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "Argentina's economy contracted, despite promises of economic freedom and prosperity under President Javier Milei.",
-        "evidence_ids": [
-          "E3",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: Argentina's economy contracted",
-          "financial_channel: If funding costs increase, debt refinancing becomes more challenging.",
-          "asset_hypothesis: If risk appetite decreases, investors may pull out, worsening the situation."
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global risk appetite decreases, gold is seen as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If liquidity dries up, Bitcoin may face selling pressure, but it's not a clear safe-haven asset."
-        },
-        "uncertainty": "If the US extends financial support indefinitely, Argentina's economic challenges may be mitigated."
-      },
-      "evidence": {
-        "E3": "Yet figures out last week show that South America’s second-largest economy contracted",
-        "E4": "It needs to refinance more than $20bn of debt next year, including"
-      },
-      "analyzed_at": "2026-12-23T02:51:43Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-22T11:42:30Z",
-      "historical": null,
-      "read_at": "2026-12-22T17:06:40Z",
-      "body_sha256": "0053bfbd2577453354a1c71c4d12382f14c6a01d968bc650a89370e2c2689159",
-      "body_characters": 6968,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "US Congress passes AI chip export restrictions following the Nvidia scandal.",
-        "evidence_ids": [
-          "E4",
-          "E5"
-        ],
-        "chain": [
-          "reported_event: US Congress passes AI chip export restrictions",
-          "financial_channel: If supply chain disruptions occur, it could affect chip availability.",
-          "asset_hypothesis: If chip supply is restricted, it could impact tech companies' operations."
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If trade tensions escalate, gold may be seen as a safe-haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If tech companies face supply chain issues, Bitcoin may be seen as an alternative hedge, but if tensions ease, Bitcoin's appeal may wane."
-        },
-        "uncertainty": "China's countermeasures could lead to a relaxation of export controls if tensions are resolved."
-      },
-      "evidence": {
-        "E4": "The legislation comes after Nvidia's Jensen Huang admitted having an affair with",
-        "E5": "China and the European Union have criticised new US laws that will"
-      },
-      "analyzed_at": "2026-12-22T17:09:33Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
-      "title": "Gold poised for worst year since 2013 and first annual fall in four years",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-22T12:00:04Z",
-      "historical": null,
-      "read_at": "2026-12-23T02:51:43Z",
-      "body_sha256": "e72de5a863b859f5f0e594685e53970b62b66f7ae04cb92f6743abdafe7a77da",
-      "body_characters": 3885,
-      "model_context_characters": 3885,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
-      "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-22T03:55:45Z",
-      "historical": null,
-      "read_at": "2026-12-23T02:51:44Z",
-      "body_sha256": "1c6ae8739dacb974c56a8d1d69e1f42216133a7de4dde12c71a3f07a1b13a10f",
-      "body_characters": 4261,
-      "model_context_characters": 4261,
-      "status": "Public body read; queued for AI"
     }
   ]
 }

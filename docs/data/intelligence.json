@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-23T23:32:36Z",
-    "scan_started_at": "2026-12-23T23:24:47Z",
+    "checked_at": "2026-12-24T03:47:42Z",
+    "scan_started_at": "2026-12-24T03:37:02Z",
     "provider_requested": "local",
     "article_reads": 9,
     "ai_interpretations": 4,
-    "new_interpretations": 1,
+    "new_interpretations": 0,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,12 +19,94 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "publisher": "BBC Technology",
+      "published_at": "2026-12-21T15:54:41Z",
+      "historical": null,
+      "read_at": "2026-12-24T03:36:28Z",
+      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
+      "body_characters": 5633,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "China threatens measures against US laws to restrict AI chip exports, following Nvidia CEO's extramarital affair with a suspected Chinese spy.",
+        "evidence_ids": [
+          "E5",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: China threatens measures",
+          "financial_channel: If supply chain disruptions increase, ",
+          "asset_hypothesis: If geopolitical tensions rise"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If supply chain disruptions increase, gold may be seen as a safer haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If geopolitical tensions rise, Bitcoin may be seen as a hedge, but if risk appetite falls, it may underperform."
+        },
+        "uncertainty": "If the US and China resolve their issues through dialogue, China may not take any resolute measures."
+      },
+      "evidence": {
+        "E5": "China says it will take \"resolute measures\" as US Congress votes on",
+        "E4": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese"
+      },
+      "analyzed_at": "2026-12-22T09:29:55Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-21T11:00:00Z",
+      "historical": null,
+      "read_at": "2026-12-24T03:36:29Z",
+      "body_sha256": "282016c782f25f2021a90325e8a3f559ecafbf6eeaeccedfc0f690ff76341f34",
+      "body_characters": 2974,
+      "model_context_characters": 2974,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "The European Central Bank updated its macroprudential policy strategy for the banking sector, focusing on capital buffers and borrower-based measures.",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: ECB updates macroprudential policy",
+          "financial_channel: If risk appetite decreases, banks may hold more capital",
+          "asset_hypothesis: If systemic risks increase, capital buffers will be built"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global economic uncertainty rises, gold is seen as a safe haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, Bitcoin may underperform traditional safe-havens like gold."
+        },
+        "uncertainty": "If the banking sector remains resilient, the need for capital buffers may not materialize."
+      },
+      "evidence": {
+        "E1": "The European Central Bank (ECB) today published its updated macroprudential policy strategy",
+        "E2": "The primary objective of the updated strategy is to ensure that the"
+      },
+      "analyzed_at": "2026-12-21T19:58:09Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
       "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
       "publisher": "The Guardian Business",
       "published_at": "2026-12-23T14:22:17Z",
       "historical": null,
-      "read_at": "2026-12-23T23:24:48Z",
+      "read_at": "2026-12-24T03:36:29Z",
       "body_sha256": "34931b188758ecd30512ac24a5d5a6c16fea55313099017582de11d7f1232936",
       "body_characters": 2967,
       "model_context_characters": 2967,
@@ -65,7 +147,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-23T00:01:37Z",
       "historical": null,
-      "read_at": "2026-12-23T23:27:20Z",
+      "read_at": "2026-12-24T03:37:03Z",
       "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
       "body_characters": 6273,
       "model_context_characters": 4500,
@@ -85,11 +167,11 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-22T12:00:04Z",
       "historical": null,
-      "read_at": "2026-12-23T23:32:36Z",
+      "read_at": "2026-12-24T03:42:48Z",
       "body_sha256": "e72de5a863b859f5f0e594685e53970b62b66f7ae04cb92f6743abdafe7a77da",
       "body_characters": 3885,
       "model_context_characters": 3885,
-      "status": "Public body read; queued for AI"
+      "status": "Unavailable: AI numerical statements require exact cited source support"
     },
     {
       "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
@@ -97,7 +179,7 @@
       "publisher": "The Guardian Technology",
       "published_at": "2026-12-23T17:14:53Z",
       "historical": null,
-      "read_at": "2026-12-23T23:32:36Z",
+      "read_at": "2026-12-24T03:47:41Z",
       "body_sha256": "1deb7baff7a50cdc2d8980201fd7724c100dd7430d595605cd4c9239429f01ae",
       "body_characters": 4583,
       "model_context_characters": 4500,
@@ -109,7 +191,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-23T14:38:20Z",
       "historical": null,
-      "read_at": "2026-12-23T23:32:36Z",
+      "read_at": "2026-12-24T03:47:42Z",
       "body_sha256": "f5d95be41f87e43e79bfb6147d2155fa6c53a95fd96e746fc3f08bddd528d639",
       "body_characters": 3412,
       "model_context_characters": 3412,
@@ -121,7 +203,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-23T12:36:17Z",
       "historical": null,
-      "read_at": "2026-12-23T23:32:36Z",
+      "read_at": "2026-12-24T03:47:42Z",
       "body_sha256": "b7200d60b6c2a5bfaf9e4ff8447c9e8a3b2d2ff143cc9e01918fd5a07bb3ac2f",
       "body_characters": 4665,
       "model_context_characters": 4500,
@@ -164,88 +246,6 @@
         "E4": "It needs to refinance more than $20bn of debt next year, including"
       },
       "analyzed_at": "2026-12-23T02:51:43Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "publisher": "BBC Technology",
-      "published_at": "2026-12-21T15:54:41Z",
-      "historical": null,
-      "read_at": "2026-12-23T02:45:43Z",
-      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
-      "body_characters": 5633,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "China threatens measures against US laws to restrict AI chip exports, following Nvidia CEO's extramarital affair with a suspected Chinese spy.",
-        "evidence_ids": [
-          "E5",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: China threatens measures",
-          "financial_channel: If supply chain disruptions increase, ",
-          "asset_hypothesis: If geopolitical tensions rise"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If supply chain disruptions increase, gold may be seen as a safer haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If geopolitical tensions rise, Bitcoin may be seen as a hedge, but if risk appetite falls, it may underperform."
-        },
-        "uncertainty": "If the US and China resolve their issues through dialogue, China may not take any resolute measures."
-      },
-      "evidence": {
-        "E5": "China says it will take \"resolute measures\" as US Congress votes on",
-        "E4": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese"
-      },
-      "analyzed_at": "2026-12-22T09:29:55Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-21T11:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-23T02:45:45Z",
-      "body_sha256": "282016c782f25f2021a90325e8a3f559ecafbf6eeaeccedfc0f690ff76341f34",
-      "body_characters": 2974,
-      "model_context_characters": 2974,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The European Central Bank updated its macroprudential policy strategy for the banking sector, focusing on capital buffers and borrower-based measures.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: ECB updates macroprudential policy",
-          "financial_channel: If risk appetite decreases, banks may hold more capital",
-          "asset_hypothesis: If systemic risks increase, capital buffers will be built"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global economic uncertainty rises, gold is seen as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, Bitcoin may underperform traditional safe-havens like gold."
-        },
-        "uncertainty": "If the banking sector remains resilient, the need for capital buffers may not materialize."
-      },
-      "evidence": {
-        "E1": "The European Central Bank (ECB) today published its updated macroprudential policy strategy",
-        "E2": "The primary objective of the updated strategy is to ensure that the"
-      },
-      "analyzed_at": "2026-12-21T19:58:09Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"

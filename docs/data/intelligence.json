@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-24T11:56:55Z",
-    "scan_started_at": "2026-12-24T11:51:47Z",
+    "checked_at": "2026-12-24T19:17:14Z",
+    "scan_started_at": "2026-12-24T19:08:16Z",
     "provider_requested": "local",
     "article_reads": 9,
-    "ai_interpretations": 6,
-    "new_interpretations": 2,
+    "ai_interpretations": 7,
+    "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,53 +19,12 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-23T17:14:53Z",
-      "historical": null,
-      "read_at": "2026-12-24T11:51:48Z",
-      "body_sha256": "1deb7baff7a50cdc2d8980201fd7724c100dd7430d595605cd4c9239429f01ae",
-      "body_characters": 4583,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "China is reportedly considering new rare earth export restrictions in retaliation for US curbs on AI chip access.",
-        "evidence_ids": [
-          "E5",
-          "E1"
-        ],
-        "chain": [
-          "reported_event: China considering new export restrictions",
-          "financial_channel: If supply is restricted, prices may rise",
-          "asset_hypothesis: If supply is restricted, alternative assets may be sought"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If supply is restricted, gold may be seen as a hedge against uncertainty."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If supply is restricted, Bitcoin may be seen as an alternative hedge, but demand could also decrease due to reduced risk appetite."
-        },
-        "uncertainty": "If the US and China reach a new trade agreement, these restrictions may not be implemented."
-      },
-      "evidence": {
-        "E5": "China is reportedly considering new rare earth export restrictions, including a possible",
-        "E1": "“US and potential Chinese policy moves could put foreign semiconductor toolmakers in"
-      },
-      "analyzed_at": "2026-12-24T11:54:39Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
       "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
       "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
       "publisher": "The Guardian Business",
       "published_at": "2026-12-23T14:38:20Z",
       "historical": null,
-      "read_at": "2026-12-24T11:54:39Z",
+      "read_at": "2026-12-24T19:07:18Z",
       "body_sha256": "f5d95be41f87e43e79bfb6147d2155fa6c53a95fd96e746fc3f08bddd528d639",
       "body_characters": 3412,
       "model_context_characters": 3412,
@@ -101,12 +60,155 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "title": "Why TV prices are beating inflation",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-23T00:01:37Z",
+      "historical": null,
+      "read_at": "2026-12-24T19:08:17Z",
+      "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
+      "body_characters": 6273,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "title": "Philip R. Lane: The December 2026 monetary policy decision",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-21T00:00:00Z",
+      "historical": null,
+      "status": "Unavailable: No readable article container"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-23T14:22:17Z",
+      "historical": null,
+      "read_at": "2026-12-24T19:07:21Z",
+      "body_sha256": "34931b188758ecd30512ac24a5d5a6c16fea55313099017582de11d7f1232936",
+      "body_characters": 2967,
+      "model_context_characters": 2967,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Oil prices fell after Trump stated no immediate plans for strikes on Iran, ending a five-day rise.",
+        "evidence_ids": [
+          "E3",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Trump stated no immediate plans for strikes on Iran",
+          "financial_channel: If geopolitical tensions ease, demand for oil may decrease",
+          "asset_hypothesis: If geopolitical tensions ease, oil prices may fall"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If geopolitical tensions ease, gold may be seen as less of a safe-haven"
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If geopolitical tensions ease, risk appetite may shift, but Bitcoin's role as a hedge is unclear"
+        },
+        "uncertainty": "If Trump changes his stance, oil prices could rise again."
+      },
+      "evidence": {
+        "E3": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run",
+        "E4": "The price of oil has fallen after Donald Trump said there were"
+      },
+      "analyzed_at": "2026-12-23T23:27:20Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+      "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-24T07:00:55Z",
+      "historical": null,
+      "read_at": "2026-12-24T19:13:17Z",
+      "body_sha256": "7e03f297a00119b7d7779cfbae07be9370f947c5a778488a73c4e81704853f22",
+      "body_characters": 3921,
+      "model_context_characters": 3921,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Western oil firms are expected to make over $200bn in profits this year due to soaring oil and gas prices triggered by the Iran conflict.",
+        "evidence_ids": [
+          "E4",
+          "E6"
+        ],
+        "chain": [
+          "reported_event: oil and gas prices soar",
+          "financial_channel: If oil prices rise, it can increase demand for gold as a hedge.",
+          "asset_hypothesis: If oil prices remain high, it could reduce risk appetite for Bitcoin."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If oil prices continue to rise, it may increase demand for gold as a hedge against inflation."
+        },
+        "bitcoin": {
+          "direction": "down",
+          "condition": "If oil prices stabilize and risk appetite improves, it could reduce demand for Bitcoin as a speculative asset."
+        },
+        "uncertainty": "If the Iran conflict ends and oil prices fall, it could reduce the demand for both gold and Bitcoin."
+      },
+      "evidence": {
+        "E4": "Western oil companies are expected to amass profits of more than $200bn",
+        "E6": "The Iran war caused the most severe disruption to global energy supplies"
+      },
+      "analyzed_at": "2026-12-24T19:17:14Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-23T17:14:53Z",
+      "historical": null,
+      "read_at": "2026-12-24T11:51:48Z",
+      "body_sha256": "1deb7baff7a50cdc2d8980201fd7724c100dd7430d595605cd4c9239429f01ae",
+      "body_characters": 4583,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "China is reportedly considering new rare earth export restrictions in retaliation for US curbs on AI chip access.",
+        "evidence_ids": [
+          "E5",
+          "E1"
+        ],
+        "chain": [
+          "reported_event: China considering new export restrictions",
+          "financial_channel: If supply is restricted, prices may rise",
+          "asset_hypothesis: If supply is restricted, alternative assets may be sought"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If supply is restricted, gold may be seen as a hedge against uncertainty."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If supply is restricted, Bitcoin may be seen as an alternative hedge, but demand could also decrease due to reduced risk appetite."
+        },
+        "uncertainty": "If the US and China reach a new trade agreement, these restrictions may not be implemented."
+      },
+      "evidence": {
+        "E5": "China is reportedly considering new rare earth export restrictions, including a possible",
+        "E1": "“US and potential Chinese policy moves could put foreign semiconductor toolmakers in"
+      },
+      "analyzed_at": "2026-12-24T11:54:39Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "publisher": "BBC Business",
       "published_at": "2026-12-23T12:36:17Z",
       "historical": null,
-      "read_at": "2026-12-24T11:56:53Z",
+      "read_at": "2026-12-24T19:17:14Z",
       "body_sha256": "b7200d60b6c2a5bfaf9e4ff8447c9e8a3b2d2ff143cc9e01918fd5a07bb3ac2f",
       "body_characters": 4665,
       "model_context_characters": 4500,
@@ -234,79 +336,6 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-23T14:22:17Z",
-      "historical": null,
-      "read_at": "2026-12-24T03:36:29Z",
-      "body_sha256": "34931b188758ecd30512ac24a5d5a6c16fea55313099017582de11d7f1232936",
-      "body_characters": 2967,
-      "model_context_characters": 2967,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Oil prices fell after Trump stated no immediate plans for strikes on Iran, ending a five-day rise.",
-        "evidence_ids": [
-          "E3",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: Trump stated no immediate plans for strikes on Iran",
-          "financial_channel: If geopolitical tensions ease, demand for oil may decrease",
-          "asset_hypothesis: If geopolitical tensions ease, oil prices may fall"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If geopolitical tensions ease, gold may be seen as less of a safe-haven"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If geopolitical tensions ease, risk appetite may shift, but Bitcoin's role as a hedge is unclear"
-        },
-        "uncertainty": "If Trump changes his stance, oil prices could rise again."
-      },
-      "evidence": {
-        "E3": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run",
-        "E4": "The price of oil has fallen after Donald Trump said there were"
-      },
-      "analyzed_at": "2026-12-23T23:27:20Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "title": "Why TV prices are beating inflation",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-23T00:01:37Z",
-      "historical": null,
-      "read_at": "2026-12-24T11:56:53Z",
-      "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
-      "body_characters": 6273,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-      "title": "Philip R. Lane: The December 2026 monetary policy decision",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-21T00:00:00Z",
-      "historical": null,
-      "status": "Unavailable: No readable article container"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
-      "title": "Gold poised for worst year since 2013 and first annual fall in four years",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-22T12:00:04Z",
-      "historical": null,
-      "read_at": "2026-12-24T11:56:55Z",
-      "body_sha256": "e72de5a863b859f5f0e594685e53970b62b66f7ae04cb92f6743abdafe7a77da",
-      "body_characters": 3885,
-      "model_context_characters": 3885,
-      "status": "Public body read; queued for AI"
     }
   ]
 }

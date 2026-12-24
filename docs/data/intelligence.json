@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-24T03:47:42Z",
-    "scan_started_at": "2026-12-24T03:37:02Z",
+    "checked_at": "2026-12-24T11:56:55Z",
+    "scan_started_at": "2026-12-24T11:51:47Z",
     "provider_requested": "local",
     "article_reads": 9,
-    "ai_interpretations": 4,
-    "new_interpretations": 0,
+    "ai_interpretations": 6,
+    "new_interpretations": 2,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -17,6 +17,141 @@
       "published_at": null,
       "historical": true,
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-23T17:14:53Z",
+      "historical": null,
+      "read_at": "2026-12-24T11:51:48Z",
+      "body_sha256": "1deb7baff7a50cdc2d8980201fd7724c100dd7430d595605cd4c9239429f01ae",
+      "body_characters": 4583,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "China is reportedly considering new rare earth export restrictions in retaliation for US curbs on AI chip access.",
+        "evidence_ids": [
+          "E5",
+          "E1"
+        ],
+        "chain": [
+          "reported_event: China considering new export restrictions",
+          "financial_channel: If supply is restricted, prices may rise",
+          "asset_hypothesis: If supply is restricted, alternative assets may be sought"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If supply is restricted, gold may be seen as a hedge against uncertainty."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If supply is restricted, Bitcoin may be seen as an alternative hedge, but demand could also decrease due to reduced risk appetite."
+        },
+        "uncertainty": "If the US and China reach a new trade agreement, these restrictions may not be implemented."
+      },
+      "evidence": {
+        "E5": "China is reportedly considering new rare earth export restrictions, including a possible",
+        "E1": "“US and potential Chinese policy moves could put foreign semiconductor toolmakers in"
+      },
+      "analyzed_at": "2026-12-24T11:54:39Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-23T14:38:20Z",
+      "historical": null,
+      "read_at": "2026-12-24T11:54:39Z",
+      "body_sha256": "f5d95be41f87e43e79bfb6147d2155fa6c53a95fd96e746fc3f08bddd528d639",
+      "body_characters": 3412,
+      "model_context_characters": 3412,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "US export controls on Nvidia chips have led to a glut in the secondhand GPU market, affecting collateralized debt worth billions of dollars.",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: US export controls on Nvidia chips",
+          "financial_channel: If supply of GPUs is disrupted, it affects collateralized debt",
+          "asset_hypothesis: If demand for GPUs remains high, their value will not drop"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If the economy weakens, investors may seek safety in gold."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If the glut in GPUs affects tech investment, Bitcoin may lose some appeal as a tech asset."
+        },
+        "uncertainty": "If the AI market collapses, the value of GPUs could drop, impacting collateralized debt."
+      },
+      "evidence": {
+        "E1": "Right now, billions of dollars’ worth of debt that has been sold",
+        "E2": "This includes debt issued by companies such as CoreWeave , which supplies"
+      },
+      "analyzed_at": "2026-12-24T11:56:52Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-23T12:36:17Z",
+      "historical": null,
+      "read_at": "2026-12-24T11:56:53Z",
+      "body_sha256": "b7200d60b6c2a5bfaf9e4ff8447c9e8a3b2d2ff143cc9e01918fd5a07bb3ac2f",
+      "body_characters": 4665,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+      "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
+      "publisher": "The Guardian US Politics",
+      "published_at": "2026-12-22T18:25:10Z",
+      "historical": null,
+      "read_at": "2026-12-23T10:41:48Z",
+      "body_sha256": "4303ea1b352b03bbbd6e9a4c0839c29219c96d5643f7fa529229f99752d4fa77",
+      "body_characters": 3892,
+      "model_context_characters": 3892,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Argentina's economy contracted, despite promises of economic freedom and prosperity under President Javier Milei.",
+        "evidence_ids": [
+          "E3",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Argentina's economy contracted",
+          "financial_channel: If funding costs increase, debt refinancing becomes more challenging.",
+          "asset_hypothesis: If risk appetite decreases, investors may pull out, worsening the situation."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global risk appetite decreases, gold is seen as a safe haven."
+        },
+        "bitcoin": {
+          "direction": "unclear",
+          "condition": "If liquidity dries up, Bitcoin may face selling pressure, but it's not a clear safe-haven asset."
+        },
+        "uncertainty": "If the US extends financial support indefinitely, Argentina's economic challenges may be mitigated."
+      },
+      "evidence": {
+        "E3": "Yet figures out last week show that South America’s second-largest economy contracted",
+        "E4": "It needs to refinance more than $20bn of debt next year, including"
+      },
+      "analyzed_at": "2026-12-23T02:51:43Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
@@ -110,7 +245,7 @@
       "body_sha256": "34931b188758ecd30512ac24a5d5a6c16fea55313099017582de11d7f1232936",
       "body_characters": 2967,
       "model_context_characters": 2967,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "Oil prices fell after Trump stated no immediate plans for strikes on Iran, ending a five-day rise.",
         "evidence_ids": [
@@ -147,11 +282,11 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-23T00:01:37Z",
       "historical": null,
-      "read_at": "2026-12-24T03:37:03Z",
+      "read_at": "2026-12-24T11:56:53Z",
       "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
       "body_characters": 6273,
       "model_context_characters": 4500,
-      "status": "Unavailable: AI reported event does not match the article topic"
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
@@ -167,88 +302,11 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-22T12:00:04Z",
       "historical": null,
-      "read_at": "2026-12-24T03:42:48Z",
+      "read_at": "2026-12-24T11:56:55Z",
       "body_sha256": "e72de5a863b859f5f0e594685e53970b62b66f7ae04cb92f6743abdafe7a77da",
       "body_characters": 3885,
       "model_context_characters": 3885,
-      "status": "Unavailable: AI numerical statements require exact cited source support"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-23T17:14:53Z",
-      "historical": null,
-      "read_at": "2026-12-24T03:47:41Z",
-      "body_sha256": "1deb7baff7a50cdc2d8980201fd7724c100dd7430d595605cd4c9239429f01ae",
-      "body_characters": 4583,
-      "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-23T14:38:20Z",
-      "historical": null,
-      "read_at": "2026-12-24T03:47:42Z",
-      "body_sha256": "f5d95be41f87e43e79bfb6147d2155fa6c53a95fd96e746fc3f08bddd528d639",
-      "body_characters": 3412,
-      "model_context_characters": 3412,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-23T12:36:17Z",
-      "historical": null,
-      "read_at": "2026-12-24T03:47:42Z",
-      "body_sha256": "b7200d60b6c2a5bfaf9e4ff8447c9e8a3b2d2ff143cc9e01918fd5a07bb3ac2f",
-      "body_characters": 4665,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
-      "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
-      "publisher": "The Guardian US Politics",
-      "published_at": "2026-12-22T18:25:10Z",
-      "historical": null,
-      "read_at": "2026-12-23T10:41:48Z",
-      "body_sha256": "4303ea1b352b03bbbd6e9a4c0839c29219c96d5643f7fa529229f99752d4fa77",
-      "body_characters": 3892,
-      "model_context_characters": 3892,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Argentina's economy contracted, despite promises of economic freedom and prosperity under President Javier Milei.",
-        "evidence_ids": [
-          "E3",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: Argentina's economy contracted",
-          "financial_channel: If funding costs increase, debt refinancing becomes more challenging.",
-          "asset_hypothesis: If risk appetite decreases, investors may pull out, worsening the situation."
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global risk appetite decreases, gold is seen as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If liquidity dries up, Bitcoin may face selling pressure, but it's not a clear safe-haven asset."
-        },
-        "uncertainty": "If the US extends financial support indefinitely, Argentina's economic challenges may be mitigated."
-      },
-      "evidence": {
-        "E3": "Yet figures out last week show that South America’s second-largest economy contracted",
-        "E4": "It needs to refinance more than $20bn of debt next year, including"
-      },
-      "analyzed_at": "2026-12-23T02:51:43Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     }
   ]
 }

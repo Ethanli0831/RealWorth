@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-23T17:38:08Z",
-    "record_count": 223,
+    "updated_at": "2026-12-24T16:48:41Z",
+    "record_count": 224,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -6519,6 +6519,36 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "65768c0092e47dfd463adfac41e796fc83c7a32fd1e1eef5bb8ec73b0d0235c9"
+    },
+    {
+      "id": "6093fb4a4002d08617a48fbc",
+      "first_observed_at": "2026-12-24T16:48:41Z",
+      "snapshot": {
+        "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+        "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+        "publisher": "The Guardian Business",
+        "published_at": "2026-12-24T07:00:55Z",
+        "categories": [
+          "energy"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "126f8e770313b5e3f7e11fde6f88e4bf64ed477af6efd421aaccf587b2f4beb4"
     }
   ]
 }

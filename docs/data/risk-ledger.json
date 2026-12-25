@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-24T16:48:41Z",
-    "record_count": 224,
+    "updated_at": "2026-12-25T01:56:01Z",
+    "record_count": 225,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -6549,6 +6549,34 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "126f8e770313b5e3f7e11fde6f88e4bf64ed477af6efd421aaccf587b2f4beb4"
+    },
+    {
+      "id": "2925d170a7ace025a1014ce4",
+      "first_observed_at": "2026-12-25T01:56:01Z",
+      "snapshot": {
+        "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-25T00:33:24Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "2e4b5d75c7a2d68338377de32089f9dc0c04a8631594e4f76d6a27206b999b4f"
     }
   ]
 }

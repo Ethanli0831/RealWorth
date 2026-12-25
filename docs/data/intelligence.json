@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checked_at": "2026-12-25T15:10:03Z",
-    "scan_started_at": "2026-12-25T15:02:30Z",
+    "checked_at": "2026-12-25T20:55:23Z",
+    "scan_started_at": "2026-12-25T20:48:04Z",
     "provider_requested": "local",
     "article_reads": 9,
     "ai_interpretations": 8,
@@ -19,12 +19,53 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-23T17:14:53Z",
+      "historical": null,
+      "read_at": "2026-12-25T20:46:49Z",
+      "body_sha256": "1deb7baff7a50cdc2d8980201fd7724c100dd7430d595605cd4c9239429f01ae",
+      "body_characters": 4583,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "China is reportedly considering new rare earth export restrictions in retaliation for US curbs on AI chip access.",
+        "evidence_ids": [
+          "E5",
+          "E1"
+        ],
+        "chain": [
+          "reported_event: China considering new export restrictions",
+          "financial_channel: If supply is restricted, prices may rise",
+          "asset_hypothesis: If supply is restricted, alternative assets may be sought"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If supply is restricted, gold may be seen as a hedge against uncertainty."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If supply is restricted, Bitcoin may be seen as an alternative hedge, but demand could also decrease due to reduced risk appetite."
+        },
+        "uncertainty": "If the US and China reach a new trade agreement, these restrictions may not be implemented."
+      },
+      "evidence": {
+        "E5": "China is reportedly considering new rare earth export restrictions, including a possible",
+        "E1": "“US and potential Chinese policy moves could put foreign semiconductor toolmakers in"
+      },
+      "analyzed_at": "2026-12-24T11:54:39Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
       "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
       "publisher": "The Guardian Business",
       "published_at": "2026-12-23T14:38:20Z",
       "historical": null,
-      "read_at": "2026-12-25T15:01:38Z",
+      "read_at": "2026-12-25T20:46:49Z",
       "body_sha256": "f5d95be41f87e43e79bfb6147d2155fa6c53a95fd96e746fc3f08bddd528d639",
       "body_characters": 3412,
       "model_context_characters": 3412,
@@ -65,7 +106,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-23T00:01:37Z",
       "historical": null,
-      "read_at": "2026-12-25T15:02:31Z",
+      "read_at": "2026-12-25T20:48:05Z",
       "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
       "body_characters": 6273,
       "model_context_characters": 4500,
@@ -80,42 +121,42 @@
       "status": "Unavailable: No readable article container"
     },
     {
-      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-23T14:22:17Z",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "title": "China warns of global economic chaos over US chip law",
+      "publisher": "BBC Technology",
+      "published_at": "2026-12-25T14:01:20Z",
       "historical": null,
-      "read_at": "2026-12-25T15:08:04Z",
-      "body_sha256": "34931b188758ecd30512ac24a5d5a6c16fea55313099017582de11d7f1232936",
-      "body_characters": 2967,
-      "model_context_characters": 2967,
+      "read_at": "2026-12-25T20:53:15Z",
+      "body_sha256": "58e027751b3d5b979eefe3214b1616b21f1ffcbfebdd7e67af528761e4232491",
+      "body_characters": 4908,
+      "model_context_characters": 4500,
       "status": "AI interpretation generated · not independently verified",
       "analysis": {
-        "summary": "Oil prices fell after Trump stated no immediate plans for strikes on Iran, ending a five-day rise.",
+        "summary": "China warns of global economic chaos due to new US chip export controls.",
         "evidence_ids": [
-          "E3",
-          "E4"
+          "E1",
+          "E2"
         ],
         "chain": [
-          "reported_event: Trump stated no immediate plans for strikes on Iran",
-          "financial_channel: If geopolitical tensions ease, supply risks decrease",
-          "asset_hypothesis: If supply risks decrease, oil prices will fall"
+          "reported_event: US implements new chip export controls",
+          "financial_channel: If supply chains are disrupted, global trade may decline",
+          "asset_hypothesis: If AI development is hindered, tech innovation may slow"
         ],
         "gold": {
           "direction": "up",
-          "condition": "If geopolitical tensions ease, gold may be seen as less of a safe haven."
+          "condition": "If supply chain disruptions occur, gold may be seen as a safe haven."
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If risk appetite increases, Bitcoin may see gains; if oil prices fall, it may lose appeal as an alternative hedge."
+          "condition": "If tech innovation slows, Bitcoin may lose some appeal as an alternative hedge."
         },
-        "uncertainty": "If Trump changes his stance, oil prices could rise again."
+        "uncertainty": "If the US legislation is not implemented, global economic chaos may be avoided."
       },
       "evidence": {
-        "E3": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run",
-        "E4": "The price of oil has fallen after Donald Trump said there were"
+        "E1": "China has warned that new US controls on chip exports will lead",
+        "E2": "When it comes to the chips that make AI possible \"the US"
       },
-      "analyzed_at": "2026-12-25T15:10:03Z",
+      "analyzed_at": "2026-12-25T20:55:23Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
@@ -244,47 +285,6 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "publisher": "BBC Technology",
-      "published_at": "2026-12-21T15:54:41Z",
-      "historical": null,
-      "read_at": "2026-12-24T23:41:20Z",
-      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
-      "body_characters": 5633,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "China threatens measures against US laws to restrict AI chip exports, following Nvidia CEO's extramarital affair with a suspected Chinese spy.",
-        "evidence_ids": [
-          "E5",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: China threatens measures",
-          "financial_channel: If supply chain disruptions increase, ",
-          "asset_hypothesis: If geopolitical tensions rise"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If supply chain disruptions increase, gold may be seen as a safer haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If geopolitical tensions rise, Bitcoin may be seen as a hedge, but if risk appetite falls, it may underperform."
-        },
-        "uncertainty": "If the US and China resolve their issues through dialogue, China may not take any resolute measures."
-      },
-      "evidence": {
-        "E5": "China says it will take \"resolute measures\" as US Congress votes on",
-        "E4": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese"
-      },
-      "analyzed_at": "2026-12-22T09:29:55Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
       "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
       "publisher": "European Central Bank",
@@ -326,42 +326,42 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-23T17:14:53Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "publisher": "BBC Technology",
+      "published_at": "2026-12-21T15:54:41Z",
       "historical": null,
-      "read_at": "2026-12-24T23:41:23Z",
-      "body_sha256": "1deb7baff7a50cdc2d8980201fd7724c100dd7430d595605cd4c9239429f01ae",
-      "body_characters": 4583,
+      "read_at": "2026-12-24T23:41:20Z",
+      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
+      "body_characters": 5633,
       "model_context_characters": 4500,
       "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
-        "summary": "China is reportedly considering new rare earth export restrictions in retaliation for US curbs on AI chip access.",
+        "summary": "China threatens measures against US laws to restrict AI chip exports, following Nvidia CEO's extramarital affair with a suspected Chinese spy.",
         "evidence_ids": [
           "E5",
-          "E1"
+          "E4"
         ],
         "chain": [
-          "reported_event: China considering new export restrictions",
-          "financial_channel: If supply is restricted, prices may rise",
-          "asset_hypothesis: If supply is restricted, alternative assets may be sought"
+          "reported_event: China threatens measures",
+          "financial_channel: If supply chain disruptions increase, ",
+          "asset_hypothesis: If geopolitical tensions rise"
         ],
         "gold": {
           "direction": "up",
-          "condition": "If supply is restricted, gold may be seen as a hedge against uncertainty."
+          "condition": "If supply chain disruptions increase, gold may be seen as a safer haven."
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If supply is restricted, Bitcoin may be seen as an alternative hedge, but demand could also decrease due to reduced risk appetite."
+          "condition": "If geopolitical tensions rise, Bitcoin may be seen as a hedge, but if risk appetite falls, it may underperform."
         },
-        "uncertainty": "If the US and China reach a new trade agreement, these restrictions may not be implemented."
+        "uncertainty": "If the US and China resolve their issues through dialogue, China may not take any resolute measures."
       },
       "evidence": {
-        "E5": "China is reportedly considering new rare earth export restrictions, including a possible",
-        "E1": "“US and potential Chinese policy moves could put foreign semiconductor toolmakers in"
+        "E5": "China says it will take \"resolute measures\" as US Congress votes on",
+        "E4": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese"
       },
-      "analyzed_at": "2026-12-24T11:54:39Z",
+      "analyzed_at": "2026-12-22T09:29:55Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"

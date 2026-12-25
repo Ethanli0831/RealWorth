@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checked_at": "2026-12-25T06:56:19Z",
-    "scan_started_at": "2026-12-25T06:47:57Z",
+    "checked_at": "2026-12-25T15:10:03Z",
+    "scan_started_at": "2026-12-25T15:02:30Z",
     "provider_requested": "local",
     "article_reads": 9,
     "ai_interpretations": 8,
@@ -19,12 +19,53 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-23T14:38:20Z",
+      "historical": null,
+      "read_at": "2026-12-25T15:01:38Z",
+      "body_sha256": "f5d95be41f87e43e79bfb6147d2155fa6c53a95fd96e746fc3f08bddd528d639",
+      "body_characters": 3412,
+      "model_context_characters": 3412,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "US export controls on Nvidia chips have led to a glut in the secondhand GPU market, affecting collateralized debt worth billions of dollars.",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: US export controls on Nvidia chips",
+          "financial_channel: If supply of GPUs is disrupted, it affects collateralized debt",
+          "asset_hypothesis: If demand for GPUs remains high, their value will not drop"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If the economy weakens, investors may seek safety in gold."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If the glut in GPUs affects tech investment, Bitcoin may lose some appeal as a tech asset."
+        },
+        "uncertainty": "If the AI market collapses, the value of GPUs could drop, impacting collateralized debt."
+      },
+      "evidence": {
+        "E1": "Right now, billions of dollars’ worth of debt that has been sold",
+        "E2": "This includes debt issued by companies such as CoreWeave , which supplies"
+      },
+      "analyzed_at": "2026-12-24T11:56:52Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
       "title": "Why TV prices are beating inflation",
       "publisher": "BBC Business",
       "published_at": "2026-12-23T00:01:37Z",
       "historical": null,
-      "read_at": "2026-12-25T06:47:59Z",
+      "read_at": "2026-12-25T15:02:31Z",
       "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
       "body_characters": 6273,
       "model_context_characters": 4500,
@@ -39,6 +80,47 @@
       "status": "Unavailable: No readable article container"
     },
     {
+      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-23T14:22:17Z",
+      "historical": null,
+      "read_at": "2026-12-25T15:08:04Z",
+      "body_sha256": "34931b188758ecd30512ac24a5d5a6c16fea55313099017582de11d7f1232936",
+      "body_characters": 2967,
+      "model_context_characters": 2967,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Oil prices fell after Trump stated no immediate plans for strikes on Iran, ending a five-day rise.",
+        "evidence_ids": [
+          "E3",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Trump stated no immediate plans for strikes on Iran",
+          "financial_channel: If geopolitical tensions ease, supply risks decrease",
+          "asset_hypothesis: If supply risks decrease, oil prices will fall"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If geopolitical tensions ease, gold may be seen as less of a safe haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite increases, Bitcoin may see gains; if oil prices fall, it may lose appeal as an alternative hedge."
+        },
+        "uncertainty": "If Trump changes his stance, oil prices could rise again."
+      },
+      "evidence": {
+        "E3": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run",
+        "E4": "The price of oil has fallen after Donald Trump said there were"
+      },
+      "analyzed_at": "2026-12-25T15:10:03Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
       "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
       "publisher": "The Guardian Technology",
@@ -48,7 +130,7 @@
       "body_sha256": "f55195fd006b69294f4753878321ce09ef2a82e56955cc32b7130492126d0b78",
       "body_characters": 4896,
       "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "Trump will sign a bill to restrict Chinese access to advanced AI chips, following a US-China trade truce extension.",
         "evidence_ids": [
@@ -157,47 +239,6 @@
         "E6": "Researchers at AI safety group METR ran tests which indicated , external"
       },
       "analyzed_at": "2026-12-24T23:50:21Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
-      "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
-      "publisher": "The Guardian US Politics",
-      "published_at": "2026-12-22T18:25:10Z",
-      "historical": null,
-      "read_at": "2026-12-23T10:41:48Z",
-      "body_sha256": "4303ea1b352b03bbbd6e9a4c0839c29219c96d5643f7fa529229f99752d4fa77",
-      "body_characters": 3892,
-      "model_context_characters": 3892,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Argentina's economy contracted, despite promises of economic freedom and prosperity under President Javier Milei.",
-        "evidence_ids": [
-          "E3",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: Argentina's economy contracted",
-          "financial_channel: If funding costs increase, debt refinancing becomes more challenging.",
-          "asset_hypothesis: If risk appetite decreases, investors may pull out, worsening the situation."
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global risk appetite decreases, gold is seen as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "unclear",
-          "condition": "If liquidity dries up, Bitcoin may face selling pressure, but it's not a clear safe-haven asset."
-        },
-        "uncertainty": "If the US extends financial support indefinitely, Argentina's economic challenges may be mitigated."
-      },
-      "evidence": {
-        "E3": "Yet figures out last week show that South America’s second-largest economy contracted",
-        "E4": "It needs to refinance more than $20bn of debt next year, including"
-      },
-      "analyzed_at": "2026-12-23T02:51:43Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
@@ -321,47 +362,6 @@
         "E1": "“US and potential Chinese policy moves could put foreign semiconductor toolmakers in"
       },
       "analyzed_at": "2026-12-24T11:54:39Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-23T14:38:20Z",
-      "historical": null,
-      "read_at": "2026-12-24T23:41:21Z",
-      "body_sha256": "f5d95be41f87e43e79bfb6147d2155fa6c53a95fd96e746fc3f08bddd528d639",
-      "body_characters": 3412,
-      "model_context_characters": 3412,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "US export controls on Nvidia chips have led to a glut in the secondhand GPU market, affecting collateralized debt worth billions of dollars.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: US export controls on Nvidia chips",
-          "financial_channel: If supply of GPUs is disrupted, it affects collateralized debt",
-          "asset_hypothesis: If demand for GPUs remains high, their value will not drop"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If the economy weakens, investors may seek safety in gold."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If the glut in GPUs affects tech investment, Bitcoin may lose some appeal as a tech asset."
-        },
-        "uncertainty": "If the AI market collapses, the value of GPUs could drop, impacting collateralized debt."
-      },
-      "evidence": {
-        "E1": "Right now, billions of dollars’ worth of debt that has been sold",
-        "E2": "This includes debt issued by companies such as CoreWeave , which supplies"
-      },
-      "analyzed_at": "2026-12-24T11:56:52Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"

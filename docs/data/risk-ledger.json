@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-25T01:56:01Z",
-    "record_count": 225,
+    "updated_at": "2026-12-25T16:28:11Z",
+    "record_count": 226,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -6577,6 +6577,34 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "2e4b5d75c7a2d68338377de32089f9dc0c04a8631594e4f76d6a27206b999b4f"
+    },
+    {
+      "id": "989ee9f15e6e8375014a7a69",
+      "first_observed_at": "2026-12-25T16:28:11Z",
+      "snapshot": {
+        "title": "China warns of global economic chaos over US chip law",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Technology",
+        "published_at": "2026-12-25T14:01:20Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "1fc5f094591eae3482527245497bec5914d27cb5234459d9082ff0f4e3cdb9b6"
     }
   ]
 }

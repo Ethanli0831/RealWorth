@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-24T19:16:02.121542+00:00",
+    "checked_at": "2026-12-25T00:50:58.321960+00:00",
     "refresh": "Every four hours requested; source publication and GitHub delays apply.",
     "scope": "Selected free public sources. Missing/paid sources are not substituted with estimates."
   },
@@ -17,7 +17,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-24T19:16:02.121542+00:00",
+      "last_success": "2026-12-25T00:50:58.321960+00:00",
       "history": [
         {
           "date": "2026-10-22",
@@ -225,12 +225,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "Deribit BTC-PERPETUAL only; 8-hour funding is not annualised. Positive funding is not a directional forecast.",
       "unit": "% / 8 hours",
-      "value": 0.001087,
-      "period": "2026-12-24",
+      "value": 0.000369,
+      "period": "2026-12-25",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-24T19:16:02.121542+00:00",
+      "last_success": "2026-12-25T00:50:58.321960+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -471,11 +471,15 @@
         {
           "date": "2026-12-24",
           "value": 0.001087
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0.000369
         }
       ],
       "percentile": null,
       "percentile_minimum": 250,
-      "observations": 60
+      "observations": 61
     },
     {
       "id": "oi",
@@ -484,12 +488,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "USD notional can rise from price changes. One exchange does not measure all leverage.",
       "unit": "USD notional",
-      "value": 706553710.0,
-      "period": "2026-12-24",
+      "value": 701718600.0,
+      "period": "2026-12-25",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-24T19:16:02.121542+00:00",
+      "last_success": "2026-12-25T00:50:58.321960+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -730,11 +734,15 @@
         {
           "date": "2026-12-24",
           "value": 706553710.0
+        },
+        {
+          "date": "2026-12-25",
+          "value": 701718600.0
         }
       ],
       "percentile": null,
       "percentile_minimum": 250,
-      "observations": 60
+      "observations": 61
     },
     {
       "id": "dvol",
@@ -743,17 +751,13 @@
       "source": "https://docs.deribit.com/#public-get_volatility_index_data",
       "note": "Deribit DVOL is annualised implied volatility, not a price direction or an observed future outcome.",
       "unit": "% annualised IV",
-      "value": 63.93,
-      "period": "2026-12-23",
+      "value": 63.02,
+      "period": "2026-12-24",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-24T19:16:02.121542+00:00",
+      "last_success": "2026-12-25T00:50:58.321960+00:00",
       "history": [
-        {
-          "date": "2025-12-22",
-          "value": 45.09
-        },
         {
           "date": "2025-12-23",
           "value": 43.4
@@ -2217,9 +2221,13 @@
         {
           "date": "2026-12-23",
           "value": 63.93
+        },
+        {
+          "date": "2026-12-24",
+          "value": 63.02
         }
       ],
-      "percentile": 94.3,
+      "percentile": 94.0,
       "percentile_minimum": 250,
       "observations": 367
     },
@@ -2235,7 +2243,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-24T19:16:02.121542+00:00",
+      "last_success": "2026-12-25T00:50:58.321960+00:00",
       "history": [
         {
           "date": "2025-12-22",
@@ -3722,7 +3730,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-24T19:16:02.121542+00:00",
+      "last_success": "2026-12-25T00:50:58.321960+00:00",
       "history": [
         {
           "date": "2025-12-22",
@@ -5209,7 +5217,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-24T19:16:02.121542+00:00",
+      "last_success": "2026-12-25T00:50:58.321960+00:00",
       "history": [
         {
           "date": "2025-12-22",
@@ -6696,7 +6704,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-24T19:16:02.121542+00:00",
+      "last_success": "2026-12-25T00:50:58.321960+00:00",
       "history": [
         {
           "date": "2025-12-22",
@@ -8183,7 +8191,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-24T19:16:02.121542+00:00",
+      "last_success": "2026-12-25T00:50:58.321960+00:00",
       "history": [
         {
           "date": "2025-11-01",
@@ -8254,7 +8262,7 @@
       "status": "Fetched",
       "error": null,
       "stale": true,
-      "last_success": "2026-12-24T19:16:02.121542+00:00",
+      "last_success": "2026-12-25T00:50:58.321960+00:00",
       "history": [
         {
           "date": "2025-12-17",
@@ -9281,7 +9289,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2026-12-24T19:16:02.121542+00:00",
+      "last_success": "2026-12-25T00:50:58.321960+00:00",
       "history": [
         {
           "date": "2026-10-20",

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-12-25T01:56:01Z",
-    "source_checked_at": "2026-12-25T01:55:52Z",
+    "built_at": "2026-12-25T08:53:29Z",
+    "source_checked_at": "2026-12-25T08:53:18Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -313,34 +313,6 @@
       "id": "9f1d598e44ee8398aa71ba75",
       "first_observed_at": "2026-12-23T03:26:23Z",
       "digest": "9a2ffd59c431d0a09d6019198f091a875a39a8cbb250ea70605a7b02fe26e350"
-    },
-    {
-      "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
-      "publisher": "The Guardian US Politics",
-      "published_at": "2026-12-22T18:25:10Z",
-      "categories": [
-        "growth"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY",
-        "TLT"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "15fceee2932d3982f99570c393cee785424b5f365cd0711d789d44177099c20a",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "b0c8553cb512362a817ded87",
-      "first_observed_at": "2026-12-22T23:22:00Z",
-      "digest": "ba941908b16a1bbd254d9d5545abc2a9b2411eed7bd0237fed69af0e06eccd11"
     },
     {
       "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
@@ -880,8 +852,8 @@
         "Compare employment, spending and credit rather than relying on a single release.",
         "Review export/customer exposure and the scope of local policy support."
       ],
-      "event_count": 1,
-      "coverage": "Limited selected-headline coverage"
+      "event_count": 0,
+      "coverage": "No matching evidence in selected feeds; risk not ruled out"
     },
     {
       "id": "crypto_access",
@@ -1011,8 +983,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-12-25T01:56:01Z",
-      "attempted_at": "2026-12-25T01:56:01Z",
+      "last_success": "2026-12-25T08:53:29Z",
+      "attempted_at": "2026-12-25T08:53:29Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1302,7 +1274,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-12-25T01:56:01Z",
+      "attempted_at": "2026-12-25T08:53:29Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1314,47 +1286,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-25T01:55:52Z",
+      "checked_at": "2026-12-25T08:53:18Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-25T01:55:52Z",
+      "last_success": "2026-12-25T08:53:18Z",
       "matched": 0
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-25T01:55:52Z",
+      "checked_at": "2026-12-25T08:53:18Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-25T01:55:52Z",
+      "last_success": "2026-12-25T08:53:18Z",
       "matched": 8
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-25T01:55:52Z",
+      "checked_at": "2026-12-25T08:53:18Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-25T01:55:52Z",
+      "last_success": "2026-12-25T08:53:18Z",
       "matched": 7
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-25T01:55:52Z",
+      "checked_at": "2026-12-25T08:53:18Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-25T01:55:52Z",
+      "last_success": "2026-12-25T08:53:18Z",
       "matched": 6
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-25T01:55:52Z",
+      "checked_at": "2026-12-25T08:53:18Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1364,40 +1336,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-25T01:55:52Z",
+      "checked_at": "2026-12-25T08:53:18Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-25T01:55:52Z",
+      "last_success": "2026-12-25T08:53:18Z",
       "matched": 0
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-25T01:55:52Z",
+      "checked_at": "2026-12-25T08:53:18Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-25T01:55:52Z",
+      "last_success": "2026-12-25T08:53:18Z",
       "matched": 3
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-25T01:55:52Z",
+      "checked_at": "2026-12-25T08:53:18Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-25T01:55:52Z",
-      "matched": 1
+      "last_success": "2026-12-25T08:53:18Z",
+      "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-25T01:55:52Z",
+      "checked_at": "2026-12-25T08:53:18Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-25T01:55:52Z",
+      "last_success": "2026-12-25T08:53:18Z",
       "matched": 3
     }
   ],

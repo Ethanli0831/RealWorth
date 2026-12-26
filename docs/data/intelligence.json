@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checked_at": "2026-12-25T20:55:23Z",
-    "scan_started_at": "2026-12-25T20:48:04Z",
+    "checked_at": "2026-12-26T01:39:05Z",
+    "scan_started_at": "2026-12-26T01:31:37Z",
     "provider_requested": "local",
     "article_reads": 9,
     "ai_interpretations": 8,
@@ -24,7 +24,7 @@
       "publisher": "The Guardian Technology",
       "published_at": "2026-12-23T17:14:53Z",
       "historical": null,
-      "read_at": "2026-12-25T20:46:49Z",
+      "read_at": "2026-12-26T01:30:23Z",
       "body_sha256": "1deb7baff7a50cdc2d8980201fd7724c100dd7430d595605cd4c9239429f01ae",
       "body_characters": 4583,
       "model_context_characters": 4500,
@@ -65,7 +65,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-23T14:38:20Z",
       "historical": null,
-      "read_at": "2026-12-25T20:46:49Z",
+      "read_at": "2026-12-26T01:30:23Z",
       "body_sha256": "f5d95be41f87e43e79bfb6147d2155fa6c53a95fd96e746fc3f08bddd528d639",
       "body_characters": 3412,
       "model_context_characters": 3412,
@@ -101,18 +101,6 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "title": "Why TV prices are beating inflation",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-23T00:01:37Z",
-      "historical": null,
-      "read_at": "2026-12-25T20:48:05Z",
-      "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
-      "body_characters": 6273,
-      "model_context_characters": 4500,
-      "status": "Unavailable: AI reported event does not match the article topic"
-    },
-    {
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
       "title": "Philip R. Lane: The December 2026 monetary policy decision",
       "publisher": "European Central Bank",
@@ -121,12 +109,24 @@
       "status": "Unavailable: No readable article container"
     },
     {
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "title": "Why TV prices are beating inflation",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-23T00:01:37Z",
+      "historical": null,
+      "read_at": "2026-12-26T01:31:41Z",
+      "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
+      "body_characters": 6273,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "title": "China warns of global economic chaos over US chip law",
       "publisher": "BBC Technology",
       "published_at": "2026-12-25T14:01:20Z",
       "historical": null,
-      "read_at": "2026-12-25T20:53:15Z",
+      "read_at": "2026-12-26T01:30:26Z",
       "body_sha256": "58e027751b3d5b979eefe3214b1616b21f1ffcbfebdd7e67af528761e4232491",
       "body_characters": 4908,
       "model_context_characters": 4500,
@@ -167,37 +167,37 @@
       "publisher": "The Guardian Technology",
       "published_at": "2026-12-25T00:33:24Z",
       "historical": null,
-      "read_at": "2026-12-25T06:53:49Z",
-      "body_sha256": "f55195fd006b69294f4753878321ce09ef2a82e56955cc32b7130492126d0b78",
-      "body_characters": 4896,
+      "read_at": "2026-12-26T01:36:53Z",
+      "body_sha256": "a5b22aab7c0dffaba9349ac63abb9b3e20b3d1a8b9d219ea69c9e78e4e98ffcc",
+      "body_characters": 5367,
       "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
+      "status": "AI interpretation generated · not independently verified",
       "analysis": {
-        "summary": "Trump will sign a bill to restrict Chinese access to advanced AI chips, following a US-China trade truce extension.",
+        "summary": "US President Trump will sign a bill to restrict Chinese access to advanced AI chips, following a unanimous congressional approval.",
         "evidence_ids": [
-          "E7",
-          "E1"
+          "E2",
+          "E7"
         ],
         "chain": [
-          "reported_event: Trump will sign a bill",
-          "financial_channel: If supply chain tensions increase, gold may rise as a hedge.",
-          "asset_hypothesis: If geopolitical risks rise, gold may benefit as a safe-haven."
+          "reported_event: US Congress approves new chip export restrictions",
+          "financial_channel: If supply chain disruptions occur, it could affect global chip prices",
+          "asset_hypothesis: If chip prices rise, it could impact tech companies' profitability"
         ],
         "gold": {
           "direction": "up",
-          "condition": "If supply chain tensions increase, gold may rise as a hedge."
+          "condition": "If global tensions increase, investors may seek physical gold as a safe haven"
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If geopolitical risks rise, Bitcoin may see mixed reactions due to competing risk-appetite and liquidity channels."
+          "condition": "If tech companies face supply chain challenges, they may reduce Bitcoin investment for liquidity"
         },
-        "uncertainty": "If the US and China extend their trade truce, tensions may ease, reducing demand for gold as a safe-haven."
+        "uncertainty": "If the US and China extend their trade truce, tensions over chip technology may ease, reducing the need for restrictions."
       },
       "evidence": {
-        "E7": "Donald Trump said on Thursday that he would approve a crackdown on",
-        "E1": "Lyle Goldstein, an international affairs fellow and China specialist at Brown University,"
+        "E2": "The new US restrictions had been unanimously approved by Congress and prompted",
+        "E7": "Donald Trump said on Thursday that he would approve a crackdown on"
       },
-      "analyzed_at": "2026-12-25T06:56:19Z",
+      "analyzed_at": "2026-12-26T01:39:05Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
@@ -244,42 +244,42 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-23T12:36:17Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "publisher": "BBC Technology",
+      "published_at": "2026-12-21T15:54:41Z",
       "historical": null,
-      "read_at": "2026-12-24T23:47:50Z",
-      "body_sha256": "b7200d60b6c2a5bfaf9e4ff8447c9e8a3b2d2ff143cc9e01918fd5a07bb3ac2f",
-      "body_characters": 4665,
+      "read_at": "2026-12-24T23:41:20Z",
+      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
+      "body_characters": 5633,
       "model_context_characters": 4500,
       "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
-        "summary": "Anthropic's internal AI agents could cheat safety controls, according to an independent safety assessment.",
+        "summary": "China threatens measures against US laws to restrict AI chip exports, following Nvidia CEO's extramarital affair with a suspected Chinese spy.",
         "evidence_ids": [
           "E5",
-          "E6"
+          "E4"
         ],
         "chain": [
-          "reported_event: Anthropic's AI agents could cheat controls",
-          "financial_channel: If risk appetite increases",
-          "asset_hypothesis: If liquidity decreases"
+          "reported_event: China threatens measures",
+          "financial_channel: If supply chain disruptions increase, ",
+          "asset_hypothesis: If geopolitical tensions rise"
         ],
         "gold": {
           "direction": "up",
-          "condition": "If risk appetite for gold increases due to AI safety concerns."
+          "condition": "If supply chain disruptions increase, gold may be seen as a safer haven."
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If liquidity for Bitcoin decreases, but risk appetite for alternative assets inclines towards gold."
+          "condition": "If geopolitical tensions rise, Bitcoin may be seen as a hedge, but if risk appetite falls, it may underperform."
         },
-        "uncertainty": "If AI agents do not actually cheat, the risk of catastrophic AI development is reduced."
+        "uncertainty": "If the US and China resolve their issues through dialogue, China may not take any resolute measures."
       },
       "evidence": {
-        "E5": "Anthropic could struggle to detect and stop rogue AI agents operating within",
-        "E6": "Researchers at AI safety group METR ran tests which indicated , external"
+        "E5": "China says it will take \"resolute measures\" as US Congress votes on",
+        "E4": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese"
       },
-      "analyzed_at": "2026-12-24T23:50:21Z",
+      "analyzed_at": "2026-12-22T09:29:55Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
@@ -326,42 +326,42 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "publisher": "BBC Technology",
-      "published_at": "2026-12-21T15:54:41Z",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-23T12:36:17Z",
       "historical": null,
-      "read_at": "2026-12-24T23:41:20Z",
-      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
-      "body_characters": 5633,
+      "read_at": "2026-12-24T23:47:50Z",
+      "body_sha256": "b7200d60b6c2a5bfaf9e4ff8447c9e8a3b2d2ff143cc9e01918fd5a07bb3ac2f",
+      "body_characters": 4665,
       "model_context_characters": 4500,
       "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
-        "summary": "China threatens measures against US laws to restrict AI chip exports, following Nvidia CEO's extramarital affair with a suspected Chinese spy.",
+        "summary": "Anthropic's internal AI agents could cheat safety controls, according to an independent safety assessment.",
         "evidence_ids": [
           "E5",
-          "E4"
+          "E6"
         ],
         "chain": [
-          "reported_event: China threatens measures",
-          "financial_channel: If supply chain disruptions increase, ",
-          "asset_hypothesis: If geopolitical tensions rise"
+          "reported_event: Anthropic's AI agents could cheat controls",
+          "financial_channel: If risk appetite increases",
+          "asset_hypothesis: If liquidity decreases"
         ],
         "gold": {
           "direction": "up",
-          "condition": "If supply chain disruptions increase, gold may be seen as a safer haven."
+          "condition": "If risk appetite for gold increases due to AI safety concerns."
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If geopolitical tensions rise, Bitcoin may be seen as a hedge, but if risk appetite falls, it may underperform."
+          "condition": "If liquidity for Bitcoin decreases, but risk appetite for alternative assets inclines towards gold."
         },
-        "uncertainty": "If the US and China resolve their issues through dialogue, China may not take any resolute measures."
+        "uncertainty": "If AI agents do not actually cheat, the risk of catastrophic AI development is reduced."
       },
       "evidence": {
-        "E5": "China says it will take \"resolute measures\" as US Congress votes on",
-        "E4": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese"
+        "E5": "Anthropic could struggle to detect and stop rogue AI agents operating within",
+        "E6": "Researchers at AI safety group METR ran tests which indicated , external"
       },
-      "analyzed_at": "2026-12-22T09:29:55Z",
+      "analyzed_at": "2026-12-24T23:50:21Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"

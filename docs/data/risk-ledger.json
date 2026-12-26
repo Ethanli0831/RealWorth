@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-25T21:31:37Z",
-    "record_count": 227,
+    "updated_at": "2026-12-26T07:51:19Z",
+    "record_count": 229,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -6633,6 +6633,62 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "6852f2f5708c16a61bdc1680e86430eb3b6198822ef86cedcd1b630fb1fc3110"
+    },
+    {
+      "id": "2390b920c1450bcce64f3b6a",
+      "first_observed_at": "2026-12-26T07:51:19Z",
+      "snapshot": {
+        "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+        "publisher": "The Guardian Business",
+        "published_at": "2026-12-25T00:33:24Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "f67e7697d4723d2ac5b618e445c5cf5bf3ac925d970f77d1730f0793e8ba4cab"
+    },
+    {
+      "id": "80af7b62cdf566e1a238e0b0",
+      "first_observed_at": "2026-12-26T07:51:19Z",
+      "snapshot": {
+        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-23T14:38:20Z",
+        "categories": [
+          "ai_economics"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "99fa17b2b75c805dc4040c307183a9b484aae37a8f93aa087665508cab945de7",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "39d89f04d215886e0ebc0a5dfd079fc9356292547cba6d342c606ab669c50367"
     }
   ]
 }

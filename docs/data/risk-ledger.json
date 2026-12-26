@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-26T07:51:19Z",
-    "record_count": 229,
+    "updated_at": "2026-12-26T14:29:25Z",
+    "record_count": 230,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -6689,6 +6689,34 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "39d89f04d215886e0ebc0a5dfd079fc9356292547cba6d342c606ab669c50367"
+    },
+    {
+      "id": "debabef0bc84ceb8b1afea72",
+      "first_observed_at": "2026-12-26T14:29:25Z",
+      "snapshot": {
+        "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+        "publisher": "The Guardian Business",
+        "published_at": "2026-12-25T14:00:54Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "b0eb8dce475689582d4fc587aa85089f179ec8e8eb24c725476abd6418506f68"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-12-26T07:51:19Z",
-    "source_checked_at": "2026-12-26T07:51:07Z",
+    "built_at": "2026-12-26T14:29:25Z",
+    "source_checked_at": "2026-12-26T14:29:13Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -10,7 +10,7 @@
     "disclosure": "Risk chains are transparent scenarios, not verified causal effects, probability forecasts or AI price targets. No warnings are backdated.",
     "feeds_fetched": 8,
     "feeds_total": 9,
-    "ledger_records": 229
+    "ledger_records": 230
   },
   "events": [
     {
@@ -40,9 +40,35 @@
       "digest": "6852f2f5708c16a61bdc1680e86430eb3b6198822ef86cedcd1b630fb1fc3110"
     },
     {
+      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-25T14:00:54Z",
+      "categories": [
+        "ai_regulation"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "SPY"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "debabef0bc84ceb8b1afea72",
+      "first_observed_at": "2026-12-26T14:29:25Z",
+      "digest": "b0eb8dce475689582d4fc587aa85089f179ec8e8eb24c725476abd6418506f68"
+    },
+    {
       "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
       "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-      "publisher": "The Guardian Business",
+      "publisher": "The Guardian Technology",
       "published_at": "2026-12-25T00:33:24Z",
       "categories": [
         "ai_regulation"
@@ -61,42 +87,14 @@
       "framework_version": "event-risk-v1",
       "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
       "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "2390b920c1450bcce64f3b6a",
-      "first_observed_at": "2026-12-26T07:51:19Z",
-      "digest": "f67e7697d4723d2ac5b618e445c5cf5bf3ac925d970f77d1730f0793e8ba4cab"
-    },
-    {
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-23T17:14:53Z",
-      "categories": [
-        "ai_regulation",
-        "trade"
-      ],
-      "tickers": [
-        "BTC-USD",
-        "GLD",
-        "SPY"
-      ],
-      "regions": [
-        "All"
-      ],
-      "kind": "Headline watch",
-      "stage": "Reported development; implementation and legal status unverified",
-      "legal_effective_at": null,
-      "scheduled_at": null,
-      "framework_version": "event-risk-v1",
-      "framework_digest": "b610c8f0b7aaef76dc5c784839a6b421855c0f6a8538fb5858ccb6527972ee23",
-      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "924ab776d4bab8434821086b",
-      "first_observed_at": "2026-12-23T17:38:08Z",
-      "digest": "807ae27b5c67e07be6c187e15375350503e065d925a5fe23bf787ac7cc592df8"
+      "id": "2925d170a7ace025a1014ce4",
+      "first_observed_at": "2026-12-25T01:56:01Z",
+      "digest": "2e4b5d75c7a2d68338377de32089f9dc0c04a8631594e4f76d6a27206b999b4f"
     },
     {
       "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
       "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-      "publisher": "The Guardian Technology",
+      "publisher": "The Guardian Business",
       "published_at": "2026-12-23T14:38:20Z",
       "categories": [
         "ai_economics"
@@ -115,9 +113,9 @@
       "framework_version": "event-risk-v1",
       "framework_digest": "99fa17b2b75c805dc4040c307183a9b484aae37a8f93aa087665508cab945de7",
       "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "80af7b62cdf566e1a238e0b0",
-      "first_observed_at": "2026-12-26T07:51:19Z",
-      "digest": "39d89f04d215886e0ebc0a5dfd079fc9356292547cba6d342c606ab669c50367"
+      "id": "ecfba99666a33a94c60680fb",
+      "first_observed_at": "2026-12-23T17:38:08Z",
+      "digest": "9907ae8144631860f9cccd8e94d6dc229165e936f5bba53963038d73e8797d0b"
     },
     {
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -202,6 +200,33 @@
       "digest": "b5f9379a9cd81db224c88b2c1c45c3cd2195291fecb15078c6876a1e27cdfbfd"
     },
     {
+      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-21T15:07:24Z",
+      "categories": [
+        "trade"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "3dd28088d5cd9fa6c2ddfd743c9cf5ec4b68eb099ba50df689f0464ff2d9c3bc",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "3b9f0cdd388e0a9fd38b6111",
+      "first_observed_at": "2026-12-21T23:39:16Z",
+      "digest": "480906f14f213adb0e19b16b16032a0725bbe131664dc546dea1a663410b1acd"
+    },
+    {
       "title": "Scheduled FOMC meeting final day",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "publisher": "Federal Reserve",
@@ -256,6 +281,34 @@
       "id": "6093fb4a4002d08617a48fbc",
       "first_observed_at": "2026-12-24T16:48:41Z",
       "digest": "126f8e770313b5e3f7e11fde6f88e4bf64ed477af6efd421aaccf587b2f4beb4"
+    },
+    {
+      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-23T14:22:17Z",
+      "categories": [
+        "energy"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "GLD",
+        "SPY",
+        "TLT"
+      ],
+      "regions": [
+        "All"
+      ],
+      "kind": "Headline watch",
+      "stage": "Reported development; implementation and legal status unverified",
+      "legal_effective_at": null,
+      "scheduled_at": null,
+      "framework_version": "event-risk-v1",
+      "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
+      "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
+      "id": "6cadff3c61ff6766128e5f3e",
+      "first_observed_at": "2026-12-23T17:38:08Z",
+      "digest": "14f90628ab3239efaf1f31d9cc6fe7814474300b06341751a8092c451cbeeb4d"
     },
     {
       "title": "Why TV prices are beating inflation",
@@ -677,7 +730,7 @@
         "Distinguish announcements from operating supply.",
         "Review power prices, water, transmission and customer location."
       ],
-      "event_count": 1,
+      "event_count": 2,
       "coverage": "Limited selected-headline coverage"
     },
     {
@@ -954,8 +1007,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2026-12-26T07:51:19Z",
-      "attempted_at": "2026-12-26T07:51:19Z",
+      "last_success": "2026-12-26T14:29:25Z",
+      "attempted_at": "2026-12-26T14:29:25Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1245,7 +1298,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2026-12-26T07:51:19Z",
+      "attempted_at": "2026-12-26T14:29:25Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1257,47 +1310,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2026-12-26T07:51:07Z",
+      "checked_at": "2026-12-26T14:29:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-26T07:51:07Z",
+      "last_success": "2026-12-26T14:29:13Z",
       "matched": 0
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2026-12-26T07:51:07Z",
+      "checked_at": "2026-12-26T14:29:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-26T07:51:07Z",
+      "last_success": "2026-12-26T14:29:13Z",
       "matched": 8
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2026-12-26T07:51:07Z",
+      "checked_at": "2026-12-26T14:29:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-26T07:51:07Z",
+      "last_success": "2026-12-26T14:29:13Z",
       "matched": 7
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2026-12-26T07:51:07Z",
+      "checked_at": "2026-12-26T14:29:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-26T07:51:07Z",
-      "matched": 6
+      "last_success": "2026-12-26T14:29:13Z",
+      "matched": 8
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2026-12-26T07:51:07Z",
+      "checked_at": "2026-12-26T14:29:13Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1307,40 +1360,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2026-12-26T07:51:07Z",
+      "checked_at": "2026-12-26T14:29:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-26T07:51:07Z",
+      "last_success": "2026-12-26T14:29:13Z",
       "matched": 0
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2026-12-26T07:51:07Z",
+      "checked_at": "2026-12-26T14:29:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-26T07:51:07Z",
-      "matched": 3
+      "last_success": "2026-12-26T14:29:13Z",
+      "matched": 2
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2026-12-26T07:51:07Z",
+      "checked_at": "2026-12-26T14:29:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-26T07:51:07Z",
+      "last_success": "2026-12-26T14:29:13Z",
       "matched": 0
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2026-12-26T07:51:07Z",
+      "checked_at": "2026-12-26T14:29:13Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2026-12-26T07:51:07Z",
+      "last_success": "2026-12-26T14:29:13Z",
       "matched": 4
     }
   ],

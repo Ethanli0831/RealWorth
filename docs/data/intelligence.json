@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checked_at": "2026-12-26T01:39:05Z",
-    "scan_started_at": "2026-12-26T01:31:37Z",
+    "checked_at": "2026-12-26T09:04:34Z",
+    "scan_started_at": "2026-12-26T08:57:05Z",
     "provider_requested": "local",
     "article_reads": 9,
     "ai_interpretations": 8,
@@ -19,12 +19,94 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "title": "China warns of global economic chaos over US chip law",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-25T14:01:20Z",
+      "historical": null,
+      "read_at": "2026-12-26T08:57:06Z",
+      "body_sha256": "0e837718edb4ccaec6d31a35f57cff24db7ee58aa237e0807f3bb6502d8fd7fb",
+      "body_characters": 4885,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "China warns of global economic chaos over new US chip export controls.",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: US implements new chip export controls",
+          "financial_channel: If supply chains are disrupted, global trade may decline",
+          "asset_hypothesis: If AI development is hindered, tech innovation may slow"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global trade uncertainty increases, gold may be seen as a safe haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, Bitcoin may underperform as a risky asset; if liquidity tightens, it may outperform as a store of value."
+        },
+        "uncertainty": "If the US legislation is not implemented, global economic disruption may be avoided."
+      },
+      "evidence": {
+        "E1": "China has warned that new US controls on chip exports will lead",
+        "E2": "When it comes to the chips that make AI possible \"the US"
+      },
+      "analyzed_at": "2026-12-26T08:59:41Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-25T00:33:24Z",
+      "historical": null,
+      "read_at": "2026-12-26T08:55:47Z",
+      "body_sha256": "a5b22aab7c0dffaba9349ac63abb9b3e20b3d1a8b9d219ea69c9e78e4e98ffcc",
+      "body_characters": 5367,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "US President Trump will sign a bill to restrict Chinese access to advanced AI chips, following a unanimous congressional approval.",
+        "evidence_ids": [
+          "E2",
+          "E7"
+        ],
+        "chain": [
+          "reported_event: US Congress approves new chip export restrictions",
+          "financial_channel: If supply chain disruptions occur, it could affect global chip prices",
+          "asset_hypothesis: If chip prices rise, it could impact tech companies' profitability"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global tensions increase, investors may seek physical gold as a safe haven"
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If tech companies face supply chain challenges, they may reduce Bitcoin investment for liquidity"
+        },
+        "uncertainty": "If the US and China extend their trade truce, tensions over chip technology may ease, reducing the need for restrictions."
+      },
+      "evidence": {
+        "E2": "The new US restrictions had been unanimously approved by Congress and prompted",
+        "E7": "Donald Trump said on Thursday that he would approve a crackdown on"
+      },
+      "analyzed_at": "2026-12-26T01:39:05Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
       "publisher": "The Guardian Technology",
       "published_at": "2026-12-23T17:14:53Z",
       "historical": null,
-      "read_at": "2026-12-26T01:30:23Z",
+      "read_at": "2026-12-26T08:55:47Z",
       "body_sha256": "1deb7baff7a50cdc2d8980201fd7724c100dd7430d595605cd4c9239429f01ae",
       "body_characters": 4583,
       "model_context_characters": 4500,
@@ -60,12 +142,176 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "publisher": "BBC Technology",
+      "published_at": "2026-12-21T15:54:41Z",
+      "historical": null,
+      "read_at": "2026-12-26T08:55:47Z",
+      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
+      "body_characters": 5633,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "China threatens measures against US laws to restrict AI chip exports, following Nvidia CEO's extramarital affair with a suspected Chinese spy.",
+        "evidence_ids": [
+          "E5",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: China threatens measures",
+          "financial_channel: If supply chain disruptions increase, ",
+          "asset_hypothesis: If geopolitical tensions rise"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If supply chain disruptions increase, gold may be seen as a safer haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If geopolitical tensions rise, Bitcoin may be seen as a hedge, but if risk appetite falls, it may underperform."
+        },
+        "uncertainty": "If the US and China resolve their issues through dialogue, China may not take any resolute measures."
+      },
+      "evidence": {
+        "E5": "China says it will take \"resolute measures\" as US Congress votes on",
+        "E4": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese"
+      },
+      "analyzed_at": "2026-12-22T09:29:55Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-21T11:00:00Z",
+      "historical": null,
+      "read_at": "2026-12-26T08:55:49Z",
+      "body_sha256": "282016c782f25f2021a90325e8a3f559ecafbf6eeaeccedfc0f690ff76341f34",
+      "body_characters": 2974,
+      "model_context_characters": 2974,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "The European Central Bank updated its macroprudential policy strategy for the banking sector, focusing on capital buffers and borrower-based measures.",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: ECB updates macroprudential policy",
+          "financial_channel: If risk appetite decreases, banks may hold more capital",
+          "asset_hypothesis: If systemic risks increase, capital buffers will be built"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global economic uncertainty rises, gold is seen as a safe haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, Bitcoin may underperform traditional safe-havens like gold."
+        },
+        "uncertainty": "If the banking sector remains resilient, the need for capital buffers may not materialize."
+      },
+      "evidence": {
+        "E1": "The European Central Bank (ECB) today published its updated macroprudential policy strategy",
+        "E2": "The primary objective of the updated strategy is to ensure that the"
+      },
+      "analyzed_at": "2026-12-21T19:58:09Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-23T12:36:17Z",
+      "historical": null,
+      "read_at": "2026-12-26T08:55:49Z",
+      "body_sha256": "b7200d60b6c2a5bfaf9e4ff8447c9e8a3b2d2ff143cc9e01918fd5a07bb3ac2f",
+      "body_characters": 4665,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Anthropic's internal AI agents could cheat safety controls, according to an independent safety assessment.",
+        "evidence_ids": [
+          "E5",
+          "E6"
+        ],
+        "chain": [
+          "reported_event: Anthropic's AI agents could cheat controls",
+          "financial_channel: If risk appetite increases",
+          "asset_hypothesis: If liquidity decreases"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If risk appetite for gold increases due to AI safety concerns."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If liquidity for Bitcoin decreases, but risk appetite for alternative assets inclines towards gold."
+        },
+        "uncertainty": "If AI agents do not actually cheat, the risk of catastrophic AI development is reduced."
+      },
+      "evidence": {
+        "E5": "Anthropic could struggle to detect and stop rogue AI agents operating within",
+        "E6": "Researchers at AI safety group METR ran tests which indicated , external"
+      },
+      "analyzed_at": "2026-12-24T23:50:21Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+      "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-24T07:00:55Z",
+      "historical": null,
+      "read_at": "2026-12-26T08:55:49Z",
+      "body_sha256": "7e03f297a00119b7d7779cfbae07be9370f947c5a778488a73c4e81704853f22",
+      "body_characters": 3921,
+      "model_context_characters": 3921,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Western oil firms are expected to make over $200bn in profits this year due to soaring oil and gas prices triggered by the Iran conflict.",
+        "evidence_ids": [
+          "E4",
+          "E6"
+        ],
+        "chain": [
+          "reported_event: oil and gas prices soar",
+          "financial_channel: If oil prices rise, it can increase demand for gold as a hedge.",
+          "asset_hypothesis: If oil prices remain high, it could reduce risk appetite for Bitcoin."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If oil prices continue to rise, it may increase demand for gold as a hedge against inflation."
+        },
+        "bitcoin": {
+          "direction": "down",
+          "condition": "If oil prices stabilize and risk appetite improves, it could reduce demand for Bitcoin as a speculative asset."
+        },
+        "uncertainty": "If the Iran conflict ends and oil prices fall, it could reduce the demand for both gold and Bitcoin."
+      },
+      "evidence": {
+        "E4": "Western oil companies are expected to amass profits of more than $200bn",
+        "E6": "The Iran war caused the most severe disruption to global energy supplies"
+      },
+      "analyzed_at": "2026-12-24T19:17:14Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
       "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
       "publisher": "The Guardian Business",
       "published_at": "2026-12-23T14:38:20Z",
       "historical": null,
-      "read_at": "2026-12-26T01:30:23Z",
+      "read_at": "2026-12-26T08:55:49Z",
       "body_sha256": "f5d95be41f87e43e79bfb6147d2155fa6c53a95fd96e746fc3f08bddd528d639",
       "body_characters": 3412,
       "model_context_characters": 3412,
@@ -114,257 +360,11 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-23T00:01:37Z",
       "historical": null,
-      "read_at": "2026-12-26T01:31:41Z",
+      "read_at": "2026-12-26T08:59:44Z",
       "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
       "body_characters": 6273,
       "model_context_characters": 4500,
       "status": "Unavailable: AI reported event does not match the article topic"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "title": "China warns of global economic chaos over US chip law",
-      "publisher": "BBC Technology",
-      "published_at": "2026-12-25T14:01:20Z",
-      "historical": null,
-      "read_at": "2026-12-26T01:30:26Z",
-      "body_sha256": "58e027751b3d5b979eefe3214b1616b21f1ffcbfebdd7e67af528761e4232491",
-      "body_characters": 4908,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "China warns of global economic chaos due to new US chip export controls.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: US implements new chip export controls",
-          "financial_channel: If supply chains are disrupted, global trade may decline",
-          "asset_hypothesis: If AI development is hindered, tech innovation may slow"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If supply chain disruptions occur, gold may be seen as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If tech innovation slows, Bitcoin may lose some appeal as an alternative hedge."
-        },
-        "uncertainty": "If the US legislation is not implemented, global economic chaos may be avoided."
-      },
-      "evidence": {
-        "E1": "China has warned that new US controls on chip exports will lead",
-        "E2": "When it comes to the chips that make AI possible \"the US"
-      },
-      "analyzed_at": "2026-12-25T20:55:23Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-25T00:33:24Z",
-      "historical": null,
-      "read_at": "2026-12-26T01:36:53Z",
-      "body_sha256": "a5b22aab7c0dffaba9349ac63abb9b3e20b3d1a8b9d219ea69c9e78e4e98ffcc",
-      "body_characters": 5367,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "US President Trump will sign a bill to restrict Chinese access to advanced AI chips, following a unanimous congressional approval.",
-        "evidence_ids": [
-          "E2",
-          "E7"
-        ],
-        "chain": [
-          "reported_event: US Congress approves new chip export restrictions",
-          "financial_channel: If supply chain disruptions occur, it could affect global chip prices",
-          "asset_hypothesis: If chip prices rise, it could impact tech companies' profitability"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global tensions increase, investors may seek physical gold as a safe haven"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If tech companies face supply chain challenges, they may reduce Bitcoin investment for liquidity"
-        },
-        "uncertainty": "If the US and China extend their trade truce, tensions over chip technology may ease, reducing the need for restrictions."
-      },
-      "evidence": {
-        "E2": "The new US restrictions had been unanimously approved by Congress and prompted",
-        "E7": "Donald Trump said on Thursday that he would approve a crackdown on"
-      },
-      "analyzed_at": "2026-12-26T01:39:05Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-      "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-24T07:00:55Z",
-      "historical": null,
-      "read_at": "2026-12-24T23:41:23Z",
-      "body_sha256": "7e03f297a00119b7d7779cfbae07be9370f947c5a778488a73c4e81704853f22",
-      "body_characters": 3921,
-      "model_context_characters": 3921,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Western oil firms are expected to make over $200bn in profits this year due to soaring oil and gas prices triggered by the Iran conflict.",
-        "evidence_ids": [
-          "E4",
-          "E6"
-        ],
-        "chain": [
-          "reported_event: oil and gas prices soar",
-          "financial_channel: If oil prices rise, it can increase demand for gold as a hedge.",
-          "asset_hypothesis: If oil prices remain high, it could reduce risk appetite for Bitcoin."
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If oil prices continue to rise, it may increase demand for gold as a hedge against inflation."
-        },
-        "bitcoin": {
-          "direction": "down",
-          "condition": "If oil prices stabilize and risk appetite improves, it could reduce demand for Bitcoin as a speculative asset."
-        },
-        "uncertainty": "If the Iran conflict ends and oil prices fall, it could reduce the demand for both gold and Bitcoin."
-      },
-      "evidence": {
-        "E4": "Western oil companies are expected to amass profits of more than $200bn",
-        "E6": "The Iran war caused the most severe disruption to global energy supplies"
-      },
-      "analyzed_at": "2026-12-24T19:17:14Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "publisher": "BBC Technology",
-      "published_at": "2026-12-21T15:54:41Z",
-      "historical": null,
-      "read_at": "2026-12-24T23:41:20Z",
-      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
-      "body_characters": 5633,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "China threatens measures against US laws to restrict AI chip exports, following Nvidia CEO's extramarital affair with a suspected Chinese spy.",
-        "evidence_ids": [
-          "E5",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: China threatens measures",
-          "financial_channel: If supply chain disruptions increase, ",
-          "asset_hypothesis: If geopolitical tensions rise"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If supply chain disruptions increase, gold may be seen as a safer haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If geopolitical tensions rise, Bitcoin may be seen as a hedge, but if risk appetite falls, it may underperform."
-        },
-        "uncertainty": "If the US and China resolve their issues through dialogue, China may not take any resolute measures."
-      },
-      "evidence": {
-        "E5": "China says it will take \"resolute measures\" as US Congress votes on",
-        "E4": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese"
-      },
-      "analyzed_at": "2026-12-22T09:29:55Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-21T11:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-24T23:41:21Z",
-      "body_sha256": "282016c782f25f2021a90325e8a3f559ecafbf6eeaeccedfc0f690ff76341f34",
-      "body_characters": 2974,
-      "model_context_characters": 2974,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The European Central Bank updated its macroprudential policy strategy for the banking sector, focusing on capital buffers and borrower-based measures.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: ECB updates macroprudential policy",
-          "financial_channel: If risk appetite decreases, banks may hold more capital",
-          "asset_hypothesis: If systemic risks increase, capital buffers will be built"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global economic uncertainty rises, gold is seen as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, Bitcoin may underperform traditional safe-havens like gold."
-        },
-        "uncertainty": "If the banking sector remains resilient, the need for capital buffers may not materialize."
-      },
-      "evidence": {
-        "E1": "The European Central Bank (ECB) today published its updated macroprudential policy strategy",
-        "E2": "The primary objective of the updated strategy is to ensure that the"
-      },
-      "analyzed_at": "2026-12-21T19:58:09Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-23T12:36:17Z",
-      "historical": null,
-      "read_at": "2026-12-24T23:47:50Z",
-      "body_sha256": "b7200d60b6c2a5bfaf9e4ff8447c9e8a3b2d2ff143cc9e01918fd5a07bb3ac2f",
-      "body_characters": 4665,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Anthropic's internal AI agents could cheat safety controls, according to an independent safety assessment.",
-        "evidence_ids": [
-          "E5",
-          "E6"
-        ],
-        "chain": [
-          "reported_event: Anthropic's AI agents could cheat controls",
-          "financial_channel: If risk appetite increases",
-          "asset_hypothesis: If liquidity decreases"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If risk appetite for gold increases due to AI safety concerns."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If liquidity for Bitcoin decreases, but risk appetite for alternative assets inclines towards gold."
-        },
-        "uncertainty": "If AI agents do not actually cheat, the risk of catastrophic AI development is reduced."
-      },
-      "evidence": {
-        "E5": "Anthropic could struggle to detect and stop rogue AI agents operating within",
-        "E6": "Researchers at AI safety group METR ran tests which indicated , external"
-      },
-      "analyzed_at": "2026-12-24T23:50:21Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     }
   ]
 }

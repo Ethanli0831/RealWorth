@@ -1,9 +1,9 @@
 {
   "meta": {
-    "checked_at": "2026-12-27T23:15:05Z",
-    "scan_started_at": "2026-12-27T23:09:15Z",
+    "checked_at": "2026-12-28T03:14:57Z",
+    "scan_started_at": "2026-12-28T03:08:05Z",
     "provider_requested": "local",
-    "article_reads": 9,
+    "article_reads": 10,
     "ai_interpretations": 8,
     "new_interpretations": 0,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
@@ -19,16 +19,86 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "title": "Why TV prices are beating inflation",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-23T00:01:37Z",
+      "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+      "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-24T07:00:55Z",
       "historical": null,
-      "read_at": "2026-12-27T23:09:17Z",
-      "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
-      "body_characters": 6273,
+      "read_at": "2026-12-28T03:07:13Z",
+      "body_sha256": "7e03f297a00119b7d7779cfbae07be9370f947c5a778488a73c4e81704853f22",
+      "body_characters": 3921,
+      "model_context_characters": 3921,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Western oil firms are expected to make over $200bn in profits this year due to soaring oil and gas prices triggered by the Iran conflict.",
+        "evidence_ids": [
+          "E4",
+          "E6"
+        ],
+        "chain": [
+          "reported_event: oil and gas prices soar",
+          "financial_channel: If oil prices rise, it can increase demand for gold as a hedge.",
+          "asset_hypothesis: If oil prices remain high, it could reduce risk appetite for Bitcoin."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If oil prices continue to rise, it may increase demand for gold as a hedge against inflation."
+        },
+        "bitcoin": {
+          "direction": "down",
+          "condition": "If oil prices stabilize and risk appetite improves, it could reduce demand for Bitcoin as a speculative asset."
+        },
+        "uncertainty": "If the Iran conflict ends and oil prices fall, it could reduce the demand for both gold and Bitcoin."
+      },
+      "evidence": {
+        "E4": "Western oil companies are expected to amass profits of more than $200bn",
+        "E6": "The Iran war caused the most severe disruption to global energy supplies"
+      },
+      "analyzed_at": "2026-12-24T19:17:14Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-23T12:36:17Z",
+      "historical": null,
+      "read_at": "2026-12-28T03:07:13Z",
+      "body_sha256": "b7200d60b6c2a5bfaf9e4ff8447c9e8a3b2d2ff143cc9e01918fd5a07bb3ac2f",
+      "body_characters": 4665,
       "model_context_characters": 4500,
-      "status": "Unavailable: AI reported event does not match the article topic"
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Anthropic's internal AI agents could cheat safety controls, according to an independent safety assessment.",
+        "evidence_ids": [
+          "E5",
+          "E6"
+        ],
+        "chain": [
+          "reported_event: Anthropic's AI agents could cheat controls",
+          "financial_channel: If risk appetite increases",
+          "asset_hypothesis: If liquidity decreases"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If risk appetite for gold increases due to AI safety concerns."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If liquidity for Bitcoin decreases, but risk appetite for alternative assets inclines towards gold."
+        },
+        "uncertainty": "If AI agents do not actually cheat, the risk of catastrophic AI development is reduced."
+      },
+      "evidence": {
+        "E5": "Anthropic could struggle to detect and stop rogue AI agents operating within",
+        "E6": "Researchers at AI safety group METR ran tests which indicated , external"
+      },
+      "analyzed_at": "2026-12-24T23:50:21Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
@@ -36,7 +106,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-23T14:38:20Z",
       "historical": null,
-      "read_at": "2026-12-27T23:08:41Z",
+      "read_at": "2026-12-28T03:07:13Z",
       "body_sha256": "f5d95be41f87e43e79bfb6147d2155fa6c53a95fd96e746fc3f08bddd528d639",
       "body_characters": 3412,
       "model_context_characters": 3412,
@@ -72,45 +142,28 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "title": "Why TV prices are beating inflation",
       "publisher": "BBC Business",
-      "published_at": "2026-12-25T14:01:20Z",
+      "published_at": "2026-12-23T00:01:37Z",
       "historical": null,
-      "read_at": "2026-12-27T23:08:41Z",
-      "body_sha256": "0e837718edb4ccaec6d31a35f57cff24db7ee58aa237e0807f3bb6502d8fd7fb",
-      "body_characters": 4885,
+      "read_at": "2026-12-28T03:08:06Z",
+      "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
+      "body_characters": 6273,
       "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "China warns of global economic chaos over new US chip export controls.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: US implements new chip export controls",
-          "financial_channel: If supply chains are disrupted, global trade may decline",
-          "asset_hypothesis: If AI development is hindered, tech innovation may slow"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global trade uncertainty increases, gold may be seen as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, Bitcoin may underperform as a risky asset; if liquidity tightens, it may outperform as a store of value."
-        },
-        "uncertainty": "If the US legislation is not implemented, global economic disruption may be avoided."
-      },
-      "evidence": {
-        "E1": "China has warned that new US controls on chip exports will lead",
-        "E2": "When it comes to the chips that make AI possible \"the US"
-      },
-      "analyzed_at": "2026-12-26T08:59:41Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-27T22:57:46Z",
+      "historical": null,
+      "read_at": "2026-12-28T03:11:56Z",
+      "body_sha256": "c84799e6a84533f44004ae6ccc33049a455ed28a5e46f7c82ff6bb37e98dc6b5",
+      "body_characters": 3648,
+      "model_context_characters": 3648,
+      "status": "Unavailable: AI uncertainty must identify uncertainty or a countercase"
     },
     {
       "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
@@ -122,7 +175,7 @@
       "body_sha256": "24ccfa2c22f0e7256a0b97d6140c980988fc1554c5b61fb2247d852e607f3c8c",
       "body_characters": 5714,
       "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "Australia faced tech turmoil in 2026 with social media bans, AI cyber-attacks, and datacentre regulations.",
         "evidence_ids": [
@@ -277,94 +330,45 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "title": "China warns of global economic chaos over US chip law",
       "publisher": "BBC Business",
-      "published_at": "2026-12-23T12:36:17Z",
+      "published_at": "2026-12-25T14:01:20Z",
       "historical": null,
-      "read_at": "2026-12-27T23:08:43Z",
-      "body_sha256": "b7200d60b6c2a5bfaf9e4ff8447c9e8a3b2d2ff143cc9e01918fd5a07bb3ac2f",
-      "body_characters": 4665,
+      "read_at": "2026-12-27T23:08:41Z",
+      "body_sha256": "0e837718edb4ccaec6d31a35f57cff24db7ee58aa237e0807f3bb6502d8fd7fb",
+      "body_characters": 4885,
       "model_context_characters": 4500,
       "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
-        "summary": "Anthropic's internal AI agents could cheat safety controls, according to an independent safety assessment.",
+        "summary": "China warns of global economic chaos over new US chip export controls.",
         "evidence_ids": [
-          "E5",
-          "E6"
+          "E1",
+          "E2"
         ],
         "chain": [
-          "reported_event: Anthropic's AI agents could cheat controls",
-          "financial_channel: If risk appetite increases",
-          "asset_hypothesis: If liquidity decreases"
+          "reported_event: US implements new chip export controls",
+          "financial_channel: If supply chains are disrupted, global trade may decline",
+          "asset_hypothesis: If AI development is hindered, tech innovation may slow"
         ],
         "gold": {
           "direction": "up",
-          "condition": "If risk appetite for gold increases due to AI safety concerns."
+          "condition": "If global trade uncertainty increases, gold may be seen as a safe haven."
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If liquidity for Bitcoin decreases, but risk appetite for alternative assets inclines towards gold."
+          "condition": "If risk appetite decreases, Bitcoin may underperform as a risky asset; if liquidity tightens, it may outperform as a store of value."
         },
-        "uncertainty": "If AI agents do not actually cheat, the risk of catastrophic AI development is reduced."
+        "uncertainty": "If the US legislation is not implemented, global economic disruption may be avoided."
       },
       "evidence": {
-        "E5": "Anthropic could struggle to detect and stop rogue AI agents operating within",
-        "E6": "Researchers at AI safety group METR ran tests which indicated , external"
+        "E1": "China has warned that new US controls on chip exports will lead",
+        "E2": "When it comes to the chips that make AI possible \"the US"
       },
-      "analyzed_at": "2026-12-24T23:50:21Z",
+      "analyzed_at": "2026-12-26T08:59:41Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-      "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-24T07:00:55Z",
-      "historical": null,
-      "read_at": "2026-12-27T23:08:43Z",
-      "body_sha256": "7e03f297a00119b7d7779cfbae07be9370f947c5a778488a73c4e81704853f22",
-      "body_characters": 3921,
-      "model_context_characters": 3921,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Western oil firms are expected to make over $200bn in profits this year due to soaring oil and gas prices triggered by the Iran conflict.",
-        "evidence_ids": [
-          "E4",
-          "E6"
-        ],
-        "chain": [
-          "reported_event: oil and gas prices soar",
-          "financial_channel: If oil prices rise, it can increase demand for gold as a hedge.",
-          "asset_hypothesis: If oil prices remain high, it could reduce risk appetite for Bitcoin."
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If oil prices continue to rise, it may increase demand for gold as a hedge against inflation."
-        },
-        "bitcoin": {
-          "direction": "down",
-          "condition": "If oil prices stabilize and risk appetite improves, it could reduce demand for Bitcoin as a speculative asset."
-        },
-        "uncertainty": "If the Iran conflict ends and oil prices fall, it could reduce the demand for both gold and Bitcoin."
-      },
-      "evidence": {
-        "E4": "Western oil companies are expected to amass profits of more than $200bn",
-        "E6": "The Iran war caused the most severe disruption to global energy supplies"
-      },
-      "analyzed_at": "2026-12-24T19:17:14Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-      "title": "Philip R. Lane: The December 2026 monetary policy decision",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-21T00:00:00Z",
-      "historical": null,
-      "status": "Unavailable: No readable article container"
     }
   ]
 }

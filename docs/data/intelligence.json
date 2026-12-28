@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-28T03:14:57Z",
-    "scan_started_at": "2026-12-28T03:08:05Z",
+    "checked_at": "2026-12-28T12:18:49Z",
+    "scan_started_at": "2026-12-28T12:11:46Z",
     "provider_requested": "local",
     "article_reads": 10,
-    "ai_interpretations": 8,
-    "new_interpretations": 0,
+    "ai_interpretations": 7,
+    "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,12 +19,53 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "title": "China warns of global economic chaos over US chip law",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-25T14:01:20Z",
+      "historical": null,
+      "read_at": "2026-12-28T12:11:07Z",
+      "body_sha256": "0e837718edb4ccaec6d31a35f57cff24db7ee58aa237e0807f3bb6502d8fd7fb",
+      "body_characters": 4885,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "China warns of global economic chaos over new US chip export controls.",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: US implements new chip export controls",
+          "financial_channel: If supply chains are disrupted, global trade may decline",
+          "asset_hypothesis: If AI development is hindered, tech innovation may slow"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global trade uncertainty increases, gold may be seen as a safe haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, Bitcoin may underperform as a risky asset; if liquidity tightens, it may outperform as a store of value."
+        },
+        "uncertainty": "If the US legislation is not implemented, global economic disruption may be avoided."
+      },
+      "evidence": {
+        "E1": "China has warned that new US controls on chip exports will lead",
+        "E2": "When it comes to the chips that make AI possible \"the US"
+      },
+      "analyzed_at": "2026-12-26T08:59:41Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
       "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
       "publisher": "The Guardian Business",
       "published_at": "2026-12-24T07:00:55Z",
       "historical": null,
-      "read_at": "2026-12-28T03:07:13Z",
+      "read_at": "2026-12-28T12:11:08Z",
       "body_sha256": "7e03f297a00119b7d7779cfbae07be9370f947c5a778488a73c4e81704853f22",
       "body_characters": 3921,
       "model_context_characters": 3921,
@@ -65,7 +106,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-23T12:36:17Z",
       "historical": null,
-      "read_at": "2026-12-28T03:07:13Z",
+      "read_at": "2026-12-28T12:11:08Z",
       "body_sha256": "b7200d60b6c2a5bfaf9e4ff8447c9e8a3b2d2ff143cc9e01918fd5a07bb3ac2f",
       "body_characters": 4665,
       "model_context_characters": 4500,
@@ -106,7 +147,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-23T14:38:20Z",
       "historical": null,
-      "read_at": "2026-12-28T03:07:13Z",
+      "read_at": "2026-12-28T12:11:08Z",
       "body_sha256": "f5d95be41f87e43e79bfb6147d2155fa6c53a95fd96e746fc3f08bddd528d639",
       "body_characters": 3412,
       "model_context_characters": 3412,
@@ -147,23 +188,76 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-23T00:01:37Z",
       "historical": null,
-      "read_at": "2026-12-28T03:08:06Z",
+      "read_at": "2026-12-28T12:11:47Z",
       "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
       "body_characters": 6273,
       "model_context_characters": 4500,
       "status": "Unavailable: AI reported event does not match the article topic"
     },
     {
+      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-23T14:22:17Z",
+      "historical": null,
+      "read_at": "2026-12-28T12:16:54Z",
+      "body_sha256": "34931b188758ecd30512ac24a5d5a6c16fea55313099017582de11d7f1232936",
+      "body_characters": 2967,
+      "model_context_characters": 2967,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Oil prices fell after Trump stated no immediate plans for strikes on Iran, ending a five-day rise.",
+        "evidence_ids": [
+          "E3",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Trump stated no immediate plans for strikes on Iran",
+          "financial_channel: If geopolitical tensions ease, supply risks decrease",
+          "asset_hypothesis: If supply risks decrease, oil prices will fall"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If geopolitical tensions ease, gold may be seen as less of a safe haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite increases, Bitcoin may see gains; if oil prices fall, it may lose appeal as an alternative hedge."
+        },
+        "uncertainty": "If Trump changes his stance, oil prices could rise again."
+      },
+      "evidence": {
+        "E3": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run",
+        "E4": "The price of oil has fallen after Donald Trump said there were"
+      },
+      "analyzed_at": "2026-12-28T12:18:49Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "publisher": "BBC Business",
-      "published_at": "2026-12-27T22:57:46Z",
+      "published_at": "2026-12-28T04:52:41Z",
       "historical": null,
-      "read_at": "2026-12-28T03:11:56Z",
-      "body_sha256": "c84799e6a84533f44004ae6ccc33049a455ed28a5e46f7c82ff6bb37e98dc6b5",
-      "body_characters": 3648,
-      "model_context_characters": 3648,
-      "status": "Unavailable: AI uncertainty must identify uncertainty or a countercase"
+      "read_at": "2026-12-28T12:18:49Z",
+      "body_sha256": "0207b7d59eb7678efcd8c4e85dda6956d4083da6a12a1dc1f95d9060d341ccd1",
+      "body_characters": 6023,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+      "publisher": "The Guardian US Politics",
+      "published_at": "2026-12-28T00:39:46Z",
+      "historical": null,
+      "read_at": "2026-12-28T12:18:49Z",
+      "body_sha256": "37fdc2dd6215cf7849ba2ed32137da56dd97f4e046ffbea557e3f41c866fc0cc",
+      "body_characters": 4357,
+      "model_context_characters": 4357,
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
@@ -243,129 +337,6 @@
         "E7": "Donald Trump said on Thursday that he would approve a crackdown on"
       },
       "analyzed_at": "2026-12-26T01:39:05Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "publisher": "BBC Technology",
-      "published_at": "2026-12-21T15:54:41Z",
-      "historical": null,
-      "read_at": "2026-12-27T23:08:42Z",
-      "body_sha256": "54e656a34695f0ea37a57a022b43e73ee9d49f7e86a9105b73d9d72b6521bbdb",
-      "body_characters": 5633,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "China threatens measures against US laws to restrict AI chip exports, following Nvidia CEO's extramarital affair with a suspected Chinese spy.",
-        "evidence_ids": [
-          "E5",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: China threatens measures",
-          "financial_channel: If supply chain disruptions increase, ",
-          "asset_hypothesis: If geopolitical tensions rise"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If supply chain disruptions increase, gold may be seen as a safer haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If geopolitical tensions rise, Bitcoin may be seen as a hedge, but if risk appetite falls, it may underperform."
-        },
-        "uncertainty": "If the US and China resolve their issues through dialogue, China may not take any resolute measures."
-      },
-      "evidence": {
-        "E5": "China says it will take \"resolute measures\" as US Congress votes on",
-        "E4": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese"
-      },
-      "analyzed_at": "2026-12-22T09:29:55Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-      "publisher": "European Central Bank",
-      "published_at": "2026-12-21T11:00:00Z",
-      "historical": null,
-      "read_at": "2026-12-27T23:08:43Z",
-      "body_sha256": "282016c782f25f2021a90325e8a3f559ecafbf6eeaeccedfc0f690ff76341f34",
-      "body_characters": 2974,
-      "model_context_characters": 2974,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "The European Central Bank updated its macroprudential policy strategy for the banking sector, focusing on capital buffers and borrower-based measures.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: ECB updates macroprudential policy",
-          "financial_channel: If risk appetite decreases, banks may hold more capital",
-          "asset_hypothesis: If systemic risks increase, capital buffers will be built"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global economic uncertainty rises, gold is seen as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, Bitcoin may underperform traditional safe-havens like gold."
-        },
-        "uncertainty": "If the banking sector remains resilient, the need for capital buffers may not materialize."
-      },
-      "evidence": {
-        "E1": "The European Central Bank (ECB) today published its updated macroprudential policy strategy",
-        "E2": "The primary objective of the updated strategy is to ensure that the"
-      },
-      "analyzed_at": "2026-12-21T19:58:09Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "title": "China warns of global economic chaos over US chip law",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-25T14:01:20Z",
-      "historical": null,
-      "read_at": "2026-12-27T23:08:41Z",
-      "body_sha256": "0e837718edb4ccaec6d31a35f57cff24db7ee58aa237e0807f3bb6502d8fd7fb",
-      "body_characters": 4885,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "China warns of global economic chaos over new US chip export controls.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: US implements new chip export controls",
-          "financial_channel: If supply chains are disrupted, global trade may decline",
-          "asset_hypothesis: If AI development is hindered, tech innovation may slow"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global trade uncertainty increases, gold may be seen as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, Bitcoin may underperform as a risky asset; if liquidity tightens, it may outperform as a store of value."
-        },
-        "uncertainty": "If the US legislation is not implemented, global economic disruption may be avoided."
-      },
-      "evidence": {
-        "E1": "China has warned that new US controls on chip exports will lead",
-        "E2": "When it comes to the chips that make AI possible \"the US"
-      },
-      "analyzed_at": "2026-12-26T08:59:41Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"

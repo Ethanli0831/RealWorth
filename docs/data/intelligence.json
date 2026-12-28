@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-28T12:18:49Z",
-    "scan_started_at": "2026-12-28T12:11:46Z",
+    "checked_at": "2026-12-28T23:04:36Z",
+    "scan_started_at": "2026-12-28T22:53:29Z",
     "provider_requested": "local",
     "article_reads": 10,
-    "ai_interpretations": 7,
-    "new_interpretations": 1,
+    "ai_interpretations": 6,
+    "new_interpretations": 0,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -24,7 +24,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-25T14:01:20Z",
       "historical": null,
-      "read_at": "2026-12-28T12:11:07Z",
+      "read_at": "2026-12-28T22:52:38Z",
       "body_sha256": "0e837718edb4ccaec6d31a35f57cff24db7ee58aa237e0807f3bb6502d8fd7fb",
       "body_characters": 4885,
       "model_context_characters": 4500,
@@ -65,7 +65,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-24T07:00:55Z",
       "historical": null,
-      "read_at": "2026-12-28T12:11:08Z",
+      "read_at": "2026-12-28T22:52:38Z",
       "body_sha256": "7e03f297a00119b7d7779cfbae07be9370f947c5a778488a73c4e81704853f22",
       "body_characters": 3921,
       "model_context_characters": 3921,
@@ -106,7 +106,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-23T12:36:17Z",
       "historical": null,
-      "read_at": "2026-12-28T12:11:08Z",
+      "read_at": "2026-12-28T22:52:38Z",
       "body_sha256": "b7200d60b6c2a5bfaf9e4ff8447c9e8a3b2d2ff143cc9e01918fd5a07bb3ac2f",
       "body_characters": 4665,
       "model_context_characters": 4500,
@@ -147,7 +147,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-23T14:38:20Z",
       "historical": null,
-      "read_at": "2026-12-28T12:11:08Z",
+      "read_at": "2026-12-28T22:52:39Z",
       "body_sha256": "f5d95be41f87e43e79bfb6147d2155fa6c53a95fd96e746fc3f08bddd528d639",
       "body_characters": 3412,
       "model_context_characters": 3412,
@@ -188,7 +188,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-23T00:01:37Z",
       "historical": null,
-      "read_at": "2026-12-28T12:11:47Z",
+      "read_at": "2026-12-28T22:53:31Z",
       "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
       "body_characters": 6273,
       "model_context_characters": 4500,
@@ -200,7 +200,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-23T14:22:17Z",
       "historical": null,
-      "read_at": "2026-12-28T12:16:54Z",
+      "read_at": "2026-12-28T22:52:39Z",
       "body_sha256": "34931b188758ecd30512ac24a5d5a6c16fea55313099017582de11d7f1232936",
       "body_characters": 2967,
       "model_context_characters": 2967,
@@ -236,27 +236,27 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
+      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-28T14:15:21Z",
+      "historical": null,
+      "read_at": "2026-12-28T22:59:12Z",
+      "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
+      "body_characters": 4761,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "publisher": "BBC Business",
-      "published_at": "2026-12-28T04:52:41Z",
+      "published_at": "2026-12-28T08:29:23Z",
       "historical": null,
-      "read_at": "2026-12-28T12:18:49Z",
+      "read_at": "2026-12-28T23:04:35Z",
       "body_sha256": "0207b7d59eb7678efcd8c4e85dda6956d4083da6a12a1dc1f95d9060d341ccd1",
       "body_characters": 6023,
       "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-      "publisher": "The Guardian US Politics",
-      "published_at": "2026-12-28T00:39:46Z",
-      "historical": null,
-      "read_at": "2026-12-28T12:18:49Z",
-      "body_sha256": "37fdc2dd6215cf7849ba2ed32137da56dd97f4e046ffbea557e3f41c866fc0cc",
-      "body_characters": 4357,
-      "model_context_characters": 4357,
       "status": "Public body read; queued for AI"
     },
     {
@@ -301,45 +301,16 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
       "publisher": "The Guardian Technology",
-      "published_at": "2026-12-25T00:33:24Z",
+      "published_at": "2026-12-28T00:39:46Z",
       "historical": null,
-      "read_at": "2026-12-27T23:08:42Z",
-      "body_sha256": "a5b22aab7c0dffaba9349ac63abb9b3e20b3d1a8b9d219ea69c9e78e4e98ffcc",
-      "body_characters": 5367,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "US President Trump will sign a bill to restrict Chinese access to advanced AI chips, following a unanimous congressional approval.",
-        "evidence_ids": [
-          "E2",
-          "E7"
-        ],
-        "chain": [
-          "reported_event: US Congress approves new chip export restrictions",
-          "financial_channel: If supply chain disruptions occur, it could affect global chip prices",
-          "asset_hypothesis: If chip prices rise, it could impact tech companies' profitability"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global tensions increase, investors may seek physical gold as a safe haven"
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If tech companies face supply chain challenges, they may reduce Bitcoin investment for liquidity"
-        },
-        "uncertainty": "If the US and China extend their trade truce, tensions over chip technology may ease, reducing the need for restrictions."
-      },
-      "evidence": {
-        "E2": "The new US restrictions had been unanimously approved by Congress and prompted",
-        "E7": "Donald Trump said on Thursday that he would approve a crackdown on"
-      },
-      "analyzed_at": "2026-12-26T01:39:05Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+      "read_at": "2026-12-28T23:04:36Z",
+      "body_sha256": "a14ec4fff0a73d8817c4e5c85f6db916d4cb4bc0a56e802c858de6e5c23a4e5b",
+      "body_characters": 4358,
+      "model_context_characters": 4358,
+      "status": "Public body read; queued for AI"
     }
   ]
 }

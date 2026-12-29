@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-29T07:44:02Z",
+    "checked_at": "2026-12-29T15:59:52Z",
     "model": "empirical-log-return-quantiles-v2",
     "timezone": "America/Toronto",
     "today": "2026-12-29",
@@ -13,8 +13,8 @@
     {
       "ticker": "BTC-USD",
       "asset": "Bitcoin / USD",
-      "quote": 48565.78,
-      "quote_at": "2026-12-29T07:43:55Z",
+      "quote": 48230.02,
+      "quote_at": "2026-12-29T15:59:44Z",
       "quote_stale": false,
       "market_status": "Continuous trading; quote may be delayed by provider",
       "tomorrow_has_session": true,
@@ -54,10 +54,10 @@
     {
       "ticker": "GLD",
       "asset": "Gold ETF (GLD)",
-      "quote": 329.02,
-      "quote_at": "2026-12-28T21:00:00Z",
+      "quote": 326.24,
+      "quote_at": "2026-12-29T15:59:45Z",
       "quote_stale": false,
-      "market_status": "Market closed · last reported quote",
+      "market_status": "Market open · delayed quote",
       "tomorrow_has_session": true,
       "source": "https://finance.yahoo.com/quote/GLD/",
       "forecast": {
@@ -95,10 +95,10 @@
     {
       "ticker": "SPY",
       "asset": "S&P 500 ETF (SPY)",
-      "quote": 738.58,
-      "quote_at": "2026-12-28T21:00:00Z",
+      "quote": 736.33,
+      "quote_at": "2026-12-29T15:59:48Z",
       "quote_stale": false,
-      "market_status": "Market closed · last reported quote",
+      "market_status": "Market open · delayed quote",
       "tomorrow_has_session": true,
       "source": "https://finance.yahoo.com/quote/SPY/",
       "forecast": {
@@ -136,10 +136,10 @@
     {
       "ticker": "BIL",
       "asset": "T-Bill ETF (BIL)",
-      "quote": 91.34,
-      "quote_at": "2026-12-28T21:00:00Z",
+      "quote": 91.35,
+      "quote_at": "2026-12-29T15:59:46Z",
       "quote_stale": false,
-      "market_status": "Market closed · last reported quote",
+      "market_status": "Market open · delayed quote",
       "tomorrow_has_session": true,
       "source": "https://finance.yahoo.com/quote/BIL/",
       "forecast": {
@@ -177,10 +177,10 @@
     {
       "ticker": "TLT",
       "asset": "Long-bond ETF (TLT)",
-      "quote": 79.67,
-      "quote_at": "2026-12-28T21:00:00Z",
+      "quote": 79.415,
+      "quote_at": "2026-12-29T15:59:46Z",
       "quote_stale": false,
-      "market_status": "Market closed · last reported quote",
+      "market_status": "Market open · delayed quote",
       "tomorrow_has_session": true,
       "source": "https://finance.yahoo.com/quote/TLT/",
       "forecast": {

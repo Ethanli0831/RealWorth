@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-29T14:02:55Z",
-    "scan_started_at": "2026-12-29T13:51:57Z",
+    "checked_at": "2026-12-29T21:36:39Z",
+    "scan_started_at": "2026-12-29T21:27:47Z",
     "provider_requested": "local",
     "article_reads": 10,
-    "ai_interpretations": 6,
-    "new_interpretations": 0,
+    "ai_interpretations": 7,
+    "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -17,6 +17,112 @@
       "published_at": null,
       "historical": true,
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-28T14:15:21Z",
+      "historical": null,
+      "read_at": "2026-12-29T21:27:49Z",
+      "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
+      "body_characters": 4761,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI reported event does not match the article topic"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-28T08:29:23Z",
+      "historical": null,
+      "read_at": "2026-12-29T21:34:31Z",
+      "body_sha256": "0207b7d59eb7678efcd8c4e85dda6956d4083da6a12a1dc1f95d9060d341ccd1",
+      "body_characters": 6023,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "US President Trump will not sign the Export Controls Modernization Act, reversing his earlier stance.",
+        "evidence_ids": [
+          "E7",
+          "E8"
+        ],
+        "chain": [
+          "reported_event: Trump will not sign the bill",
+          "financial_channel: If geopolitical tensions increase, risk appetite may decline",
+          "asset_hypothesis: If geopolitical tensions increase, investors may seek safer assets"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If geopolitical tensions increase, investors may seek safer assets like gold."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If geopolitical tensions increase, risk appetite may decline, but Bitcoin's role as a safe-haven is unclear."
+        },
+        "uncertainty": "China's foreign ministry warned that the legislation would disrupt the international economic order, but the US may still allow the bill to move forward without Trump's signature."
+      },
+      "evidence": {
+        "E7": "US President Donald Trump has said he will not sign a bill",
+        "E8": "He added that he would allow the legislation to move forward without"
+      },
+      "analyzed_at": "2026-12-29T21:36:39Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-25T14:00:54Z",
+      "historical": null,
+      "read_at": "2026-12-27T23:08:41Z",
+      "body_sha256": "24ccfa2c22f0e7256a0b97d6140c980988fc1554c5b61fb2247d852e607f3c8c",
+      "body_characters": 5714,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Australia faced tech turmoil in 2026 with social media bans, AI cyber-attacks, and datacentre regulations.",
+        "evidence_ids": [
+          "E3",
+          "E5"
+        ],
+        "chain": [
+          "reported_event: tech turmoil",
+          "financial_channel: If AI cyber-attacks increase, risk appetite may decline",
+          "asset_hypothesis: If risk appetite declines, both gold and Bitcoin may see mixed reactions"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If risk appetite declines, investors may seek safe-haven assets like gold."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite declines, Bitcoin may follow gold, but if liquidity concerns arise, it may underperform."
+        },
+        "uncertainty": "If AI technology improves and becomes more accepted, risk appetite may increase, reducing demand for safe-haven assets."
+      },
+      "evidence": {
+        "E3": "Datacentres, smartglasses and teens dodging the social media ban have kept the",
+        "E5": "Australia earned a reputation globally of taking on big tech in 2026,"
+      },
+      "analyzed_at": "2026-12-26T15:58:27Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-28T00:39:46Z",
+      "historical": null,
+      "read_at": "2026-12-29T21:36:39Z",
+      "body_sha256": "a14ec4fff0a73d8817c4e5c85f6db916d4cb4bc0a56e802c858de6e5c23a4e5b",
+      "body_characters": 4358,
+      "model_context_characters": 4358,
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -188,11 +294,11 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-23T00:01:37Z",
       "historical": null,
-      "read_at": "2026-12-29T13:51:59Z",
+      "read_at": "2026-12-29T21:36:39Z",
       "body_sha256": "d50c3cd61a9b91ebdda28fa48d6334f12a62fcd255fb1fbfc8bc9b1160c17217",
       "body_characters": 6273,
       "model_context_characters": 4500,
-      "status": "Unavailable: AI reported event does not match the article topic"
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
@@ -204,7 +310,7 @@
       "body_sha256": "34931b188758ecd30512ac24a5d5a6c16fea55313099017582de11d7f1232936",
       "body_characters": 2967,
       "model_context_characters": 2967,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "Oil prices fell after Trump stated no immediate plans for strikes on Iran, ending a five-day rise.",
         "evidence_ids": [
@@ -234,83 +340,6 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-28T14:15:21Z",
-      "historical": null,
-      "read_at": "2026-12-29T13:57:40Z",
-      "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
-      "body_characters": 4761,
-      "model_context_characters": 4500,
-      "status": "Unavailable: AI reported event does not match the article topic"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-28T08:29:23Z",
-      "historical": null,
-      "read_at": "2026-12-29T14:02:54Z",
-      "body_sha256": "0207b7d59eb7678efcd8c4e85dda6956d4083da6a12a1dc1f95d9060d341ccd1",
-      "body_characters": 6023,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-25T14:00:54Z",
-      "historical": null,
-      "read_at": "2026-12-27T23:08:41Z",
-      "body_sha256": "24ccfa2c22f0e7256a0b97d6140c980988fc1554c5b61fb2247d852e607f3c8c",
-      "body_characters": 5714,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Australia faced tech turmoil in 2026 with social media bans, AI cyber-attacks, and datacentre regulations.",
-        "evidence_ids": [
-          "E3",
-          "E5"
-        ],
-        "chain": [
-          "reported_event: tech turmoil",
-          "financial_channel: If AI cyber-attacks increase, risk appetite may decline",
-          "asset_hypothesis: If risk appetite declines, both gold and Bitcoin may see mixed reactions"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If risk appetite declines, investors may seek safe-haven assets like gold."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite declines, Bitcoin may follow gold, but if liquidity concerns arise, it may underperform."
-        },
-        "uncertainty": "If AI technology improves and becomes more accepted, risk appetite may increase, reducing demand for safe-haven assets."
-      },
-      "evidence": {
-        "E3": "Datacentres, smartglasses and teens dodging the social media ban have kept the",
-        "E5": "Australia earned a reputation globally of taking on big tech in 2026,"
-      },
-      "analyzed_at": "2026-12-26T15:58:27Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-28T00:39:46Z",
-      "historical": null,
-      "read_at": "2026-12-29T14:02:55Z",
-      "body_sha256": "a14ec4fff0a73d8817c4e5c85f6db916d4cb4bc0a56e802c858de6e5c23a4e5b",
-      "body_characters": 4358,
-      "model_context_characters": 4358,
-      "status": "Public body read; queued for AI"
     }
   ]
 }

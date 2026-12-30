@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-30T09:57:50Z",
-    "record_count": 236,
+    "updated_at": "2026-12-30T17:36:15Z",
+    "record_count": 238,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -6892,6 +6892,66 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "a5c130dc212b3645d55813493a6fffa4d696770a9ea8f6d270c63a4ac22111de"
+    },
+    {
+      "id": "4367b09043cfc41adbf1f9f7",
+      "first_observed_at": "2026-12-30T17:36:15Z",
+      "snapshot": {
+        "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+        "publisher": "The Guardian Business",
+        "published_at": "2026-12-29T21:59:52Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "b150dafea3cd4a45b5b87eda7c66057d3176ed1a468a58a5195fb80724239978"
+    },
+    {
+      "id": "c0ea30988bd68f6ab5716f35",
+      "first_observed_at": "2026-12-30T17:36:15Z",
+      "snapshot": {
+        "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+        "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+        "publisher": "The Guardian Business",
+        "published_at": "2026-12-29T11:00:50Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "046e5473f8e4f81f83d6d7922ac8e381149041f6a17d3deab69e003861eda1e2"
     }
   ]
 }

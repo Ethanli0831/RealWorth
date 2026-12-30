@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-28T16:18:27Z",
-    "record_count": 235,
+    "updated_at": "2026-12-30T09:57:50Z",
+    "record_count": 236,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -6862,6 +6862,36 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "8ac12fc88b26843e7c95be9a1a9fa6ce8771989ad34409bd9463ad4fe3f5d627"
+    },
+    {
+      "id": "b7122a654680ad469b7fd21f",
+      "first_observed_at": "2026-12-30T09:57:50Z",
+      "snapshot": {
+        "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+        "publisher": "The Guardian Technology",
+        "published_at": "2026-12-30T06:00:13Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "a5c130dc212b3645d55813493a6fffa4d696770a9ea8f6d270c63a4ac22111de"
     }
   ]
 }

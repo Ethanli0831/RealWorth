@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-30T17:36:15Z",
-    "record_count": 238,
+    "updated_at": "2026-12-30T22:56:19Z",
+    "record_count": 239,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -6952,6 +6952,36 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "046e5473f8e4f81f83d6d7922ac8e381149041f6a17d3deab69e003861eda1e2"
+    },
+    {
+      "id": "46a40fe2196af5dd9870cdcf",
+      "first_observed_at": "2026-12-30T22:56:19Z",
+      "snapshot": {
+        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "publisher": "The Guardian Business",
+        "published_at": "2026-12-30T21:20:02Z",
+        "categories": [
+          "rates"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "877a6aae490c1c82248ffe7103e8412f485c0dc5120d1f7de221cc9f125174b4",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "11a67f31c2a9074cac8276f150931f2f2aa81fc89f316141622b966e547337e1"
     }
   ]
 }

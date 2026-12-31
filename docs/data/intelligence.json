@@ -1,10 +1,10 @@
 {
   "meta": {
-    "checked_at": "2026-12-31T07:15:21Z",
-    "scan_started_at": "2026-12-31T07:06:25Z",
+    "checked_at": "2026-12-31T15:48:10Z",
+    "scan_started_at": "2026-12-31T15:38:34Z",
     "provider_requested": "local",
     "article_reads": 7,
-    "ai_interpretations": 5,
+    "ai_interpretations": 6,
     "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
@@ -19,65 +19,12 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-30T21:20:02Z",
-      "historical": null,
-      "read_at": "2026-12-31T07:05:36Z",
-      "body_sha256": "7dc45d67a925c1497e41db849085308e2be1f472aa98915fe9c44db73ae4435e",
-      "body_characters": 3069,
-      "model_context_characters": 3069,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "US Federal Reserve officials suggest further rate hikes amid inflation concerns, with nearly all participants supporting additional increases.",
-        "evidence_ids": [
-          "E1",
-          "E6"
-        ],
-        "chain": [
-          "reported_event: Fed officials suggest further rate hikes",
-          "financial_channel: If inflation remains high, monetary policy tightening will continue",
-          "asset_hypothesis: If inflation persists, gold may be seen as a hedge"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If inflation remains high, gold may be seen as a hedge against monetary policy tightening."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If inflation persists, Bitcoin may also see increased demand as a hedge, but liquidity concerns remain unclear."
-        },
-        "uncertainty": "If the economy shows unexpected strength, the need for further rate hikes may diminish, reducing pressure on gold and Bitcoin."
-      },
-      "evidence": {
-        "E1": "Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December",
-        "E6": "‘Almost all’ policymakers suggest further rate increases to come – and some"
-      },
-      "analyzed_at": "2026-12-30T23:59:47Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-28T14:15:21Z",
-      "historical": null,
-      "read_at": "2026-12-31T07:06:25Z",
-      "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
-      "body_characters": 4761,
-      "model_context_characters": 4500,
-      "status": "Unavailable: AI reported event does not match the article topic"
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "publisher": "BBC Business",
       "published_at": "2026-12-28T08:29:23Z",
       "historical": null,
-      "read_at": "2026-12-31T07:05:36Z",
+      "read_at": "2026-12-31T15:37:37Z",
       "body_sha256": "0207b7d59eb7678efcd8c4e85dda6956d4083da6a12a1dc1f95d9060d341ccd1",
       "body_characters": 6023,
       "model_context_characters": 4500,
@@ -118,7 +65,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-29T21:59:52Z",
       "historical": null,
-      "read_at": "2026-12-31T07:13:25Z",
+      "read_at": "2026-12-31T15:37:37Z",
       "body_sha256": "b2215af83f8ec2e6df64495638e5ce384e78ead6947456effb469a3cf3c7124d",
       "body_characters": 3459,
       "model_context_characters": 3459,
@@ -159,7 +106,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-25T14:01:20Z",
       "historical": null,
-      "read_at": "2026-12-30T09:43:49Z",
+      "read_at": "2026-12-31T15:37:37Z",
       "body_sha256": "0e837718edb4ccaec6d31a35f57cff24db7ee58aa237e0807f3bb6502d8fd7fb",
       "body_characters": 4885,
       "model_context_characters": 4500,
@@ -200,11 +147,40 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-29T11:00:50Z",
       "historical": null,
-      "read_at": "2026-12-31T07:15:21Z",
+      "read_at": "2026-12-31T15:38:36Z",
       "body_sha256": "9442200b6083188e36503afd6cb5579270e3ac40281114379f305ff84bf89311",
       "body_characters": 5829,
       "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "The US economy experienced instability in 2026 due to high gas prices, AI spending, and inflation.",
+        "evidence_ids": [
+          "E2",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: record-high gas prices and inflation",
+          "financial_channel: If higher energy costs, then core inflation remains elevated",
+          "asset_hypothesis: If inflation persists, then gold may see demand"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If inflation remains high, gold may be sought as a hedge."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If Bitcoin's role as a hedge is unclear, it may not react strongly."
+        },
+        "uncertainty": "If the economy stabilizes, gold's demand could decrease."
+      },
+      "evidence": {
+        "E2": "Still, the topline annualized inflation rate remains high and has caught the",
+        "E4": "In May, gas prices were up 40% compared with the same time"
+      },
+      "analyzed_at": "2026-12-31T15:43:35Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
@@ -212,7 +188,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-25T14:00:54Z",
       "historical": null,
-      "read_at": "2026-12-30T23:54:25Z",
+      "read_at": "2026-12-31T15:37:38Z",
       "body_sha256": "24ccfa2c22f0e7256a0b97d6140c980988fc1554c5b61fb2247d852e607f3c8c",
       "body_characters": 5714,
       "model_context_characters": 4500,
@@ -246,6 +222,59 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-30T21:20:02Z",
+      "historical": null,
+      "read_at": "2026-12-31T15:37:38Z",
+      "body_sha256": "7dc45d67a925c1497e41db849085308e2be1f472aa98915fe9c44db73ae4435e",
+      "body_characters": 3069,
+      "model_context_characters": 3069,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "US Federal Reserve officials suggest further rate hikes amid inflation concerns, with nearly all participants supporting additional increases.",
+        "evidence_ids": [
+          "E1",
+          "E6"
+        ],
+        "chain": [
+          "reported_event: Fed officials suggest further rate hikes",
+          "financial_channel: If inflation remains high, monetary policy tightening will continue",
+          "asset_hypothesis: If inflation persists, gold may be seen as a hedge"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If inflation remains high, gold may be seen as a hedge against monetary policy tightening."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If inflation persists, Bitcoin may also see increased demand as a hedge, but liquidity concerns remain unclear."
+        },
+        "uncertainty": "If the economy shows unexpected strength, the need for further rate hikes may diminish, reducing pressure on gold and Bitcoin."
+      },
+      "evidence": {
+        "E1": "Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December",
+        "E6": "‘Almost all’ policymakers suggest further rate increases to come – and some"
+      },
+      "analyzed_at": "2026-12-30T23:59:47Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-28T14:15:21Z",
+      "historical": null,
+      "read_at": "2026-12-31T15:43:35Z",
+      "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
+      "body_characters": 4761,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI reported event does not match the article topic"
     }
   ]
 }

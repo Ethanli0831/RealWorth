@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-30T22:56:19Z",
-    "record_count": 239,
+    "updated_at": "2026-12-31T11:32:38Z",
+    "record_count": 240,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -6982,6 +6982,34 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "11a67f31c2a9074cac8276f150931f2f2aa81fc89f316141622b966e547337e1"
+    },
+    {
+      "id": "19b0df2171b296553389cf37",
+      "first_observed_at": "2026-12-31T11:32:38Z",
+      "snapshot": {
+        "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+        "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Technology",
+        "published_at": "2026-12-23T12:36:17Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Proposal or possibility reported; not enacted law",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "d84f95c8ab7b1bf4ffa5576c98451810ea625b3775f4ddc61837740eb0841b47"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "meta": {
-    "checked_at": "2026-12-31T00:05:02Z",
-    "scan_started_at": "2026-12-30T23:55:08Z",
+    "checked_at": "2026-12-31T07:15:21Z",
+    "scan_started_at": "2026-12-31T07:06:25Z",
     "provider_requested": "local",
-    "article_reads": 8,
+    "article_reads": 7,
     "ai_interpretations": 5,
     "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
@@ -19,94 +19,12 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-25T14:00:54Z",
-      "historical": null,
-      "read_at": "2026-12-30T23:54:25Z",
-      "body_sha256": "24ccfa2c22f0e7256a0b97d6140c980988fc1554c5b61fb2247d852e607f3c8c",
-      "body_characters": 5714,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Australia faced tech turmoil in 2026 with social media bans, AI cyber-attacks, and datacentre regulations.",
-        "evidence_ids": [
-          "E3",
-          "E5"
-        ],
-        "chain": [
-          "reported_event: tech turmoil",
-          "financial_channel: If AI cyber-attacks increase, risk appetite may decline",
-          "asset_hypothesis: If risk appetite declines, both gold and Bitcoin may see mixed reactions"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If risk appetite declines, investors may seek safe-haven assets like gold."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite declines, Bitcoin may follow gold, but if liquidity concerns arise, it may underperform."
-        },
-        "uncertainty": "If AI technology improves and becomes more accepted, risk appetite may increase, reducing demand for safe-haven assets."
-      },
-      "evidence": {
-        "E3": "Datacentres, smartglasses and teens dodging the social media ban have kept the",
-        "E5": "Australia earned a reputation globally of taking on big tech in 2026,"
-      },
-      "analyzed_at": "2026-12-26T15:58:27Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-      "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-24T07:00:55Z",
-      "historical": null,
-      "read_at": "2026-12-30T23:54:25Z",
-      "body_sha256": "7e03f297a00119b7d7779cfbae07be9370f947c5a778488a73c4e81704853f22",
-      "body_characters": 3921,
-      "model_context_characters": 3921,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Western oil firms are expected to make over $200bn in profits this year due to soaring oil and gas prices triggered by the Iran conflict.",
-        "evidence_ids": [
-          "E4",
-          "E6"
-        ],
-        "chain": [
-          "reported_event: oil and gas prices soar",
-          "financial_channel: If oil prices rise, it can increase demand for gold as a hedge.",
-          "asset_hypothesis: If oil prices remain high, it could reduce risk appetite for Bitcoin."
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If oil prices continue to rise, it may increase demand for gold as a hedge against inflation."
-        },
-        "bitcoin": {
-          "direction": "down",
-          "condition": "If oil prices stabilize and risk appetite improves, it could reduce demand for Bitcoin as a speculative asset."
-        },
-        "uncertainty": "If the Iran conflict ends and oil prices fall, it could reduce the demand for both gold and Bitcoin."
-      },
-      "evidence": {
-        "E4": "Western oil companies are expected to amass profits of more than $200bn",
-        "E6": "The Iran war caused the most severe disruption to global energy supplies"
-      },
-      "analyzed_at": "2026-12-24T19:17:14Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
       "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
       "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
       "publisher": "The Guardian Business",
       "published_at": "2026-12-30T21:20:02Z",
       "historical": null,
-      "read_at": "2026-12-30T23:55:09Z",
+      "read_at": "2026-12-31T07:05:36Z",
       "body_sha256": "7dc45d67a925c1497e41db849085308e2be1f472aa98915fe9c44db73ae4435e",
       "body_characters": 3069,
       "model_context_characters": 3069,
@@ -147,7 +65,7 @@
       "publisher": "The Guardian Technology",
       "published_at": "2026-12-28T14:15:21Z",
       "historical": null,
-      "read_at": "2026-12-30T23:59:47Z",
+      "read_at": "2026-12-31T07:06:25Z",
       "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
       "body_characters": 4761,
       "model_context_characters": 4500,
@@ -159,7 +77,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-28T08:29:23Z",
       "historical": null,
-      "read_at": "2026-12-30T09:43:49Z",
+      "read_at": "2026-12-31T07:05:36Z",
       "body_sha256": "0207b7d59eb7678efcd8c4e85dda6956d4083da6a12a1dc1f95d9060d341ccd1",
       "body_characters": 6023,
       "model_context_characters": 4500,
@@ -200,11 +118,40 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-29T21:59:52Z",
       "historical": null,
-      "read_at": "2026-12-31T00:05:02Z",
+      "read_at": "2026-12-31T07:13:25Z",
       "body_sha256": "b2215af83f8ec2e6df64495638e5ce384e78ead6947456effb469a3cf3c7124d",
       "body_characters": 3459,
       "model_context_characters": 3459,
-      "status": "Public body read; queued for AI"
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "A federal judge found Trump likely violating the constitution by allowing Wall Street firms exclusive access to market-moving posts on his Truth Social platform.",
+        "evidence_ids": [
+          "E5",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Trump's Truth Social platform gives firms early access to market-moving posts.",
+          "financial_channel: If firms have early access, it could affect market liquidity.",
+          "asset_hypothesis: If market liquidity improves, gold and Bitcoin could see mixed reactions."
+        ],
+        "gold": {
+          "direction": "mixed",
+          "condition": "If market liquidity improves, gold may see increased demand as a safe-haven, but if risk appetite increases, gold could face selling pressure."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If market liquidity improves, Bitcoin could benefit from increased trading activity, but if risk appetite increases, it may face selling pressure."
+        },
+        "uncertainty": "If the judge's ruling is overturned on appeal, the exclusive access could continue, affecting market dynamics differently."
+      },
+      "evidence": {
+        "E5": "Donald Trump is probably violating the constitution by letting Wall Street firms",
+        "E4": "President rebuked over service giving firms access to market-moving information sooner than"
+      },
+      "analyzed_at": "2026-12-31T07:15:21Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -253,11 +200,52 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-29T11:00:50Z",
       "historical": null,
-      "read_at": "2026-12-31T00:05:02Z",
+      "read_at": "2026-12-31T07:15:21Z",
       "body_sha256": "9442200b6083188e36503afd6cb5579270e3ac40281114379f305ff84bf89311",
       "body_characters": 5829,
       "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-25T14:00:54Z",
+      "historical": null,
+      "read_at": "2026-12-30T23:54:25Z",
+      "body_sha256": "24ccfa2c22f0e7256a0b97d6140c980988fc1554c5b61fb2247d852e607f3c8c",
+      "body_characters": 5714,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Australia faced tech turmoil in 2026 with social media bans, AI cyber-attacks, and datacentre regulations.",
+        "evidence_ids": [
+          "E3",
+          "E5"
+        ],
+        "chain": [
+          "reported_event: tech turmoil",
+          "financial_channel: If AI cyber-attacks increase, risk appetite may decline",
+          "asset_hypothesis: If risk appetite declines, both gold and Bitcoin may see mixed reactions"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If risk appetite declines, investors may seek safe-haven assets like gold."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite declines, Bitcoin may follow gold, but if liquidity concerns arise, it may underperform."
+        },
+        "uncertainty": "If AI technology improves and becomes more accepted, risk appetite may increase, reducing demand for safe-haven assets."
+      },
+      "evidence": {
+        "E3": "Datacentres, smartglasses and teens dodging the social media ban have kept the",
+        "E5": "Australia earned a reputation globally of taking on big tech in 2026,"
+      },
+      "analyzed_at": "2026-12-26T15:58:27Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     }
   ]
 }

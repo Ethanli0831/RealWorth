@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-30T18:04:43Z",
-    "scan_started_at": "2026-12-30T17:55:29Z",
+    "checked_at": "2026-12-31T00:05:02Z",
+    "scan_started_at": "2026-12-30T23:55:08Z",
     "provider_requested": "local",
-    "article_reads": 7,
-    "ai_interpretations": 4,
-    "new_interpretations": 0,
+    "article_reads": 8,
+    "ai_interpretations": 5,
+    "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -19,16 +19,127 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-      "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
       "publisher": "The Guardian Business",
-      "published_at": "2026-12-29T21:59:52Z",
+      "published_at": "2026-12-25T14:00:54Z",
       "historical": null,
-      "read_at": "2026-12-30T17:55:30Z",
-      "body_sha256": "b2215af83f8ec2e6df64495638e5ce384e78ead6947456effb469a3cf3c7124d",
-      "body_characters": 3459,
-      "model_context_characters": 3459,
-      "status": "Unavailable: AI chain contains no financial transmission mechanism"
+      "read_at": "2026-12-30T23:54:25Z",
+      "body_sha256": "24ccfa2c22f0e7256a0b97d6140c980988fc1554c5b61fb2247d852e607f3c8c",
+      "body_characters": 5714,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Australia faced tech turmoil in 2026 with social media bans, AI cyber-attacks, and datacentre regulations.",
+        "evidence_ids": [
+          "E3",
+          "E5"
+        ],
+        "chain": [
+          "reported_event: tech turmoil",
+          "financial_channel: If AI cyber-attacks increase, risk appetite may decline",
+          "asset_hypothesis: If risk appetite declines, both gold and Bitcoin may see mixed reactions"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If risk appetite declines, investors may seek safe-haven assets like gold."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite declines, Bitcoin may follow gold, but if liquidity concerns arise, it may underperform."
+        },
+        "uncertainty": "If AI technology improves and becomes more accepted, risk appetite may increase, reducing demand for safe-haven assets."
+      },
+      "evidence": {
+        "E3": "Datacentres, smartglasses and teens dodging the social media ban have kept the",
+        "E5": "Australia earned a reputation globally of taking on big tech in 2026,"
+      },
+      "analyzed_at": "2026-12-26T15:58:27Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+      "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-24T07:00:55Z",
+      "historical": null,
+      "read_at": "2026-12-30T23:54:25Z",
+      "body_sha256": "7e03f297a00119b7d7779cfbae07be9370f947c5a778488a73c4e81704853f22",
+      "body_characters": 3921,
+      "model_context_characters": 3921,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Western oil firms are expected to make over $200bn in profits this year due to soaring oil and gas prices triggered by the Iran conflict.",
+        "evidence_ids": [
+          "E4",
+          "E6"
+        ],
+        "chain": [
+          "reported_event: oil and gas prices soar",
+          "financial_channel: If oil prices rise, it can increase demand for gold as a hedge.",
+          "asset_hypothesis: If oil prices remain high, it could reduce risk appetite for Bitcoin."
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If oil prices continue to rise, it may increase demand for gold as a hedge against inflation."
+        },
+        "bitcoin": {
+          "direction": "down",
+          "condition": "If oil prices stabilize and risk appetite improves, it could reduce demand for Bitcoin as a speculative asset."
+        },
+        "uncertainty": "If the Iran conflict ends and oil prices fall, it could reduce the demand for both gold and Bitcoin."
+      },
+      "evidence": {
+        "E4": "Western oil companies are expected to amass profits of more than $200bn",
+        "E6": "The Iran war caused the most severe disruption to global energy supplies"
+      },
+      "analyzed_at": "2026-12-24T19:17:14Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-30T21:20:02Z",
+      "historical": null,
+      "read_at": "2026-12-30T23:55:09Z",
+      "body_sha256": "7dc45d67a925c1497e41db849085308e2be1f472aa98915fe9c44db73ae4435e",
+      "body_characters": 3069,
+      "model_context_characters": 3069,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "US Federal Reserve officials suggest further rate hikes amid inflation concerns, with nearly all participants supporting additional increases.",
+        "evidence_ids": [
+          "E1",
+          "E6"
+        ],
+        "chain": [
+          "reported_event: Fed officials suggest further rate hikes",
+          "financial_channel: If inflation remains high, monetary policy tightening will continue",
+          "asset_hypothesis: If inflation persists, gold may be seen as a hedge"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If inflation remains high, gold may be seen as a hedge against monetary policy tightening."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If inflation persists, Bitcoin may also see increased demand as a hedge, but liquidity concerns remain unclear."
+        },
+        "uncertainty": "If the economy shows unexpected strength, the need for further rate hikes may diminish, reducing pressure on gold and Bitcoin."
+      },
+      "evidence": {
+        "E1": "Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December",
+        "E6": "‘Almost all’ policymakers suggest further rate increases to come – and some"
+      },
+      "analyzed_at": "2026-12-30T23:59:47Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
@@ -36,7 +147,7 @@
       "publisher": "The Guardian Technology",
       "published_at": "2026-12-28T14:15:21Z",
       "historical": null,
-      "read_at": "2026-12-30T17:59:56Z",
+      "read_at": "2026-12-30T23:59:47Z",
       "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
       "body_characters": 4761,
       "model_context_characters": 4500,
@@ -84,15 +195,15 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
-      "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
       "publisher": "The Guardian Business",
-      "published_at": "2026-12-29T11:00:50Z",
+      "published_at": "2026-12-29T21:59:52Z",
       "historical": null,
-      "read_at": "2026-12-30T18:04:43Z",
-      "body_sha256": "9442200b6083188e36503afd6cb5579270e3ac40281114379f305ff84bf89311",
-      "body_characters": 5829,
-      "model_context_characters": 4500,
+      "read_at": "2026-12-31T00:05:02Z",
+      "body_sha256": "b2215af83f8ec2e6df64495638e5ce384e78ead6947456effb469a3cf3c7124d",
+      "body_characters": 3459,
+      "model_context_characters": 3459,
       "status": "Public body read; queued for AI"
     },
     {
@@ -137,86 +248,16 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+      "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
       "publisher": "The Guardian Business",
-      "published_at": "2026-12-25T14:00:54Z",
+      "published_at": "2026-12-29T11:00:50Z",
       "historical": null,
-      "read_at": "2026-12-30T09:43:49Z",
-      "body_sha256": "24ccfa2c22f0e7256a0b97d6140c980988fc1554c5b61fb2247d852e607f3c8c",
-      "body_characters": 5714,
+      "read_at": "2026-12-31T00:05:02Z",
+      "body_sha256": "9442200b6083188e36503afd6cb5579270e3ac40281114379f305ff84bf89311",
+      "body_characters": 5829,
       "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Australia faced tech turmoil in 2026 with social media bans, AI cyber-attacks, and datacentre regulations.",
-        "evidence_ids": [
-          "E3",
-          "E5"
-        ],
-        "chain": [
-          "reported_event: tech turmoil",
-          "financial_channel: If AI cyber-attacks increase, risk appetite may decline",
-          "asset_hypothesis: If risk appetite declines, both gold and Bitcoin may see mixed reactions"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If risk appetite declines, investors may seek safe-haven assets like gold."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite declines, Bitcoin may follow gold, but if liquidity concerns arise, it may underperform."
-        },
-        "uncertainty": "If AI technology improves and becomes more accepted, risk appetite may increase, reducing demand for safe-haven assets."
-      },
-      "evidence": {
-        "E3": "Datacentres, smartglasses and teens dodging the social media ban have kept the",
-        "E5": "Australia earned a reputation globally of taking on big tech in 2026,"
-      },
-      "analyzed_at": "2026-12-26T15:58:27Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-      "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-24T07:00:55Z",
-      "historical": null,
-      "read_at": "2026-12-30T09:43:49Z",
-      "body_sha256": "7e03f297a00119b7d7779cfbae07be9370f947c5a778488a73c4e81704853f22",
-      "body_characters": 3921,
-      "model_context_characters": 3921,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "Western oil firms are expected to make over $200bn in profits this year due to soaring oil and gas prices triggered by the Iran conflict.",
-        "evidence_ids": [
-          "E4",
-          "E6"
-        ],
-        "chain": [
-          "reported_event: oil and gas prices soar",
-          "financial_channel: If oil prices rise, it can increase demand for gold as a hedge.",
-          "asset_hypothesis: If oil prices remain high, it could reduce risk appetite for Bitcoin."
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If oil prices continue to rise, it may increase demand for gold as a hedge against inflation."
-        },
-        "bitcoin": {
-          "direction": "down",
-          "condition": "If oil prices stabilize and risk appetite improves, it could reduce demand for Bitcoin as a speculative asset."
-        },
-        "uncertainty": "If the Iran conflict ends and oil prices fall, it could reduce the demand for both gold and Bitcoin."
-      },
-      "evidence": {
-        "E4": "Western oil companies are expected to amass profits of more than $200bn",
-        "E6": "The Iran war caused the most severe disruption to global energy supplies"
-      },
-      "analyzed_at": "2026-12-24T19:17:14Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+      "status": "Public body read; queued for AI"
     }
   ]
 }

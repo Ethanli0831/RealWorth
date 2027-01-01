@@ -1,9 +1,9 @@
 {
   "meta": {
-    "checked_at": "2027-01-01T03:12:20Z",
-    "scan_started_at": "2027-01-01T03:02:32Z",
+    "checked_at": "2027-01-01T11:48:32Z",
+    "scan_started_at": "2027-01-01T11:41:56Z",
     "provider_requested": "local",
-    "article_reads": 7,
+    "article_reads": 10,
     "ai_interpretations": 6,
     "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
@@ -19,86 +19,16 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-      "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-29T21:59:52Z",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "title": "Four things to consider as energy prices soar",
+      "publisher": "BBC Business",
+      "published_at": "2027-01-01T01:34:37Z",
       "historical": null,
-      "read_at": "2027-01-01T03:01:57Z",
-      "body_sha256": "b2215af83f8ec2e6df64495638e5ce384e78ead6947456effb469a3cf3c7124d",
-      "body_characters": 3459,
-      "model_context_characters": 3459,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "A federal judge found Trump likely violating the constitution by allowing Wall Street firms exclusive access to market-moving posts on his Truth Social platform.",
-        "evidence_ids": [
-          "E5",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: Trump's Truth Social platform gives firms early access to market-moving posts.",
-          "financial_channel: If firms have early access, it could affect market liquidity.",
-          "asset_hypothesis: If market liquidity improves, gold and Bitcoin could see mixed reactions."
-        ],
-        "gold": {
-          "direction": "mixed",
-          "condition": "If market liquidity improves, gold may see increased demand as a safe-haven, but if risk appetite increases, gold could face selling pressure."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If market liquidity improves, Bitcoin could benefit from increased trading activity, but if risk appetite increases, it may face selling pressure."
-        },
-        "uncertainty": "If the judge's ruling is overturned on appeal, the exclusive access could continue, affecting market dynamics differently."
-      },
-      "evidence": {
-        "E5": "Donald Trump is probably violating the constitution by letting Wall Street firms",
-        "E4": "President rebuked over service giving firms access to market-moving information sooner than"
-      },
-      "analyzed_at": "2026-12-31T07:15:21Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
-      "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-29T11:00:50Z",
-      "historical": null,
-      "read_at": "2027-01-01T03:01:57Z",
-      "body_sha256": "9442200b6083188e36503afd6cb5579270e3ac40281114379f305ff84bf89311",
-      "body_characters": 5829,
+      "read_at": "2027-01-01T11:41:57Z",
+      "body_sha256": "f68a3609356e188eb38e8364fb2d63949bfcec5f499c1d5460b919cc5271d2b2",
+      "body_characters": 5203,
       "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "The US economy experienced instability in 2026 due to high gas prices, AI spending, and inflation.",
-        "evidence_ids": [
-          "E2",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: record-high gas prices and inflation",
-          "financial_channel: If higher energy costs, then core inflation remains elevated",
-          "asset_hypothesis: If inflation persists, then gold may see demand"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If inflation remains high, gold may be sought as a hedge."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If Bitcoin's role as a hedge is unclear, it may not react strongly."
-        },
-        "uncertainty": "If the economy stabilizes, gold's demand could decrease."
-      },
-      "evidence": {
-        "E2": "Still, the topline annualized inflation rate remains high and has caught the",
-        "E4": "In May, gas prices were up 40% compared with the same time"
-      },
-      "analyzed_at": "2026-12-31T15:43:35Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+      "status": "Unavailable: AI chain contains no financial transmission mechanism"
     },
     {
       "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
@@ -106,52 +36,40 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-31T17:05:15Z",
       "historical": null,
-      "read_at": "2027-01-01T03:02:32Z",
-      "body_sha256": "b21ae1656c675098cfa35758ebef55eae8bbb7d18265e1e2a39f7247bbef098f",
-      "body_characters": 2757,
-      "model_context_characters": 2757,
+      "read_at": "2027-01-01T11:46:45Z",
+      "body_sha256": "4888df55ba6a7c860a20f8f21a969d43677dc3be80aa9f0e8cef0d0e95599a4d",
+      "body_characters": 2758,
+      "model_context_characters": 2758,
       "status": "AI interpretation generated · not independently verified",
       "analysis": {
-        "summary": "Oil prices rose sharply after reports of Trump meeting with national security aides to discuss potential strikes on Iran, causing a 45% increase for the year.",
+        "summary": "Oil prices rose sharply after reports of Trump meeting with national security aides to discuss potential strikes on Iran.",
         "evidence_ids": [
-          "E4",
+          "E1",
           "E5"
         ],
         "chain": [
           "reported_event: Trump meeting with national security aides",
           "financial_channel: If geopolitical tensions increase, oil supply risks rise",
-          "asset_hypothesis: If risk appetite decreases, oil prices will rise"
+          "asset_hypothesis: If geopolitical risks increase, oil demand may rise"
         ],
         "gold": {
           "direction": "up",
-          "condition": "If geopolitical tensions increase, gold may be seen as a safer haven."
+          "condition": "If inflationary pressures increase due to higher oil prices, gold may be seen as a hedge."
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If risk appetite decreases, Bitcoin may lose appeal as a safe-haven asset."
+          "condition": "If risk appetite increases due to geopolitical tensions, Bitcoin may be seen as a risky asset; if liquidity tightens, Bitcoin may be seen as a safe-haven."
         },
-        "uncertainty": "If Trump's plans are not implemented, oil prices may not continue to rise."
+        "uncertainty": "If Trump does not follow through with military strikes, oil prices may fall, reducing the impact on both gold and Bitcoin."
       },
       "evidence": {
-        "E4": "Brent crude on track to close year 45% higher than at start",
+        "E1": "Trump is said to have met his top national security aides at",
         "E5": "Donald Trump has caused a jump in global oil prices after reportedly"
       },
-      "analyzed_at": "2027-01-01T03:05:03Z",
+      "analyzed_at": "2027-01-01T11:48:31Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-28T14:15:21Z",
-      "historical": null,
-      "read_at": "2027-01-01T03:05:03Z",
-      "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
-      "body_characters": 4761,
-      "model_context_characters": 4500,
-      "status": "Unavailable: AI reported event does not match the article topic"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
@@ -195,47 +113,6 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "title": "China warns of global economic chaos over US chip law",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-25T14:01:20Z",
-      "historical": null,
-      "read_at": "2026-12-31T22:03:21Z",
-      "body_sha256": "0e837718edb4ccaec6d31a35f57cff24db7ee58aa237e0807f3bb6502d8fd7fb",
-      "body_characters": 4885,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "China warns of global economic chaos over new US chip export controls.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: US implements new chip export controls",
-          "financial_channel: If supply chains are disrupted, global trade may decline",
-          "asset_hypothesis: If AI development is hindered, tech innovation may slow"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global trade uncertainty increases, gold may be seen as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, Bitcoin may underperform as a risky asset; if liquidity tightens, it may outperform as a store of value."
-        },
-        "uncertainty": "If the US legislation is not implemented, global economic disruption may be avoided."
-      },
-      "evidence": {
-        "E1": "China has warned that new US controls on chip exports will lead",
-        "E2": "When it comes to the chips that make AI possible \"the US"
-      },
-      "analyzed_at": "2026-12-26T08:59:41Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
       "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
       "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
       "publisher": "The Guardian Business",
@@ -272,6 +149,165 @@
         "E6": "‘Almost all’ policymakers suggest further rate increases to come – and some"
       },
       "analyzed_at": "2026-12-30T23:59:47Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-29T21:59:52Z",
+      "historical": null,
+      "read_at": "2027-01-01T03:01:57Z",
+      "body_sha256": "b2215af83f8ec2e6df64495638e5ce384e78ead6947456effb469a3cf3c7124d",
+      "body_characters": 3459,
+      "model_context_characters": 3459,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "A federal judge found Trump likely violating the constitution by allowing Wall Street firms exclusive access to market-moving posts on his Truth Social platform.",
+        "evidence_ids": [
+          "E5",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Trump's Truth Social platform gives firms early access to market-moving posts.",
+          "financial_channel: If firms have early access, it could affect market liquidity.",
+          "asset_hypothesis: If market liquidity improves, gold and Bitcoin could see mixed reactions."
+        ],
+        "gold": {
+          "direction": "mixed",
+          "condition": "If market liquidity improves, gold may see increased demand as a safe-haven, but if risk appetite increases, gold could face selling pressure."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If market liquidity improves, Bitcoin could benefit from increased trading activity, but if risk appetite increases, it may face selling pressure."
+        },
+        "uncertainty": "If the judge's ruling is overturned on appeal, the exclusive access could continue, affecting market dynamics differently."
+      },
+      "evidence": {
+        "E5": "Donald Trump is probably violating the constitution by letting Wall Street firms",
+        "E4": "President rebuked over service giving firms access to market-moving information sooner than"
+      },
+      "analyzed_at": "2026-12-31T07:15:21Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+      "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-29T11:00:50Z",
+      "historical": null,
+      "read_at": "2027-01-01T03:01:57Z",
+      "body_sha256": "9442200b6083188e36503afd6cb5579270e3ac40281114379f305ff84bf89311",
+      "body_characters": 5829,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "The US economy experienced instability in 2026 due to high gas prices, AI spending, and inflation.",
+        "evidence_ids": [
+          "E2",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: record-high gas prices and inflation",
+          "financial_channel: If higher energy costs, then core inflation remains elevated",
+          "asset_hypothesis: If inflation persists, then gold may see demand"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If inflation remains high, gold may be sought as a hedge."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If Bitcoin's role as a hedge is unclear, it may not react strongly."
+        },
+        "uncertainty": "If the economy stabilizes, gold's demand could decrease."
+      },
+      "evidence": {
+        "E2": "Still, the topline annualized inflation rate remains high and has caught the",
+        "E4": "In May, gas prices were up 40% compared with the same time"
+      },
+      "analyzed_at": "2026-12-31T15:43:35Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "publisher": "BBC Business",
+      "published_at": "2027-01-01T04:10:27Z",
+      "historical": null,
+      "read_at": "2027-01-01T11:48:31Z",
+      "body_sha256": "b67f899e107f269a284ce7ca1887659d4a749c0016b0c724aecd6cb1cd47f5b7",
+      "body_characters": 4863,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-31T23:20:27Z",
+      "historical": null,
+      "read_at": "2027-01-01T11:48:32Z",
+      "body_sha256": "5dc8f510c83c09607940ec9b5b4972c68db5d36c7d939a5f8cadc2133e85cd65",
+      "body_characters": 3526,
+      "model_context_characters": 3526,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-28T14:15:21Z",
+      "historical": null,
+      "read_at": "2027-01-01T11:48:32Z",
+      "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
+      "body_characters": 4761,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "title": "China warns of global economic chaos over US chip law",
+      "publisher": "BBC Business",
+      "published_at": "2026-12-25T14:01:20Z",
+      "historical": null,
+      "read_at": "2026-12-31T22:03:21Z",
+      "body_sha256": "0e837718edb4ccaec6d31a35f57cff24db7ee58aa237e0807f3bb6502d8fd7fb",
+      "body_characters": 4885,
+      "model_context_characters": 4500,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "China warns of global economic chaos over new US chip export controls.",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "chain": [
+          "reported_event: US implements new chip export controls",
+          "financial_channel: If supply chains are disrupted, global trade may decline",
+          "asset_hypothesis: If AI development is hindered, tech innovation may slow"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If global trade uncertainty increases, gold may be seen as a safe haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, Bitcoin may underperform as a risky asset; if liquidity tightens, it may outperform as a store of value."
+        },
+        "uncertainty": "If the US legislation is not implemented, global economic disruption may be avoided."
+      },
+      "evidence": {
+        "E1": "China has warned that new US controls on chip exports will lead",
+        "E2": "When it comes to the chips that make AI possible \"the US"
+      },
+      "analyzed_at": "2026-12-26T08:59:41Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"

@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2026-12-31T11:32:38Z",
-    "record_count": 240,
+    "updated_at": "2027-01-01T00:17:29Z",
+    "record_count": 241,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -7010,6 +7010,36 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "d84f95c8ab7b1bf4ffa5576c98451810ea625b3775f4ddc61837740eb0841b47"
+    },
+    {
+      "id": "b2097bcca29562aadffcca1d",
+      "first_observed_at": "2027-01-01T00:17:29Z",
+      "snapshot": {
+        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+        "publisher": "The Guardian Business",
+        "published_at": "2026-12-31T17:05:15Z",
+        "categories": [
+          "energy"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "GLD",
+          "SPY",
+          "TLT"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "d8bbcc3e2536f510751f3f7fc1417a5af288b2bec41ac3c65aa827eef6c5d064",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "330e0576239f873c1d4ffcde1f87f306a31deff1bc0d460ea76703b857cb5fb0"
     }
   ]
 }

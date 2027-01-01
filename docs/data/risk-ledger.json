@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2027-01-01T07:13:52Z",
-    "record_count": 244,
+    "updated_at": "2027-01-01T15:54:11Z",
+    "record_count": 246,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -7128,6 +7128,62 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "6179337190c481fa8831e27fc75eaaba4d06a8048a319d1013c615f3bff75eeb"
+    },
+    {
+      "id": "63d4ec23a2c4398cb3cdc205",
+      "first_observed_at": "2027-01-01T15:54:11Z",
+      "snapshot": {
+        "title": "Inside the lobbying war over the US AI laws",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+        "publisher": "The Guardian US Politics",
+        "published_at": "2027-01-01T15:00:22Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "c4bf1709cdc9a2a510405bb136caf32f702012b3e9ad953f990518b381316e31"
+    },
+    {
+      "id": "2eb488b1293f124a3b56817b",
+      "first_observed_at": "2027-01-01T15:54:11Z",
+      "snapshot": {
+        "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+        "publisher": "The Guardian Technology",
+        "published_at": "2027-01-01T14:11:33Z",
+        "categories": [
+          "ai_regulation"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Proposal or possibility reported; not enacted law",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "a67f3025403ec3d2b54bb9c00710c4521db30de849184b1d5fd665058941ef10"
     }
   ]
 }

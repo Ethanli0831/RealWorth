@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-31T22:11:06Z",
-    "scan_started_at": "2026-12-31T22:04:22Z",
+    "checked_at": "2027-01-01T03:12:20Z",
+    "scan_started_at": "2027-01-01T03:02:32Z",
     "provider_requested": "local",
-    "article_reads": 6,
-    "ai_interpretations": 5,
-    "new_interpretations": 0,
+    "article_reads": 7,
+    "ai_interpretations": 6,
+    "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
   },
@@ -17,6 +17,141 @@
       "published_at": null,
       "historical": true,
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-29T21:59:52Z",
+      "historical": null,
+      "read_at": "2027-01-01T03:01:57Z",
+      "body_sha256": "b2215af83f8ec2e6df64495638e5ce384e78ead6947456effb469a3cf3c7124d",
+      "body_characters": 3459,
+      "model_context_characters": 3459,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "A federal judge found Trump likely violating the constitution by allowing Wall Street firms exclusive access to market-moving posts on his Truth Social platform.",
+        "evidence_ids": [
+          "E5",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: Trump's Truth Social platform gives firms early access to market-moving posts.",
+          "financial_channel: If firms have early access, it could affect market liquidity.",
+          "asset_hypothesis: If market liquidity improves, gold and Bitcoin could see mixed reactions."
+        ],
+        "gold": {
+          "direction": "mixed",
+          "condition": "If market liquidity improves, gold may see increased demand as a safe-haven, but if risk appetite increases, gold could face selling pressure."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If market liquidity improves, Bitcoin could benefit from increased trading activity, but if risk appetite increases, it may face selling pressure."
+        },
+        "uncertainty": "If the judge's ruling is overturned on appeal, the exclusive access could continue, affecting market dynamics differently."
+      },
+      "evidence": {
+        "E5": "Donald Trump is probably violating the constitution by letting Wall Street firms",
+        "E4": "President rebuked over service giving firms access to market-moving information sooner than"
+      },
+      "analyzed_at": "2026-12-31T07:15:21Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+      "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-29T11:00:50Z",
+      "historical": null,
+      "read_at": "2027-01-01T03:01:57Z",
+      "body_sha256": "9442200b6083188e36503afd6cb5579270e3ac40281114379f305ff84bf89311",
+      "body_characters": 5829,
+      "model_context_characters": 4500,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "The US economy experienced instability in 2026 due to high gas prices, AI spending, and inflation.",
+        "evidence_ids": [
+          "E2",
+          "E4"
+        ],
+        "chain": [
+          "reported_event: record-high gas prices and inflation",
+          "financial_channel: If higher energy costs, then core inflation remains elevated",
+          "asset_hypothesis: If inflation persists, then gold may see demand"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If inflation remains high, gold may be sought as a hedge."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If Bitcoin's role as a hedge is unclear, it may not react strongly."
+        },
+        "uncertainty": "If the economy stabilizes, gold's demand could decrease."
+      },
+      "evidence": {
+        "E2": "Still, the topline annualized inflation rate remains high and has caught the",
+        "E4": "In May, gas prices were up 40% compared with the same time"
+      },
+      "analyzed_at": "2026-12-31T15:43:35Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-31T17:05:15Z",
+      "historical": null,
+      "read_at": "2027-01-01T03:02:32Z",
+      "body_sha256": "b21ae1656c675098cfa35758ebef55eae8bbb7d18265e1e2a39f7247bbef098f",
+      "body_characters": 2757,
+      "model_context_characters": 2757,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "Oil prices rose sharply after reports of Trump meeting with national security aides to discuss potential strikes on Iran, causing a 45% increase for the year.",
+        "evidence_ids": [
+          "E4",
+          "E5"
+        ],
+        "chain": [
+          "reported_event: Trump meeting with national security aides",
+          "financial_channel: If geopolitical tensions increase, oil supply risks rise",
+          "asset_hypothesis: If risk appetite decreases, oil prices will rise"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If geopolitical tensions increase, gold may be seen as a safer haven."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite decreases, Bitcoin may lose appeal as a safe-haven asset."
+        },
+        "uncertainty": "If Trump's plans are not implemented, oil prices may not continue to rise."
+      },
+      "evidence": {
+        "E4": "Brent crude on track to close year 45% higher than at start",
+        "E5": "Donald Trump has caused a jump in global oil prices after reportedly"
+      },
+      "analyzed_at": "2027-01-01T03:05:03Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-28T14:15:21Z",
+      "historical": null,
+      "read_at": "2027-01-01T03:05:03Z",
+      "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
+      "body_characters": 4761,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI reported event does not match the article topic"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
@@ -101,88 +236,6 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-      "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-29T21:59:52Z",
-      "historical": null,
-      "read_at": "2026-12-31T22:03:22Z",
-      "body_sha256": "b2215af83f8ec2e6df64495638e5ce384e78ead6947456effb469a3cf3c7124d",
-      "body_characters": 3459,
-      "model_context_characters": 3459,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "A federal judge found Trump likely violating the constitution by allowing Wall Street firms exclusive access to market-moving posts on his Truth Social platform.",
-        "evidence_ids": [
-          "E5",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: Trump's Truth Social platform gives firms early access to market-moving posts.",
-          "financial_channel: If firms have early access, it could affect market liquidity.",
-          "asset_hypothesis: If market liquidity improves, gold and Bitcoin could see mixed reactions."
-        ],
-        "gold": {
-          "direction": "mixed",
-          "condition": "If market liquidity improves, gold may see increased demand as a safe-haven, but if risk appetite increases, gold could face selling pressure."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If market liquidity improves, Bitcoin could benefit from increased trading activity, but if risk appetite increases, it may face selling pressure."
-        },
-        "uncertainty": "If the judge's ruling is overturned on appeal, the exclusive access could continue, affecting market dynamics differently."
-      },
-      "evidence": {
-        "E5": "Donald Trump is probably violating the constitution by letting Wall Street firms",
-        "E4": "President rebuked over service giving firms access to market-moving information sooner than"
-      },
-      "analyzed_at": "2026-12-31T07:15:21Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
-      "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-29T11:00:50Z",
-      "historical": null,
-      "read_at": "2026-12-31T22:03:22Z",
-      "body_sha256": "9442200b6083188e36503afd6cb5579270e3ac40281114379f305ff84bf89311",
-      "body_characters": 5829,
-      "model_context_characters": 4500,
-      "status": "AI interpretation generated · not independently verified",
-      "analysis": {
-        "summary": "The US economy experienced instability in 2026 due to high gas prices, AI spending, and inflation.",
-        "evidence_ids": [
-          "E2",
-          "E4"
-        ],
-        "chain": [
-          "reported_event: record-high gas prices and inflation",
-          "financial_channel: If higher energy costs, then core inflation remains elevated",
-          "asset_hypothesis: If inflation persists, then gold may see demand"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If inflation remains high, gold may be sought as a hedge."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If Bitcoin's role as a hedge is unclear, it may not react strongly."
-        },
-        "uncertainty": "If the economy stabilizes, gold's demand could decrease."
-      },
-      "evidence": {
-        "E2": "Still, the topline annualized inflation rate remains high and has caught the",
-        "E4": "In May, gas prices were up 40% compared with the same time"
-      },
-      "analyzed_at": "2026-12-31T15:43:35Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
       "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
       "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
       "publisher": "The Guardian Business",
@@ -192,7 +245,7 @@
       "body_sha256": "7dc45d67a925c1497e41db849085308e2be1f472aa98915fe9c44db73ae4435e",
       "body_characters": 3069,
       "model_context_characters": 3069,
-      "status": "AI interpretation generated · not independently verified",
+      "status": "Cached AI interpretation; awaiting re-read",
       "analysis": {
         "summary": "US Federal Reserve officials suggest further rate hikes amid inflation concerns, with nearly all participants supporting additional increases.",
         "evidence_ids": [
@@ -222,18 +275,6 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-      "publisher": "The Guardian Technology",
-      "published_at": "2026-12-28T14:15:21Z",
-      "historical": null,
-      "read_at": "2026-12-31T22:04:30Z",
-      "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
-      "body_characters": 4761,
-      "model_context_characters": 4500,
-      "status": "Unavailable: AI reported event does not match the article topic"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2027-01-01T15:54:11Z",
-    "source_checked_at": "2027-01-01T15:54:00Z",
+    "built_at": "2027-01-01T22:07:28Z",
+    "source_checked_at": "2027-01-01T22:07:16Z",
     "tracking_started_at": "2026-11-07T17:33:52Z",
     "framework": "event-risk-v1",
     "news_stale": false,
@@ -10,13 +10,13 @@
     "disclosure": "Risk chains are transparent scenarios, not verified causal effects, probability forecasts or AI price targets. No warnings are backdated.",
     "feeds_fetched": 8,
     "feeds_total": 9,
-    "ledger_records": 246
+    "ledger_records": 247
   },
   "events": [
     {
       "title": "Inside the lobbying war over the US AI laws",
       "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
-      "publisher": "The Guardian US Politics",
+      "publisher": "The Guardian Technology",
       "published_at": "2027-01-01T15:00:22Z",
       "categories": [
         "ai_regulation"
@@ -35,9 +35,9 @@
       "framework_version": "event-risk-v1",
       "framework_digest": "897f5d72cfd89dfb8ee98d8117092ac4ed43a2e697c4dac21638f5486e473305",
       "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified.",
-      "id": "63d4ec23a2c4398cb3cdc205",
-      "first_observed_at": "2027-01-01T15:54:11Z",
-      "digest": "c4bf1709cdc9a2a510405bb136caf32f702012b3e9ad953f990518b381316e31"
+      "id": "f8518ea91363d0cfcde5a127",
+      "first_observed_at": "2027-01-01T22:07:28Z",
+      "digest": "5d4ab3534e688ff0e18117d847c3066a133cd1b116341c3a0349ff77a634b20d"
     },
     {
       "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
@@ -839,8 +839,8 @@
       "id": "fomc",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "Fetched official schedule",
-      "last_success": "2027-01-01T15:54:11Z",
-      "attempted_at": "2027-01-01T15:54:11Z",
+      "last_success": "2027-01-01T22:07:28Z",
+      "attempted_at": "2027-01-01T22:07:28Z",
       "events": [
         {
           "title": "Scheduled FOMC meeting final day",
@@ -1130,7 +1130,7 @@
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "Unavailable; dates not assumed",
       "last_success": null,
-      "attempted_at": "2027-01-01T15:54:11Z",
+      "attempted_at": "2027-01-01T22:07:28Z",
       "events": [],
       "stale": true,
       "error": "HTTPError",
@@ -1142,47 +1142,47 @@
       "id": "fed",
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-      "checked_at": "2027-01-01T15:54:00Z",
+      "checked_at": "2027-01-01T22:07:16Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2027-01-01T15:54:00Z",
+      "last_success": "2027-01-01T22:07:16Z",
       "matched": 0
     },
     {
       "id": "ecb",
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "checked_at": "2027-01-01T15:54:00Z",
+      "checked_at": "2027-01-01T22:07:16Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2027-01-01T15:54:00Z",
+      "last_success": "2027-01-01T22:07:16Z",
       "matched": 2
     },
     {
       "id": "bbc",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-      "checked_at": "2027-01-01T15:54:00Z",
+      "checked_at": "2027-01-01T22:07:16Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2027-01-01T15:54:00Z",
+      "last_success": "2027-01-01T22:07:16Z",
       "matched": 2
     },
     {
       "id": "guardian",
       "name": "The Guardian Business",
       "url": "https://www.theguardian.com/business/rss",
-      "checked_at": "2027-01-01T15:54:00Z",
+      "checked_at": "2027-01-01T22:07:16Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2027-01-01T15:54:00Z",
+      "last_success": "2027-01-01T22:07:16Z",
       "matched": 5
     },
     {
       "id": "cnbc",
       "name": "CNBC Economy",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-      "checked_at": "2027-01-01T15:54:00Z",
+      "checked_at": "2027-01-01T22:07:16Z",
       "status": "Unavailable; retained dated headlines",
       "error": "HTTPError",
       "last_success": "2026-10-17T22:56:28Z",
@@ -1192,40 +1192,40 @@
       "id": "science",
       "name": "ScienceDaily Physics",
       "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
-      "checked_at": "2027-01-01T15:54:00Z",
+      "checked_at": "2027-01-01T22:07:16Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2027-01-01T15:54:00Z",
+      "last_success": "2027-01-01T22:07:16Z",
       "matched": 0
     },
     {
       "id": "guardian_technology",
       "name": "The Guardian Technology",
       "url": "https://www.theguardian.com/technology/rss",
-      "checked_at": "2027-01-01T15:54:00Z",
+      "checked_at": "2027-01-01T22:07:16Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2027-01-01T15:54:00Z",
-      "matched": 4
+      "last_success": "2027-01-01T22:07:16Z",
+      "matched": 5
     },
     {
       "id": "guardian_us_policy",
       "name": "The Guardian US Politics",
       "url": "https://www.theguardian.com/us-news/us-politics/rss",
-      "checked_at": "2027-01-01T15:54:00Z",
+      "checked_at": "2027-01-01T22:07:16Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2027-01-01T15:54:00Z",
+      "last_success": "2027-01-01T22:07:16Z",
       "matched": 1
     },
     {
       "id": "bbc_technology",
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-      "checked_at": "2027-01-01T15:54:00Z",
+      "checked_at": "2027-01-01T22:07:16Z",
       "status": "Fetched",
       "error": null,
-      "last_success": "2027-01-01T15:54:00Z",
+      "last_success": "2027-01-01T22:07:16Z",
       "matched": 2
     }
   ],

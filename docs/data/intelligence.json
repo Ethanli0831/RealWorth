@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checked_at": "2027-01-01T11:48:32Z",
-    "scan_started_at": "2027-01-01T11:41:56Z",
+    "checked_at": "2027-01-01T20:22:59Z",
+    "scan_started_at": "2027-01-01T20:17:50Z",
     "provider_requested": "local",
     "article_reads": 10,
     "ai_interpretations": 6,
@@ -19,57 +19,69 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "title": "Four things to consider as energy prices soar",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "publisher": "BBC Business",
-      "published_at": "2027-01-01T01:34:37Z",
+      "published_at": "2027-01-01T04:10:27Z",
       "historical": null,
-      "read_at": "2027-01-01T11:41:57Z",
-      "body_sha256": "f68a3609356e188eb38e8364fb2d63949bfcec5f499c1d5460b919cc5271d2b2",
-      "body_characters": 5203,
+      "read_at": "2027-01-01T20:17:52Z",
+      "body_sha256": "b67f899e107f269a284ce7ca1887659d4a749c0016b0c724aecd6cb1cd47f5b7",
+      "body_characters": 4863,
       "model_context_characters": 4500,
-      "status": "Unavailable: AI chain contains no financial transmission mechanism"
+      "status": "Unavailable: AI numerical statements require exact cited source support"
     },
     {
-      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
       "publisher": "The Guardian Business",
-      "published_at": "2026-12-31T17:05:15Z",
+      "published_at": "2026-12-31T23:20:27Z",
       "historical": null,
-      "read_at": "2027-01-01T11:46:45Z",
-      "body_sha256": "4888df55ba6a7c860a20f8f21a969d43677dc3be80aa9f0e8cef0d0e95599a4d",
-      "body_characters": 2758,
-      "model_context_characters": 2758,
+      "read_at": "2027-01-01T20:21:31Z",
+      "body_sha256": "b65a9d3e47f614a3f97fa8688dd1eb7c8c29b095525c28232e51a24d4469a50e",
+      "body_characters": 3513,
+      "model_context_characters": 3513,
       "status": "AI interpretation generated · not independently verified",
       "analysis": {
-        "summary": "Oil prices rose sharply after reports of Trump meeting with national security aides to discuss potential strikes on Iran.",
+        "summary": "US President Trump raised tariffs on Canadian cars and auto parts to 35%, reigniting trade tensions.",
         "evidence_ids": [
-          "E1",
-          "E5"
+          "E5",
+          "E7"
         ],
         "chain": [
-          "reported_event: Trump meeting with national security aides",
-          "financial_channel: If geopolitical tensions increase, oil supply risks rise",
-          "asset_hypothesis: If geopolitical risks increase, oil demand may rise"
+          "reported_event: US raised tariffs on Canadian cars and auto parts",
+          "financial_channel: If trade tensions rise, risk appetite may decline",
+          "asset_hypothesis: If risk appetite declines, gold may see an up direction"
         ],
         "gold": {
           "direction": "up",
-          "condition": "If inflationary pressures increase due to higher oil prices, gold may be seen as a hedge."
+          "condition": "If trade tensions rise, risk appetite may decline, leading to increased demand for gold as a safe-haven asset"
         },
         "bitcoin": {
           "direction": "mixed",
-          "condition": "If risk appetite increases due to geopolitical tensions, Bitcoin may be seen as a risky asset; if liquidity tightens, Bitcoin may be seen as a safe-haven."
+          "condition": "If risk appetite declines, some investors may shift to gold instead of Bitcoin, but liquidity concerns could also affect Bitcoin's price"
         },
-        "uncertainty": "If Trump does not follow through with military strikes, oil prices may fall, reducing the impact on both gold and Bitcoin."
+        "uncertainty": "If the US and Canada resolve their trade disputes, tariffs may be reduced, preventing gold from rising."
       },
       "evidence": {
-        "E1": "Trump is said to have met his top national security aides at",
-        "E5": "Donald Trump has caused a jump in global oil prices after reportedly"
+        "E5": "⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive",
+        "E7": "The Canadian prime minister, Mark Carney, quickly slammed the increased tariffs as"
       },
-      "analyzed_at": "2027-01-01T11:48:31Z",
+      "analyzed_at": "2027-01-01T20:22:58Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-28T14:15:21Z",
+      "historical": null,
+      "read_at": "2027-01-01T20:22:58Z",
+      "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
+      "body_characters": 4761,
+      "model_context_characters": 4500,
+      "status": "Public body read; queued for AI"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
@@ -108,6 +120,47 @@
         "E8": "He added that he would allow the legislation to move forward without"
       },
       "analyzed_at": "2026-12-29T21:36:39Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "publisher": "The Guardian Business",
+      "published_at": "2026-12-31T17:05:15Z",
+      "historical": null,
+      "read_at": "2027-01-01T11:46:45Z",
+      "body_sha256": "4888df55ba6a7c860a20f8f21a969d43677dc3be80aa9f0e8cef0d0e95599a4d",
+      "body_characters": 2758,
+      "model_context_characters": 2758,
+      "status": "Cached AI interpretation; awaiting re-read",
+      "analysis": {
+        "summary": "Oil prices rose sharply after reports of Trump meeting with national security aides to discuss potential strikes on Iran.",
+        "evidence_ids": [
+          "E1",
+          "E5"
+        ],
+        "chain": [
+          "reported_event: Trump meeting with national security aides",
+          "financial_channel: If geopolitical tensions increase, oil supply risks rise",
+          "asset_hypothesis: If geopolitical risks increase, oil demand may rise"
+        ],
+        "gold": {
+          "direction": "up",
+          "condition": "If inflationary pressures increase due to higher oil prices, gold may be seen as a hedge."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If risk appetite increases due to geopolitical tensions, Bitcoin may be seen as a risky asset; if liquidity tightens, Bitcoin may be seen as a safe-haven."
+        },
+        "uncertainty": "If Trump does not follow through with military strikes, oil prices may fall, reducing the impact on both gold and Bitcoin."
+      },
+      "evidence": {
+        "E1": "Trump is said to have met his top national security aides at",
+        "E5": "Donald Trump has caused a jump in global oil prices after reportedly"
+      },
+      "analyzed_at": "2027-01-01T11:48:31Z",
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
@@ -236,81 +289,28 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "publisher": "BBC Business",
-      "published_at": "2027-01-01T04:10:27Z",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+      "title": "Inside the lobbying war over the US AI laws",
+      "publisher": "The Guardian US Politics",
+      "published_at": "2027-01-01T15:00:22Z",
       "historical": null,
-      "read_at": "2027-01-01T11:48:31Z",
-      "body_sha256": "b67f899e107f269a284ce7ca1887659d4a749c0016b0c724aecd6cb1cd47f5b7",
-      "body_characters": 4863,
+      "read_at": "2027-01-01T20:22:59Z",
+      "body_sha256": "5ef66a30567705303d900b52ea39d48e364b8c64186d6d02d38604c60e7297e5",
+      "body_characters": 18000,
       "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
     },
     {
-      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-      "publisher": "The Guardian Business",
-      "published_at": "2026-12-31T23:20:27Z",
-      "historical": null,
-      "read_at": "2027-01-01T11:48:32Z",
-      "body_sha256": "5dc8f510c83c09607940ec9b5b4972c68db5d36c7d939a5f8cadc2133e85cd65",
-      "body_characters": 3526,
-      "model_context_characters": 3526,
-      "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
       "publisher": "The Guardian Technology",
-      "published_at": "2026-12-28T14:15:21Z",
+      "published_at": "2027-01-01T14:11:33Z",
       "historical": null,
-      "read_at": "2027-01-01T11:48:32Z",
-      "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
-      "body_characters": 4761,
-      "model_context_characters": 4500,
+      "read_at": "2027-01-01T20:22:59Z",
+      "body_sha256": "cdaa70532ac5d0003c9442a03ffed55d90fc6e62dc9220a6e3ba745300186f7b",
+      "body_characters": 3942,
+      "model_context_characters": 3942,
       "status": "Public body read; queued for AI"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "title": "China warns of global economic chaos over US chip law",
-      "publisher": "BBC Business",
-      "published_at": "2026-12-25T14:01:20Z",
-      "historical": null,
-      "read_at": "2026-12-31T22:03:21Z",
-      "body_sha256": "0e837718edb4ccaec6d31a35f57cff24db7ee58aa237e0807f3bb6502d8fd7fb",
-      "body_characters": 4885,
-      "model_context_characters": 4500,
-      "status": "Cached AI interpretation; awaiting re-read",
-      "analysis": {
-        "summary": "China warns of global economic chaos over new US chip export controls.",
-        "evidence_ids": [
-          "E1",
-          "E2"
-        ],
-        "chain": [
-          "reported_event: US implements new chip export controls",
-          "financial_channel: If supply chains are disrupted, global trade may decline",
-          "asset_hypothesis: If AI development is hindered, tech innovation may slow"
-        ],
-        "gold": {
-          "direction": "up",
-          "condition": "If global trade uncertainty increases, gold may be seen as a safe haven."
-        },
-        "bitcoin": {
-          "direction": "mixed",
-          "condition": "If risk appetite decreases, Bitcoin may underperform as a risky asset; if liquidity tightens, it may outperform as a store of value."
-        },
-        "uncertainty": "If the US legislation is not implemented, global economic disruption may be avoided."
-      },
-      "evidence": {
-        "E1": "China has warned that new US controls on chip exports will lead",
-        "E2": "When it comes to the chips that make AI possible \"the US"
-      },
-      "analyzed_at": "2026-12-26T08:59:41Z",
-      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
-      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     }
   ]
 }

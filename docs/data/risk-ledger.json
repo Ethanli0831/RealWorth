@@ -2,8 +2,8 @@
   "meta": {
     "framework": "event-risk-v1",
     "tracking_started_at": "2026-11-07T17:33:52Z",
-    "updated_at": "2027-01-01T22:07:28Z",
-    "record_count": 247,
+    "updated_at": "2027-01-02T09:39:14Z",
+    "record_count": 248,
     "disclosure": "Append-only first-observed records. Digests detect changes relative to retained versions, not trusted third-party timestamp certification."
   },
   "records": [
@@ -7212,6 +7212,34 @@
         "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
       },
       "digest": "5d4ab3534e688ff0e18117d847c3066a133cd1b116341c3a0349ff77a634b20d"
+    },
+    {
+      "id": "35e6b8dcbfb436a4aebec149",
+      "first_observed_at": "2027-01-02T09:39:14Z",
+      "snapshot": {
+        "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+        "publisher": "The Guardian Technology",
+        "published_at": "2027-01-01T12:00:19Z",
+        "categories": [
+          "ai_economics"
+        ],
+        "tickers": [
+          "BTC-USD",
+          "SPY"
+        ],
+        "regions": [
+          "All"
+        ],
+        "kind": "Headline watch",
+        "stage": "Reported development; implementation and legal status unverified",
+        "legal_effective_at": null,
+        "scheduled_at": null,
+        "framework_version": "event-risk-v1",
+        "framework_digest": "99fa17b2b75c805dc4040c307183a9b484aae37a8f93aa087665508cab945de7",
+        "evidence": "Attributed headline only; article facts, legal effect and market causation are not independently verified."
+      },
+      "digest": "9a652ecb87390da8dee5b6463511561500aa1586a31f350512137a0b0a47e434"
     }
   ]
 }

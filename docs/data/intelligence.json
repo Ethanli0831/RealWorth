@@ -1,10 +1,10 @@
 {
   "meta": {
-    "checked_at": "2027-01-01T20:22:59Z",
-    "scan_started_at": "2027-01-01T20:17:50Z",
+    "checked_at": "2027-01-02T01:38:40Z",
+    "scan_started_at": "2027-01-02T01:28:40Z",
     "provider_requested": "local",
     "article_reads": 10,
-    "ai_interpretations": 6,
+    "ai_interpretations": 7,
     "new_interpretations": 1,
     "coverage": "Selected readable public articles; robots/paywalls and model limits can leave headlines unanalyzed.",
     "disclosure": "Real model output with quoted source evidence. Evidence links do not prove that an interpretation is correct. No full publisher bodies are published."
@@ -19,24 +19,12 @@
       "status": "Unavailable: Article URL outside publisher allowlist: home.cern"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "publisher": "BBC Business",
-      "published_at": "2027-01-01T04:10:27Z",
-      "historical": null,
-      "read_at": "2027-01-01T20:17:52Z",
-      "body_sha256": "b67f899e107f269a284ce7ca1887659d4a749c0016b0c724aecd6cb1cd47f5b7",
-      "body_characters": 4863,
-      "model_context_characters": 4500,
-      "status": "Unavailable: AI numerical statements require exact cited source support"
-    },
-    {
       "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
       "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
       "publisher": "The Guardian Business",
       "published_at": "2026-12-31T23:20:27Z",
       "historical": null,
-      "read_at": "2027-01-01T20:21:31Z",
+      "read_at": "2027-01-02T01:28:06Z",
       "body_sha256": "b65a9d3e47f614a3f97fa8688dd1eb7c8c29b095525c28232e51a24d4469a50e",
       "body_characters": 3513,
       "model_context_characters": 3513,
@@ -72,16 +60,45 @@
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
-      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
       "publisher": "The Guardian Technology",
-      "published_at": "2026-12-28T14:15:21Z",
+      "published_at": "2027-01-01T14:11:33Z",
       "historical": null,
-      "read_at": "2027-01-01T20:22:58Z",
-      "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
-      "body_characters": 4761,
-      "model_context_characters": 4500,
-      "status": "Public body read; queued for AI"
+      "read_at": "2027-01-02T01:28:41Z",
+      "body_sha256": "cdaa70532ac5d0003c9442a03ffed55d90fc6e62dc9220a6e3ba745300186f7b",
+      "body_characters": 3942,
+      "model_context_characters": 3942,
+      "status": "AI interpretation generated · not independently verified",
+      "analysis": {
+        "summary": "China proposes new AI regulation to curb runaway systems, aiming to ensure safety and controllability.",
+        "evidence_ids": [
+          "E4",
+          "E5"
+        ],
+        "chain": [
+          "reported_event: China proposes new AI regulation",
+          "financial_channel: If AI systems become more powerful, risk appetite may decrease",
+          "asset_hypothesis: If AI safety is prioritized, both gold and Bitcoin may see mixed reactions."
+        ],
+        "gold": {
+          "direction": "mixed",
+          "condition": "If AI safety is prioritized, gold may be seen as a safer haven, but if AI becomes a major economic disruptor, gold's demand may decrease."
+        },
+        "bitcoin": {
+          "direction": "mixed",
+          "condition": "If AI safety is prioritized, Bitcoin may be seen as a safer haven, but if AI becomes a major economic disruptor, Bitcoin's demand may decrease."
+        },
+        "uncertainty": "If China does not enforce the new AI regulation effectively, it may not impact global AI safety concerns."
+      },
+      "evidence": {
+        "E4": "China has proposed new rules to govern runaway AI systems, giving Beijing",
+        "E5": "The draft 81-article AI law includes measures to prevent extreme risks, including"
+      },
+      "analyzed_at": "2027-01-02T01:31:31Z",
+      "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
@@ -89,7 +106,7 @@
       "publisher": "BBC Business",
       "published_at": "2026-12-28T08:29:23Z",
       "historical": null,
-      "read_at": "2026-12-31T22:03:21Z",
+      "read_at": "2027-01-02T01:28:06Z",
       "body_sha256": "0207b7d59eb7678efcd8c4e85dda6956d4083da6a12a1dc1f95d9060d341ccd1",
       "body_characters": 6023,
       "model_context_characters": 4500,
@@ -130,7 +147,7 @@
       "publisher": "The Guardian Business",
       "published_at": "2026-12-31T17:05:15Z",
       "historical": null,
-      "read_at": "2027-01-01T11:46:45Z",
+      "read_at": "2027-01-02T01:28:06Z",
       "body_sha256": "4888df55ba6a7c860a20f8f21a969d43677dc3be80aa9f0e8cef0d0e95599a4d",
       "body_characters": 2758,
       "model_context_characters": 2758,
@@ -164,6 +181,18 @@
       "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
       "provider": "Local open-weight CPU inference · llama.cpp GGUF Q4_K_M",
       "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "publisher": "The Guardian Technology",
+      "published_at": "2026-12-28T14:15:21Z",
+      "historical": null,
+      "read_at": "2027-01-02T01:31:31Z",
+      "body_sha256": "b4b69e9080e4d8586ff04b2fdd00a8e0ed54e4a04c100bc4c94e23d018773fd3",
+      "body_characters": 4761,
+      "model_context_characters": 4500,
+      "status": "Unavailable: AI reported event does not match the article topic"
     },
     {
       "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
@@ -291,25 +320,25 @@
     {
       "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
       "title": "Inside the lobbying war over the US AI laws",
-      "publisher": "The Guardian US Politics",
+      "publisher": "The Guardian Technology",
       "published_at": "2027-01-01T15:00:22Z",
       "historical": null,
-      "read_at": "2027-01-01T20:22:59Z",
+      "read_at": "2027-01-02T01:38:39Z",
       "body_sha256": "5ef66a30567705303d900b52ea39d48e364b8c64186d6d02d38604c60e7297e5",
       "body_characters": 18000,
       "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
     },
     {
-      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-      "publisher": "The Guardian Technology",
-      "published_at": "2027-01-01T14:11:33Z",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "publisher": "BBC Business",
+      "published_at": "2027-01-01T04:10:27Z",
       "historical": null,
-      "read_at": "2027-01-01T20:22:59Z",
-      "body_sha256": "cdaa70532ac5d0003c9442a03ffed55d90fc6e62dc9220a6e3ba745300186f7b",
-      "body_characters": 3942,
-      "model_context_characters": 3942,
+      "read_at": "2027-01-02T01:38:40Z",
+      "body_sha256": "b67f899e107f269a284ce7ca1887659d4a749c0016b0c724aecd6cb1cd47f5b7",
+      "body_characters": 4863,
+      "model_context_characters": 4500,
       "status": "Public body read; queued for AI"
     }
   ]

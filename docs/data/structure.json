@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2027-01-01T22:28:15.427485+00:00",
+    "checked_at": "2027-01-02T07:13:11.714328+00:00",
     "refresh": "Every four hours requested; source publication and GitHub delays apply.",
     "scope": "Selected free public sources. Missing/paid sources are not substituted with estimates."
   },
@@ -12,12 +12,12 @@
       "source": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
       "note": "Fund bitcoins are not net flows. AUM changes include price effects.",
       "unit": "BTC",
-      "value": 703823.602,
-      "period": "2026-12-30",
+      "value": 703687.8402,
+      "period": "2026-12-31",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2027-01-01T22:28:15.427485+00:00",
+      "last_success": "2027-01-02T07:13:11.714328+00:00",
       "history": [
         {
           "date": "2026-10-22",
@@ -210,11 +210,15 @@
         {
           "date": "2026-12-30",
           "value": 703823.602
+        },
+        {
+          "date": "2026-12-31",
+          "value": 703687.8402
         }
       ],
       "percentile": null,
       "percentile_minimum": 250,
-      "observations": 48
+      "observations": 49
     },
     {
       "id": "gld",
@@ -241,12 +245,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "Deribit BTC-PERPETUAL only; 8-hour funding is not annualised. Positive funding is not a directional forecast.",
       "unit": "% / 8 hours",
-      "value": 0.002308,
-      "period": "2027-01-01",
+      "value": -2.4e-05,
+      "period": "2027-01-02",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2027-01-01T22:28:15.427485+00:00",
+      "last_success": "2027-01-02T07:13:11.714328+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -519,11 +523,15 @@
         {
           "date": "2027-01-01",
           "value": 0.002308
+        },
+        {
+          "date": "2027-01-02",
+          "value": -2.4e-05
         }
       ],
       "percentile": null,
       "percentile_minimum": 250,
-      "observations": 68
+      "observations": 69
     },
     {
       "id": "oi",
@@ -532,12 +540,12 @@
       "source": "https://docs.deribit.com/#public-get_book_summary_by_currency",
       "note": "USD notional can rise from price changes. One exchange does not measure all leverage.",
       "unit": "USD notional",
-      "value": 567070590.0,
-      "period": "2027-01-01",
+      "value": 555911910.0,
+      "period": "2027-01-02",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2027-01-01T22:28:15.427485+00:00",
+      "last_success": "2027-01-02T07:13:11.714328+00:00",
       "history": [
         {
           "date": "2026-10-25",
@@ -810,11 +818,15 @@
         {
           "date": "2027-01-01",
           "value": 567070590.0
+        },
+        {
+          "date": "2027-01-02",
+          "value": 555911910.0
         }
       ],
       "percentile": null,
       "percentile_minimum": 250,
-      "observations": 68
+      "observations": 69
     },
     {
       "id": "dvol",
@@ -823,17 +835,13 @@
       "source": "https://docs.deribit.com/#public-get_volatility_index_data",
       "note": "Deribit DVOL is annualised implied volatility, not a price direction or an observed future outcome.",
       "unit": "% annualised IV",
-      "value": 60.52,
-      "period": "2026-12-31",
+      "value": 61.47,
+      "period": "2027-01-01",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2027-01-01T22:28:15.427485+00:00",
+      "last_success": "2027-01-02T07:13:11.714328+00:00",
       "history": [
-        {
-          "date": "2025-12-30",
-          "value": 42.79
-        },
         {
           "date": "2025-12-31",
           "value": 43.01
@@ -2297,9 +2305,13 @@
         {
           "date": "2026-12-31",
           "value": 60.52
+        },
+        {
+          "date": "2027-01-01",
+          "value": 61.47
         }
       ],
-      "percentile": 92.6,
+      "percentile": 93.5,
       "percentile_minimum": 250,
       "observations": 367
     },
@@ -2310,17 +2322,13 @@
       "source": "https://docs.coinmetrics.io/asset-metrics/addresses/adractcnt",
       "note": "Coin Metrics community coverage. Addresses are not distinct people.",
       "unit": "addresses / day",
-      "value": 640842.0,
-      "period": "2026-12-31",
+      "value": 522360.0,
+      "period": "2027-01-01",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2027-01-01T22:28:15.427485+00:00",
+      "last_success": "2027-01-02T07:13:11.714328+00:00",
       "history": [
-        {
-          "date": "2025-12-30",
-          "value": 749500.0
-        },
         {
           "date": "2025-12-31",
           "value": 697063.0
@@ -3784,9 +3792,13 @@
         {
           "date": "2026-12-31",
           "value": 640842.0
+        },
+        {
+          "date": "2027-01-01",
+          "value": 522360.0
         }
       ],
-      "percentile": 52.0,
+      "percentile": 3.5,
       "percentile_minimum": 250,
       "observations": 367
     },
@@ -3797,17 +3809,13 @@
       "source": "https://docs.coinmetrics.io/asset-metrics/transactions/txcnt",
       "note": "Transactions include exchange and self transfers; not a direct adoption or valuation measure.",
       "unit": "transactions / day",
-      "value": 853201.0,
-      "period": "2026-12-31",
+      "value": 802186.0,
+      "period": "2027-01-01",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2027-01-01T22:28:15.427485+00:00",
+      "last_success": "2027-01-02T07:13:11.714328+00:00",
       "history": [
-        {
-          "date": "2025-12-30",
-          "value": 366458.0
-        },
         {
           "date": "2025-12-31",
           "value": 407824.0
@@ -5271,9 +5279,13 @@
         {
           "date": "2026-12-31",
           "value": 853201.0
+        },
+        {
+          "date": "2027-01-01",
+          "value": 802186.0
         }
       ],
-      "percentile": 97.3,
+      "percentile": 94.0,
       "percentile_minimum": 250,
       "observations": 367
     },
@@ -5284,17 +5296,13 @@
       "source": "https://docs.coinmetrics.io/asset-metrics/fees/feetotntv",
       "note": "BTC per day; fee changes can reflect congestion, not just demand.",
       "unit": "BTC / day",
-      "value": 2.598086,
-      "period": "2026-12-31",
+      "value": 1.811258,
+      "period": "2027-01-01",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2027-01-01T22:28:15.427485+00:00",
+      "last_success": "2027-01-02T07:13:11.714328+00:00",
       "history": [
-        {
-          "date": "2025-12-30",
-          "value": 3.050124
-        },
         {
           "date": "2025-12-31",
           "value": 3.051086
@@ -6758,9 +6766,13 @@
         {
           "date": "2026-12-31",
           "value": 2.598086
+        },
+        {
+          "date": "2027-01-01",
+          "value": 1.811258
         }
       ],
-      "percentile": 36.2,
+      "percentile": 2.5,
       "percentile_minimum": 250,
       "observations": 367
     },
@@ -6771,17 +6783,13 @@
       "source": "https://docs.coinmetrics.io/asset-metrics/mining/hashrate",
       "note": "Estimated network security input, not a price target.",
       "unit": "TH/s",
-      "value": 994895301.435987,
-      "period": "2026-12-31",
+      "value": 913036825.086436,
+      "period": "2027-01-01",
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2027-01-01T22:28:15.427485+00:00",
+      "last_success": "2027-01-02T07:13:11.714328+00:00",
       "history": [
-        {
-          "date": "2025-12-30",
-          "value": 877026041.076082
-        },
         {
           "date": "2025-12-31",
           "value": 980205572.823209
@@ -8245,9 +8253,13 @@
         {
           "date": "2026-12-31",
           "value": 994895301.435987
+        },
+        {
+          "date": "2027-01-01",
+          "value": 913036825.086436
         }
       ],
-      "percentile": 64.0,
+      "percentile": 30.5,
       "percentile_minimum": 250,
       "observations": 367
     },
@@ -8263,7 +8275,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2027-01-01T22:28:15.427485+00:00",
+      "last_success": "2027-01-02T07:13:11.714328+00:00",
       "history": [
         {
           "date": "2025-11-01",
@@ -8334,7 +8346,7 @@
       "status": "Fetched",
       "error": null,
       "stale": true,
-      "last_success": "2027-01-01T22:28:15.427485+00:00",
+      "last_success": "2027-01-02T07:13:11.714328+00:00",
       "history": [
         {
           "date": "2025-12-23",
@@ -9361,7 +9373,7 @@
       "status": "Fetched",
       "error": null,
       "stale": false,
-      "last_success": "2027-01-01T22:28:15.427485+00:00",
+      "last_success": "2027-01-02T07:13:11.714328+00:00",
       "history": [
         {
           "date": "2026-10-20",
